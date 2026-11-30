@@ -42,7 +42,7 @@
     <element id="BodyStructure">
       <path value="BodyStructure" />
       <short value="BodyStructure" />
-      <comment value="In FHIR R4, the R5 element `BodyStructure.includedStructure` (on which the logical model is based) is not available. In line with BodyStructure (EU core), it is represented using the R5 cross-version extension `http://hl7.org/fhir/5.0/StructureDefinition/extension-BodyStructure.includedStructure` (`extension:includedStructure`). The R4 elements `BodyStructure.location` and `BodyStructure.locationQualifier` SHALL NOT be used.;;When expressing a body site with laterality, the body site code goes into `extension:includedStructure.extension:structure` and the laterality into `extension:includedStructure.extension:laterality`. Additional positional qualifiers go into `extension:includedStructure.extension:qualifier`." />
+      <comment value="In FHIR R4, the R5 element `BodyStructure.includedStructure` (on which the logical model is based) is not available. In line with BodyStructure (EU core), it is represented using the R5 cross-version extension `http://hl7.org/fhir/5.0/StructureDefinition/extension-BodyStructure.includedStructure` (`extension:includedStructure`). The R4 elements `BodyStructure.location` and `BodyStructure.locationQualifier` SHALL NOT be used.&#10;When expressing a body site with laterality, the body site code goes into `extension:includedStructure.extension:structure` and the laterality into `extension:includedStructure.extension:laterality`. Additional positional qualifiers go into `extension:includedStructure.extension:qualifier`." />
       <alias value="Lichaamsstructuur" />
       <mapping>
         <identity value="lm-BodyStructure" />
@@ -53,6 +53,10 @@
     <element id="BodyStructure.extension">
       <path value="BodyStructure.extension" />
       <slicing>
+        <discriminator>
+          <type value="value" />
+          <path value="url" />
+        </discriminator>
         <ordered value="false" />
         <rules value="open" />
       </slicing>
@@ -81,6 +85,8 @@
       <definition value="Included anatomic location(s)." />
       <comment value="This R5 element is represented in FHIR R4 using the cross-version extension `http://hl7.org/fhir/5.0/StructureDefinition/extension-BodyStructure.includedStructure` from package hl7.fhir.uv.xver-r5.r4, as prescribed by BodyStructure (EU core)." />
       <alias value="GeïncludeerdeStructuur" />
+      <min value="1" />
+      <max value="*" />
       <type>
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/5.0/StructureDefinition/extension-BodyStructure.includedStructure" />
@@ -124,7 +130,7 @@
       </extension>
       <path value="BodyStructure.extension.extension.value[x]" />
       <short value="Structure" />
-      <definition value="This concept consists of Structure, Location (EHDS), Location (HCIM AnatomicalLocation2024) and Body site name.;;* Structure: Code that represents the included structure.;* Location (EHDS): Body Site.;* Location (HCIM AnatomicalLocation2024): Location on/in the body.;* Body site name: Identification of a single physical site either on, or within, the human body." />
+      <definition value="This concept consists of Structure, Location (EHDS), Location (HCIM AnatomicalLocation2024) and Body site name.&#10;* Structure: Code that represents the included structure.;* Location (EHDS): Body Site.;* Location (HCIM AnatomicalLocation2024): Location on/in the body.;* Body site name: Identification of a single physical site either on, or within, the human body." />
       <alias value="Structuur" />
       <alias value="Locatie" />
       <alias value="Naam anatomische locatie" />
@@ -220,7 +226,7 @@
       </extension>
       <path value="BodyStructure.extension.extension.value[x]" />
       <short value="Laterality" />
-      <definition value="This concept consists of Laterality (EHDS) and Laterality (HCIM AnatomicalLocation2024).;;* Laterality (EHDS): Body structure laterality (e.g. left, right).;* Laterality (HCIM AnatomicalLocation2024): Laterality adds information about side of the body as additional information to the anatomic location, e.g. &quot;left&quot; toe." />
+      <definition value="This concept consists of Laterality (EHDS) and Laterality (HCIM AnatomicalLocation2024).&#10;* Laterality (EHDS): Body structure laterality (e.g. left, right).;* Laterality (HCIM AnatomicalLocation2024): Laterality adds information about side of the body as additional information to the anatomic location, e.g. &quot;left&quot; toe." />
       <alias value="Lateraliteit" />
       <mustSupport value="true" />
       <binding>
@@ -274,6 +280,7 @@
     </element>
     <element id="BodyStructure.extension:includedStructure.extension:bodyLandmarkOrientation.extension:distanceFromLandmark.extension:device.extension">
       <path value="BodyStructure.extension.extension.extension.extension.extension" />
+      <comment value="Technical constraint only: repairs an inconsistency in the snapshot of the cross-version extension `extension-BodyStructure.includedStructure` (hl7.fhir.uv.xver-r5.r4 0.1.0), whose child slices add up to a minimum of 1 while this element has a minimum of 0. It has no functional meaning for this profile." />
       <min value="1" />
     </element>
     <element id="BodyStructure.extension:includedStructure.extension:qualifier">
@@ -345,7 +352,8 @@
       <alias value="Morfologie" />
       <mustSupport value="true" />
       <binding>
-        <strength value="preferred" />
+        <strength value="preferred"/>
+        <valueSet value="http://hl7.org/fhir/ValueSet/bodystructure-code" />
       </binding>
       <mapping>
         <identity value="requirements-BodyStructure" />
