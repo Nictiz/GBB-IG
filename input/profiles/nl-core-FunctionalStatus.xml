@@ -39,6 +39,31 @@
       <short value="FunctionalStatus" />
       <alias value="FunctioneleStatus" />
     </element>
+    <element id="Observation.language">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHOULD:populate-if-known" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:no-error" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="Observation.language" />
+      <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="7" />
+        <comment value="Language" />
+      </mapping>
+    </element>
     <element id="Observation.identifier">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
@@ -213,6 +238,14 @@
         <identity value="requirements-FunctionalStatus" />
         <map value="9" />
         <comment value="Observation date" />
+      </mapping>
+    </element>
+    <element id="Observation.performer">
+      <path value="Observation.performer" />
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="3" />
+        <comment value="Author" />
       </mapping>
     </element>
     <element id="Observation.value[x]">
