@@ -58,6 +58,11 @@
       </extension>
       <path value="Observation.identifier" />
       <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="2" />
+        <comment value="Identificationcode" />
+      </mapping>
     </element>
     <element id="Observation.status">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -78,6 +83,11 @@
       </extension>
       <path value="Observation.status" />
       <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="5" />
+        <comment value="Status" />
+      </mapping>
     </element>
     <element id="Observation.category">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -98,6 +108,11 @@
       </extension>
       <path value="Observation.category" />
       <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="10" />
+        <comment value="Observation type" />
+      </mapping>
     </element>
     <element id="Observation.code">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -144,6 +159,11 @@
         <targetProfile value="http://hl7.org/fhir/StructureDefinition/Device" />
       </type>
       <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="1" />
+        <comment value="Subject of care" />
+      </mapping>
     </element>
     <element id="Observation.effective[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -164,6 +184,11 @@
       </extension>
       <path value="Observation.effective[x]" />
       <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="4" />
+        <comment value="Date" />
+      </mapping>
     </element>
     <element id="Observation.issued">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -184,6 +209,11 @@
       </extension>
       <path value="Observation.issued" />
       <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="9" />
+        <comment value="Observation date" />
+      </mapping>
     </element>
     <element id="Observation.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -207,6 +237,11 @@
         <code value="CodeableConcept" />
       </type>
       <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="17" />
+        <comment value="Result" />
+      </mapping>
     </element>
     <element id="Observation.note">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -228,6 +263,14 @@
       <path value="Observation.note" />
       <mustSupport value="true" />
     </element>
+    <element id="Observation.note.text">
+      <path value="Observation.note.text" />
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="28" />
+        <comment value="Note" />
+      </mapping>
+    </element>
     <element id="Observation.bodySite">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
@@ -247,6 +290,11 @@
       </extension>
       <path value="Observation.bodySite" />
       <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="16" />
+        <comment value="Body location" />
+      </mapping>
     </element>
   </differential>
 </StructureDefinition>
