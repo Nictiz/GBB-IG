@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StructureDefinition xmlns="http://hl7.org/fhir">
+  <id value="nl-core-BodyStructure"/>
+  <text>
+    <status value="empty"/>
+    <div xmlns="http://www.w3.org/1999/xhtml">No narrative is provided for definitional resources. A human-readable rendering can be found in the implementation guide(s) where this resource is used.</div>
+  </text>
+  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-compliesWithProfile">
+    <valueCanonical value="http://hl7.eu/fhir/base/StructureDefinition/bodyStructure-eu-core"/>
+  </extension>
+  <url value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-BodyStructure"/>
+  <name value="NlcoreBodyStructure"/>
+  <title value="nl core BodyStructure"/>
+  <status value="draft"/>
+  <publisher value="Nictiz"/>
+  <contact>
+    <name value="Nictiz"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.nictiz.nl"/>
+      <use value="work"/>
+    </telecom>
+  </contact>
+  <description value="This concept describes the morphology of a body structure and its anatomical location (including laterality, where relevant) to which a healthcare concept relates. It can be used to describe an anatomical location or to describe the body structure as the target/subject of an action. The model may be the same in both situations within the EHDS Logical Information Models (LIMs), but the context used may differ."/>
+  <purpose value="This profile is the FHIR implementation of the general building block [BodyStructure](http://ig.nictiz.nl/gbb/en/BodyStructure)."/>
+  <copyright value="Copyright and related rights waived via CC0, https://creativecommons.org/publicdomain/zero/1.0/. This does not apply to information from third parties, for example a medical terminology system. The implementer alone is responsible for identifying and obtaining any necessary licenses or authorizations to utilize third party IP in connection with the specification or otherwise."/>
+  <fhirVersion value="4.0.1"/>
+  <mapping>
+    <identity value="requirements-BodyStructure"/>
+    <uri value="http://ig.nictiz.nl/gbb/Requirements/BodyStructure"/>
+    <name value="Information requirements for BodyStructure"/>
+  </mapping>
+  <mapping>
+    <identity value="lm-BodyStructure"/>
+    <uri value="http://ig.nictiz.nl/gbb/StructureDefinition/LogicalModelBodyStructure"/>
+    <name value="Logical model for BodyStructure"/>
+  </mapping>
+  <kind value="resource"/>
+  <abstract value="false"/>
+  <type value="BodyStructure"/>
+  <baseDefinition value="http://hl7.org/fhir/StructureDefinition/BodyStructure"/>
+  <derivation value="constraint"/>
+  <differential>
+    <element id="BodyStructure">
+      <path value="BodyStructure"/>
+      <short value="BodyStructure"/>
+      <comment value="In FHIR R4, the R5 element `BodyStructure.includedStructure` (on which the logical model is based) is not available. In line with BodyStructure (EU core), it is represented using the R5 cross-version extension `http://hl7.org/fhir/5.0/StructureDefinition/extension-BodyStructure.includedStructure` (`extension:includedStructure`). The R4 elements `BodyStructure.location` and `BodyStructure.locationQualifier` SHALL NOT be used.&#10;&#10;When expressing a body site with laterality, the body site code goes into `extension:includedStructure.extension:structure` and the laterality into `extension:includedStructure.extension:laterality`. Additional positional qualifiers go into `extension:includedStructure.extension:qualifier`."/>
+      <alias value="Lichaamsstructuur"/>
+      <mapping>
+        <identity value="lm-BodyStructure"/>
+        <map value="BodyStructure"/>
+        <comment value="BodyStructure"/>
+      </mapping>
+    </element>
+    <element id="BodyStructure.extension">
+      <path value="BodyStructure.extension"/>
+      <slicing>
+        <discriminator>
+          <type value="value"/>
+          <path value="url"/>
+        </discriminator>
+        <ordered value="false"/>
+        <rules value="open"/>
+      </slicing>
+      <min value="1"/>
+    </element>
+    <element id="BodyStructure.extension:includedStructure">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:populate"/>
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem"/>
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:handle"/>
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem"/>
+        </extension>
+      </extension>
+      <path value="BodyStructure.extension"/>
+      <sliceName value="includedStructure"/>
+      <short value="IncludedStructure"/>
+      <definition value="Included anatomic location(s)."/>
+      <comment value="This R5 element is represented in FHIR R4 using the cross-version extension `http://hl7.org/fhir/5.0/StructureDefinition/extension-BodyStructure.includedStructure` from package hl7.fhir.uv.xver-r5.r4, as prescribed by BodyStructure (EU core)."/>
+      <alias value="GeïncludeerdeStructuur"/>
+      <min value="1"/>
+      <max value="*"/>
+      <type>
+        <code value="Extension"/>
+        <profile value="http://hl7.org/fhir/5.0/StructureDefinition/extension-BodyStructure.includedStructure"/>
+      </type>
+      <mustSupport value="true"/>
+      <mapping>
+        <identity value="requirements-BodyStructure"/>
+        <map value="10"/>
+        <comment value="IncludedStructure"/>
+      </mapping>
+      <mapping>
+        <identity value="lm-BodyStructure"/>
+        <map value="BodyStructure.includedStructure"/>
+        <comment value="IncludedStructure"/>
+      </mapping>
+    </element>
+    <element id="BodyStructure.extension:includedStructure.extension:structure">
+      <path value="BodyStructure.extension.extension"/>
+      <sliceName value="structure"/>
+    </element>
+    <element id="BodyStructure.extension:includedStructure.extension:structure.extension">
+      <path value="BodyStructure.extension.extension.extension"/>
+      <max value="0"/>
+    </element>
+    <element id="BodyStructure.extension:includedStructure.extension:structure.value[x]">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:populate"/>
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem"/>
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:handle"/>
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem"/>
+        </extension>
+      </extension>
+      <path value="BodyStructure.extension.extension.value[x]"/>
+      <short value="Structure"/>
+      <definition value="This concept consists of Structure, Location (EHDS), Location (HCIM AnatomicalLocation2024) and Body site name.&#10;&#10;* Structure: Code that represents the included structure.&#10;* Location (EHDS): Body Site.&#10;* Location (HCIM AnatomicalLocation2024): Location on/in the body.&#10;* Body site name: Identification of a single physical site either on, or within, the human body."/>
+      <alias value="Structuur"/>
+      <alias value="Locatie"/>
+      <alias value="Naam anatomische locatie"/>
+      <mustSupport value="true"/>
+      <binding>
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
+          <extension url="purpose">
+            <valueCode value="preferred"/>
+          </extension>
+          <extension url="valueSet">
+            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.58"/>
+          </extension>
+          <extension url="documentation">
+            <valueMarkdown value="Main binding (preferred) of the logical model: value set part.LichaamsstructuurLocatieSNOMED. It is carried as an additional binding because the main binding of this element follows BodyStructure (EU core)."/>
+          </extension>
+          <extension url="shortDoco">
+            <valueString value="part.LichaamsstructuurLocatieSNOMED"/>
+          </extension>
+        </extension>
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
+          <extension url="key">
+            <valueId value="e83e3fec-5fdd-4183-be3f-ec5fdd718308"/>
+          </extension>
+          <extension url="purpose">
+            <valueCode value="component"/>
+          </extension>
+          <extension url="valueSet">
+            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.61"/>
+          </extension>
+          <extension url="documentation">
+            <valueMarkdown value="Additional binding (component) of the logical model: value set part.LichaamsstructuurStructuurSNOMEDAnatomischeOfVerworvenLichaamsstructuur."/>
+          </extension>
+          <extension url="shortDoco">
+            <valueString value="part.LichaamsstructuurStructuurSNOMEDAnatomischeOfVerworvenLichaamsstructuur"/>
+          </extension>
+        </extension>
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
+          <extension url="key">
+            <valueId value="6cf3d2e0-6ce4-467c-b3d2-e06ce4b67cf3"/>
+          </extension>
+          <extension url="purpose">
+            <valueCode value="component"/>
+          </extension>
+          <extension url="valueSet">
+            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.62"/>
+          </extension>
+          <extension url="documentation">
+            <valueMarkdown value="Additional binding (component) of the logical model: value set part.LichaamsstructuurStructuurICD-O-3."/>
+          </extension>
+          <extension url="shortDoco">
+            <valueString value="part.LichaamsstructuurStructuurICD-O-3"/>
+          </extension>
+        </extension>
+        <strength value="preferred"/>
+        <valueSet value="http://hl7.org/fhir/ValueSet/body-site"/>
+      </binding>
+      <mapping>
+        <identity value="requirements-BodyStructure"/>
+        <map value="2"/>
+        <comment value="Structure"/>
+      </mapping>
+      <mapping>
+        <identity value="requirements-BodyStructure"/>
+        <map value="6"/>
+        <comment value="Structure"/>
+      </mapping>
+      <mapping>
+        <identity value="requirements-BodyStructure"/>
+        <map value="9"/>
+        <comment value="Structure"/>
+      </mapping>
+      <mapping>
+        <identity value="requirements-BodyStructure"/>
+        <map value="11"/>
+        <comment value="Structure"/>
+      </mapping>
+      <mapping>
+        <identity value="lm-BodyStructure"/>
+        <map value="BodyStructure.includedStructure.structure"/>
+        <comment value="Structure"/>
+      </mapping>
+    </element>
+    <element id="BodyStructure.extension:includedStructure.extension:laterality">
+      <path value="BodyStructure.extension.extension"/>
+      <sliceName value="laterality"/>
+    </element>
+    <element id="BodyStructure.extension:includedStructure.extension:laterality.extension">
+      <path value="BodyStructure.extension.extension.extension"/>
+      <max value="0"/>
+    </element>
+    <element id="BodyStructure.extension:includedStructure.extension:laterality.value[x]">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHOULD:populate-if-known"/>
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem"/>
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:no-error"/>
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem"/>
+        </extension>
+      </extension>
+      <path value="BodyStructure.extension.extension.value[x]"/>
+      <short value="Laterality"/>
+      <definition value='This concept consists of Laterality (EHDS) and Laterality (HCIM AnatomicalLocation2024).&#10;&#10;* Laterality (EHDS): Body structure laterality (e.g. left, right).&#10;* Laterality (HCIM AnatomicalLocation2024): Laterality adds information about side of the body as additional information to the anatomic location, e.g. "left" toe.'/>
+      <alias value="Lateraliteit"/>
+      <mustSupport value="true"/>
+      <binding>
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
+          <extension url="purpose">
+            <valueCode value="preferred"/>
+          </extension>
+          <extension url="valueSet">
+            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.60"/>
+          </extension>
+          <extension url="documentation">
+            <valueMarkdown value="Main binding (preferred) of the logical model: value set part.LichaamsstructuurLateraliteitSNOMED. It is carried as an additional binding because the main binding of this element follows BodyStructure (EU core)."/>
+          </extension>
+          <extension url="shortDoco">
+            <valueString value="part.LichaamsstructuurLateraliteitSNOMED"/>
+          </extension>
+        </extension>
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
+          <extension url="key">
+            <valueId value="d7f5586d-ac22-422f-b558-6dac22722f58"/>
+          </extension>
+          <extension url="purpose">
+            <valueCode value="component"/>
+          </extension>
+          <extension url="valueSet">
+            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.63"/>
+          </extension>
+          <extension url="documentation">
+            <valueMarkdown value="Additional binding (component) of the logical model: value set part.LichaamsstructuurLateraliteitSNOMEDzib."/>
+          </extension>
+          <extension url="shortDoco">
+            <valueString value="part.LichaamsstructuurLateraliteitSNOMEDzib"/>
+          </extension>
+        </extension>
+        <strength value="preferred"/>
+        <valueSet value="http://hl7.eu/fhir/base/ValueSet/siteLaterality-eu"/>
+      </binding>
+      <mapping>
+        <identity value="requirements-BodyStructure"/>
+        <map value="4"/>
+        <comment value="Laterality"/>
+      </mapping>
+      <mapping>
+        <identity value="requirements-BodyStructure"/>
+        <map value="7"/>
+        <comment value="Laterality"/>
+      </mapping>
+      <mapping>
+        <identity value="lm-BodyStructure"/>
+        <map value="BodyStructure.includedStructure.laterality"/>
+        <comment value="Laterality"/>
+      </mapping>
+    </element>
+    <element id="BodyStructure.extension:includedStructure.extension:qualifier">
+      <path value="BodyStructure.extension.extension"/>
+      <sliceName value="qualifier"/>
+    </element>
+    <element id="BodyStructure.extension:includedStructure.extension:qualifier.extension">
+      <path value="BodyStructure.extension.extension.extension"/>
+      <max value="0"/>
+    </element>
+    <element id="BodyStructure.extension:includedStructure.extension:qualifier.value[x]">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHOULD:populate-if-known"/>
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem"/>
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:no-error"/>
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem"/>
+        </extension>
+      </extension>
+      <path value="BodyStructure.extension.extension.value[x]"/>
+      <short value="Qualifier"/>
+      <definition value="Additional qualifier of the body structure (e.g. upper, lower, distal, proximal)."/>
+      <alias value="LocatieDuiding"/>
+      <mustSupport value="true"/>
+      <binding>
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
+          <extension url="purpose">
+            <valueCode value="preferred"/>
+          </extension>
+          <extension url="valueSet">
+            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.59"/>
+          </extension>
+          <extension url="documentation">
+            <valueMarkdown value="Main binding (preferred) of the logical model: value set part.LichaamsstructuurLocatieDuidingSNOMED. It is carried as an additional binding because the main binding of this element follows BodyStructure (EU core)."/>
+          </extension>
+          <extension url="shortDoco">
+            <valueString value="part.LichaamsstructuurLocatieDuidingSNOMED"/>
+          </extension>
+        </extension>
+        <strength value="preferred"/>
+        <valueSet value="http://hl7.eu/fhir/base/ValueSet/siteQualifier-eu"/>
+      </binding>
+      <mapping>
+        <identity value="requirements-BodyStructure"/>
+        <map value="3"/>
+        <comment value="Qualifier"/>
+      </mapping>
+      <mapping>
+        <identity value="lm-BodyStructure"/>
+        <map value="BodyStructure.includedStructure.qualifier"/>
+        <comment value="Qualifier"/>
+      </mapping>
+    </element>
+    <element id="BodyStructure.morphology">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHOULD:populate-if-known"/>
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem"/>
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:no-error"/>
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem"/>
+        </extension>
+      </extension>
+      <path value="BodyStructure.morphology"/>
+      <short value="Morphology"/>
+      <definition value="The kind of structure being represented by the body structure at BodyStructure.location. This can define both normal and abnormal morphologies."/>
+      <comment value="The definition is taken verbatim from the logical model. In this profile, the location is not conveyed using `BodyStructure.location` but using `extension:includedStructure`."/>
+      <alias value="Morfologie"/>
+      <mustSupport value="true"/>
+      <binding>
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
+          <extension url="purpose">
+            <valueCode value="preferred"/>
+          </extension>
+          <extension url="valueSet">
+            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.57"/>
+          </extension>
+          <extension url="documentation">
+            <valueMarkdown value="Main binding (preferred) of the logical model: value set part.LichaamsstructuurMorfologieSNOMED. It is carried as an additional binding because the main binding of this element follows BodyStructure (EU core)."/>
+          </extension>
+          <extension url="shortDoco">
+            <valueString value="part.LichaamsstructuurMorfologieSNOMED"/>
+          </extension>
+        </extension>
+        <strength value="preferred"/>
+        <valueSet value="http://hl7.org/fhir/ValueSet/bodystructure-code"/>
+      </binding>
+      <mapping>
+        <identity value="requirements-BodyStructure"/>
+        <map value="1"/>
+        <comment value="Morphology"/>
+      </mapping>
+      <mapping>
+        <identity value="lm-BodyStructure"/>
+        <map value="BodyStructure.morphology"/>
+        <comment value="Morphology"/>
+      </mapping>
+    </element>
+    <element id="BodyStructure.location">
+      <path value="BodyStructure.location"/>
+      <comment value="Not used in this profile (prohibited by BodyStructure (EU core)); use `extension:includedStructure.extension:structure` instead."/>
+      <max value="0"/>
+    </element>
+    <element id="BodyStructure.locationQualifier">
+      <path value="BodyStructure.locationQualifier"/>
+      <comment value="Not used in this profile (prohibited by BodyStructure (EU core)); use `extension:includedStructure.extension:laterality` and `extension:includedStructure.extension:qualifier` instead."/>
+      <max value="0"/>
+    </element>
+    <element id="BodyStructure.description">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHOULD:populate-if-known"/>
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem"/>
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:no-error"/>
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem"/>
+        </extension>
+      </extension>
+      <path value="BodyStructure.description"/>
+      <short value="Description"/>
+      <definition value="Textual description of the body structure."/>
+      <alias value="Omschrijving"/>
+      <mustSupport value="true"/>
+      <mapping>
+        <identity value="requirements-BodyStructure"/>
+        <map value="5"/>
+        <comment value="Description"/>
+      </mapping>
+      <mapping>
+        <identity value="lm-BodyStructure"/>
+        <map value="BodyStructure.description"/>
+        <comment value="Description"/>
+      </mapping>
+    </element>
+    <element id="BodyStructure.patient">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:populate"/>
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem"/>
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:handle"/>
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem"/>
+        </extension>
+      </extension>
+      <path value="BodyStructure.patient"/>
+      <short value="Patient"/>
+      <definition value="Who this is about."/>
+      <alias value="Patiënt"/>
+      <type>
+        <code value="Reference"/>
+        <targetProfile value="http://hl7.org/fhir/StructureDefinition/Patient"/>
+        <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Patient"/>
+      </type>
+      <mustSupport value="true"/>
+      <mapping>
+        <identity value="requirements-BodyStructure"/>
+        <map value="8"/>
+        <comment value="Patient"/>
+      </mapping>
+      <mapping>
+        <identity value="lm-BodyStructure"/>
+        <map value="BodyStructure.patient"/>
+        <comment value="Patient"/>
+      </mapping>
+    </element>
+  </differential>
+</StructureDefinition>
