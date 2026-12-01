@@ -113,32 +113,7 @@
         <map value="5" />
         <comment value="Status" />
       </mapping>
-    </element>
-    <element id="Observation.category">
-      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
-        <extension url="code">
-          <valueCode value="SHOULD:populate-if-known" />
-        </extension>
-        <extension url="actor">
-          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
-        </extension>
-      </extension>
-      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
-        <extension url="code">
-          <valueCode value="SHALL:no-error" />
-        </extension>
-        <extension url="actor">
-          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
-        </extension>
-      </extension>
-      <path value="Observation.category" />
-      <mustSupport value="true" />
-      <mapping>
-        <identity value="requirements-FunctionalStatus" />
-        <map value="10" />
-        <comment value="Observation type" />
-      </mapping>
-    </element>
+    </element>    
     <element id="Observation.code">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
@@ -158,6 +133,11 @@
       </extension>
       <path value="Observation.code" />
       <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="10" />
+        <comment value="Observation type" />
+      </mapping>
     </element>
     <element id="Observation.subject">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
