@@ -191,8 +191,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-FunctionalStatus" />
-        <map value="4" />
-        <comment value="Date" />
+        <map value="9" />
+        <comment value="Observation date" />
       </mapping>
     </element>
     <element id="Observation.issued">
@@ -216,8 +216,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-FunctionalStatus" />
-        <map value="9" />
-        <comment value="Observation date" />
+        <map value="4" />
+        <comment value="Date" />
       </mapping>
     </element>
     <element id="Observation.performer">
@@ -254,6 +254,11 @@
         <identity value="requirements-FunctionalStatus" />
         <map value="17" />
         <comment value="Result" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="23" />
+        <comment value="Result (coding)" />
       </mapping>
     </element>
     <element id="Observation.note">
