@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BodyStructure xmlns="http://hl7.org/fhir">
+  <id value="nl-core-BodyStructure-01" />
+  <meta>
+    <profile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-BodyStructure" />
+  </meta>
+  <language value="nl" />
+  <text>
+    <status value="extensions" />
+    <div xmlns="http://www.w3.org/1999/xhtml" lang="nl" xml:lang="nl">
+      <p><b>Lichaamsstructuur</b></p>
+      <ul>
+        <li><b>Geïncludeerde structuur 1</b>
+          <ul>
+            <li><b>Structuur</b>: pols (SNOMED 8205005)</li>
+            <li><b>Lateraliteit</b>: links (SNOMED 7771000)</li>
+            <li><b>Locatieduiding</b>: dorsaal (SNOMED 255554000)</li>
+            <li><b>Locatieduiding</b>: proximaal (SNOMED 40415009)</li>
+          </ul>
+        </li>
+        <li><b>Geïncludeerde structuur 2</b>
+          <ul>
+            <li><b>Structuur</b>: structuur van antebrachium (SNOMED 14975008)</li>
+            <li><b>Lateraliteit</b>: links (SNOMED 7771000)</li>
+            <li><b>Locatieduiding</b>: distaal (SNOMED 46053002)</li>
+          </ul>
+        </li>
+        <li><b>Morfologie</b>: blaar (SNOMED 339008)</li>
+        <li><b>Omschrijving</b>: Blaar aan de dorsale, proximale zijde van de linkerpols, doorlopend tot distaal op de linkeronderarm.</li>
+        <li><b>Patiënt</b>: Voorbeeldpatiënt (nl-core-Patient-01)</li>
+      </ul>
+    </div>
+  </text>
+  <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-BodyStructure.includedStructure">
+    <extension url="structure">
+      <valueCodeableConcept>
+        <coding>
+          <system value="http://snomed.info/sct" />
+          <code value="8205005" />
+          <display value="pols" />
+        </coding>
+      </valueCodeableConcept>
+    </extension>
+    <extension url="laterality">
+      <valueCodeableConcept>
+        <coding>
+          <system value="http://snomed.info/sct" />
+          <code value="7771000" />
+          <display value="links" />
+        </coding>
+      </valueCodeableConcept>
+    </extension>
+    <extension url="qualifier">
+      <valueCodeableConcept>
+        <coding>
+          <system value="http://snomed.info/sct" />
+          <code value="255554000" />
+          <display value="dorsaal" />
+        </coding>
+      </valueCodeableConcept>
+    </extension>
+    <extension url="qualifier">
+      <valueCodeableConcept>
+        <coding>
+          <system value="http://snomed.info/sct" />
+          <code value="40415009" />
+          <display value="proximaal" />
+        </coding>
+      </valueCodeableConcept>
+    </extension>
+  </extension>
+  <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-BodyStructure.includedStructure">
+    <extension url="structure">
+      <valueCodeableConcept>
+        <coding>
+          <system value="http://snomed.info/sct" />
+          <code value="14975008" />
+          <display value="structuur van antebrachium" />
+        </coding>
+      </valueCodeableConcept>
+    </extension>
+    <extension url="laterality">
+      <valueCodeableConcept>
+        <coding>
+          <system value="http://snomed.info/sct" />
+          <code value="7771000" />
+          <display value="links" />
+        </coding>
+      </valueCodeableConcept>
+    </extension>
+    <extension url="qualifier">
+      <valueCodeableConcept>
+        <coding>
+          <system value="http://snomed.info/sct" />
+          <code value="46053002" />
+          <display value="distaal" />
+        </coding>
+      </valueCodeableConcept>
+    </extension>
+  </extension>
+  <morphology>
+    <coding>
+      <system value="http://snomed.info/sct" />
+      <code value="339008" />
+      <display value="blaar" />
+    </coding>
+  </morphology>
+  <description value="Blaar aan de dorsale, proximale zijde van de linkerpols, doorlopend tot distaal op de linkeronderarm." />
+  <patient>
+    <reference value="Patient/nl-core-Patient-01" />
+    <display value="Voorbeeldpatiënt" />
+  </patient>
+</BodyStructure>
