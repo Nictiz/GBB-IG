@@ -189,6 +189,12 @@ menu:
       Afsprakenmodel: StructureDefinition-LogicalModelPractitionerRole.html
       FHIR-profiel: StructureDefinition-nl-core-PractitionerRole.html
   Artefacten: artifacts.html
+  Proeftuin: 
+    FunctioneleStatus:
+      Overzicht: FunctionalStatus.html
+      Requirements: Requirements-FunctionalStatus.html
+      FHIR-profiel: StructureDefinition-nl-core-FunctionalStatus.html
+    Terminologie tabel: terminology-table.html
 
 # ╭───────────────────────────Less Common Implementation Guide Properties──────────────────────────╮
 # │  Uncomment the properties below to configure additional properties on the ImplementationGuide  │
