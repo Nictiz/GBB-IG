@@ -269,7 +269,7 @@
       <path value="Observation.value[x]" />
       <slicing>
         <discriminator>
-          <type value="value" />
+          <type value="type" />
           <path value="$this" />
         </discriminator>
         <rules value="open" />
