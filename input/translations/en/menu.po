@@ -44,7 +44,7 @@ msgid "Device"
 msgstr "Device"
 
 msgid "FunctioneleStatus"
-msgstr "FunctionalStatus"
+msgstr "FunctionalAbility"
 
 msgid "Gezondheidstoestand"
 msgstr "Condition"

@@ -135,10 +135,10 @@ menu:
       Afsprakenmodel: StructureDefinition-LogicalModelDevice.html
       FHIR-profiel: StructureDefinition-nl-core-Device.html
     FunctioneleStatus:
-      Overzicht: FunctionalStatus.html
-      Requirements: Requirements-FunctionalStatus.html
-      Afsprakenmodel: StructureDefinition-LogicalModelFunctionalStatus.html
-      FHIR-profiel: StructureDefinition-nl-core-FunctionalStatus.html
+      Overzicht: FunctionalAbility.html
+      Requirements: Requirements-FunctionalAbility.html
+      Afsprakenmodel: StructureDefinition-LogicalModelFunctionalAbility.html
+      FHIR-profiel: StructureDefinition-nl-core-FunctionalAbility.html
     Gezondheidstoestand:
       Overzicht: Condition.html
       Requirements: Requirements-Condition.html
@@ -191,9 +191,9 @@ menu:
   Artefacten: artifacts.html
   Proeftuin: 
     FunctioneleStatus:
-      Overzicht: FunctionalStatus.html
-      Requirements: Requirements-FunctionalStatus.html
-      FHIR-profiel: StructureDefinition-nl-core-FunctionalStatus.html
+      Overzicht: FunctionalAbility.html
+      Requirements: Requirements-FunctionalAbility.html
+      FHIR-profiel: StructureDefinition-nl-core-FunctionalAbility.html
     Terminologie tabel: terminology-table.html
 
 # ╭───────────────────────────Less Common Implementation Guide Properties──────────────────────────╮

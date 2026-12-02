@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StructureDefinition xmlns="http://hl7.org/fhir">
-  <id value="nl-core-FunctionalStatus" />
-  <url value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-FunctionalStatus" />
-  <name value="NlcoreFunctionalStatus" />
-  <title value="nl core FunctionalStatus" />
+  <id value="nl-core-FunctionalAbility" />
+  <url value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-FunctionalAbility" />
+  <name value="NlcoreFunctionalAbility" />
+  <title value="nl core FunctionalAbility" />
   <status value="draft" />
   <publisher value="Nictiz" />
   <contact>
@@ -15,18 +15,18 @@
     </telecom>
   </contact>
   <description value="[TODO]" />
-  <purpose value="This profile is the FHIR implementation of the general building block [FunctionalStatus](http://ig.nictiz.nl/gbb/FunctionalStatus)." />
+  <purpose value="This profile is the FHIR implementation of the general building block [FunctionalAbility](http://ig.nictiz.nl/gbb/FunctionalAbility)." />
   <copyright value="Copyright and related rights waived via CC0, https://creativecommons.org/publicdomain/zero/1.0/. This does not apply to information from third parties, for example a medical terminology system. The implementer alone is responsible for identifying and obtaining any necessary licenses or authorizations to utilize third party IP in connection with the specification or otherwise." />
   <fhirVersion value="4.0.1" />
   <mapping>
-    <identity value="requirements-FunctionalStatus" />
-    <uri value="http://ig.nictiz.nl/gbb/Requirements/FunctionalStatus" />
-    <name value="Information requirements for FunctionalStatus" />
+    <identity value="requirements-FunctionalAbility" />
+    <uri value="http://ig.nictiz.nl/gbb/Requirements/FunctionalAbility" />
+    <name value="Information requirements for FunctionalAbility" />
   </mapping>
   <mapping>
-    <identity value="lm-FunctionalStatus" />
-    <uri value="http://ig.nictiz.nl/gbb/StructureDefinition/LogicalModelFunctionalStatus" />
-    <name value="Logical model for FunctionalStatus" />
+    <identity value="lm-FunctionalAbility" />
+    <uri value="http://ig.nictiz.nl/gbb/StructureDefinition/LogicalModelFunctionalAbility" />
+    <name value="Logical model for FunctionalAbility" />
   </mapping>
   <kind value="resource" />
   <abstract value="false" />
@@ -36,7 +36,7 @@
   <differential>
     <element id="Observation">
       <path value="Observation" />
-      <short value="FunctionalStatus" />
+      <short value="FunctionalAbility" />
       <alias value="FunctioneleStatus" />
     </element>
     <element id="Observation.language">
@@ -59,7 +59,7 @@
       <path value="Observation.language" />
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-FunctionalStatus" />
+        <identity value="requirements-FunctionalAbility" />
         <map value="7" />
         <comment value="Language" />
       </mapping>
@@ -84,7 +84,7 @@
       <path value="Observation.identifier" />
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-FunctionalStatus" />
+        <identity value="requirements-FunctionalAbility" />
         <map value="2" />
         <comment value="Identificationcode" />
       </mapping>
@@ -109,7 +109,7 @@
       <path value="Observation.status" />
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-FunctionalStatus" />
+        <identity value="requirements-FunctionalAbility" />
         <map value="5" />
         <comment value="Status" />
       </mapping>
@@ -135,22 +135,22 @@
       <comment value="[DISCLAIMER]: exacte waardelijsten zullen aangegeven worden onder het tabje &quot;Proeftuin&quot; &gt; &quot;terminologie tabel&quot;&#xD;&#xA;&#xD;&#xA;*All* code-value and, if present, component.code-component.value pairs need to be taken into account to correctly understand the meaning of the observation." />
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-FunctionalStatus" />
+        <identity value="requirements-FunctionalAbility" />
         <map value="10" />
         <comment value="Observation type" />
       </mapping>
       <mapping>
-        <identity value="requirements-FunctionalStatus" />
+        <identity value="requirements-FunctionalAbility" />
         <map value="32" />
         <comment value="Type fysieke of mentale functie" />
       </mapping>
       <mapping>
-        <identity value="requirements-FunctionalStatus" />
+        <identity value="requirements-FunctionalAbility" />
         <map value="33" />
         <comment value="Type fysieke of mentale functie - ICF" />
       </mapping>
       <mapping>
-        <identity value="requirements-FunctionalStatus" />
+        <identity value="requirements-FunctionalAbility" />
         <map value="34" />
         <comment value="Type fysieke of mentale functie - SNOMED" />
       </mapping>
@@ -180,7 +180,7 @@
       </type>
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-FunctionalStatus" />
+        <identity value="requirements-FunctionalAbility" />
         <map value="1" />
         <comment value="Subject of care" />
       </mapping>
@@ -206,12 +206,12 @@
       <min value="1" />
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-FunctionalStatus" />
+        <identity value="requirements-FunctionalAbility" />
         <map value="9" />
         <comment value="Observation date" />
       </mapping>
       <mapping>
-        <identity value="requirements-FunctionalStatus" />
+        <identity value="requirements-FunctionalAbility" />
         <map value="35" />
         <comment value="Evaluatiemoment van fysieke of mentale functie" />
       </mapping>
@@ -236,7 +236,7 @@
       <path value="Observation.issued" />
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-FunctionalStatus" />
+        <identity value="requirements-FunctionalAbility" />
         <map value="4" />
         <comment value="Issued date" />
       </mapping>
@@ -244,7 +244,7 @@
     <element id="Observation.performer">
       <path value="Observation.performer" />
       <mapping>
-        <identity value="requirements-FunctionalStatus" />
+        <identity value="requirements-FunctionalAbility" />
         <map value="3" />
         <comment value="Author" />
       </mapping>
@@ -277,7 +277,7 @@
       <min value="1" />
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-FunctionalStatus" />
+        <identity value="requirements-FunctionalAbility" />
         <map value="17" />
         <comment value="Result" />
       </mapping>
@@ -290,22 +290,22 @@
       </type>
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-FunctionalStatus" />
+        <identity value="requirements-FunctionalAbility" />
         <map value="23" />
         <comment value="Result (code)" />
       </mapping>
       <mapping>
-        <identity value="lm-FunctionalStatus" />
+        <identity value="lm-FunctionalAbility" />
         <map value="37" />
         <comment value="De mate van zelfstandig uitvoeren van fysieke of mentale functie" />
       </mapping>
       <mapping>
-        <identity value="requirements-FunctionalStatus" />
+        <identity value="requirements-FunctionalAbility" />
         <map value="38" />
         <comment value="De mate van zelfstandig uitvoeren van fysieke of mentale functie -ICF" />
       </mapping>
       <mapping>
-        <identity value="requirements-FunctionalStatus" />
+        <identity value="requirements-FunctionalAbility" />
         <map value="39" />
         <comment value="De mate van zelfstandig uitvoeren van fysieke of mentale functie - SNOMED" />
       </mapping>
@@ -333,7 +333,7 @@
     <element id="Observation.note.text">
       <path value="Observation.note.text" />
       <mapping>
-        <identity value="requirements-FunctionalStatus" />
+        <identity value="requirements-FunctionalAbility" />
         <map value="28" />
         <comment value="Note" />
       </mapping>
@@ -358,7 +358,7 @@
       <path value="Observation.bodySite" />
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-FunctionalStatus" />
+        <identity value="requirements-FunctionalAbility" />
         <map value="16" />
         <comment value="Body location" />
       </mapping>
@@ -374,12 +374,12 @@
       <mustSupport value="true" />
       <isModifier value="false" />
       <mapping>
-        <identity value="requirements-FunctionalStatus" />
+        <identity value="requirements-FunctionalAbility" />
         <map value="16" />
         <comment value="Body location" />
       </mapping>
       <mapping>
-        <identity value="requirements-FunctionalStatus" />
+        <identity value="requirements-FunctionalAbility" />
         <map value="43" />
         <comment value="Lichaamslocatie waarop functie betrekking heeft" />
       </mapping>
