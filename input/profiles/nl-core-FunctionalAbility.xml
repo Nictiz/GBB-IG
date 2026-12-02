@@ -132,7 +132,7 @@
         </extension>
       </extension>
       <path value="Observation.code" />
-      <comment value="[DISCLAIMER]: exacte waardelijsten zullen aangegeven worden onder het tabje &quot;Proeftuin&quot; &gt; &quot;terminologie tabel&quot;&#xD;&#xA;&#xD;&#xA;*All* code-value and, if present, component.code-component.value pairs need to be taken into account to correctly understand the meaning of the observation." />
+      <definition value="[DISCLAIMER]: exacte waardelijsten zullen aangegeven worden onder het tabje &quot;Proeftuin&quot; &gt; &quot;terminologie tabel&quot;&#xD;&#xA;&#xD;&#xA;Describes what was observed. Sometimes this is called the observation &quot;name&quot;." />
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-FunctionalAbility" />
@@ -301,6 +301,7 @@
       </extension>
       <path value="Observation.value[x]" />
       <sliceName value="valueCodeableConcept" />
+      <definition value="[DISCLAIMER]: exacte waardelijsten zullen aangegeven worden onder het tabje &quot;Proeftuin&quot; &gt; &quot;terminologie tabel&quot;&#xD;&#xA;&#xD;&#xA;The information determined as a result of making the observation, if the information has a simple value." />
       <type>
         <code value="CodeableConcept" />
       </type>
@@ -398,7 +399,7 @@
       </extension>
       <path value="Observation.bodySite.extension" />
       <sliceName value="bodyStructureReference" />
-      <comment value="[DISCLAIMER]: SBB-BodyStructure is nog in ontwikkeling&#xD;&#xA;&#xD;&#xA;There can be no stigma associated with the use of extensions by any application, project, or standard - regardless of the institution or jurisdiction that uses or defines the extensions.  The use of extensions is what allows the FHIR specification to retain a core level of simplicity for everyone." />
+      <definition value="[DISCLAIMER]: SBB-BodyStructure is nog in ontwikkeling&#xD;&#xA;&#xD;&#xA;Record details about the anatomical location of a specimen or body part. This resource may be used when a coded concept does not provide the necessary detail needed for the use case." />
       <type>
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/bodySite" />
