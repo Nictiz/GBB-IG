@@ -132,7 +132,7 @@
         </extension>
       </extension>
       <path value="Observation.code" />
-      <definition value="[DISCLAIMER]: exacte waardelijsten zullen aangegeven worden onder het tabje &quot;Proeftuin&quot; &gt; &quot;terminologie tabel&quot;&#xD;&#xA;&#xD;&#xA;Describes what was observed. Sometimes this is called the observation &quot;name&quot;." />
+      <short value="Type of observation (code / type). [DISCLAIMER]: exacte waardelijsten zullen aangegeven worden onder het tabje &quot;Proeftuin&quot; &gt; &quot;terminologie tabel&quot;" />
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-FunctionalAbility" />
@@ -301,7 +301,7 @@
       </extension>
       <path value="Observation.value[x]" />
       <sliceName value="valueCodeableConcept" />
-      <definition value="[DISCLAIMER]: exacte waardelijsten zullen aangegeven worden onder het tabje &quot;Proeftuin&quot; &gt; &quot;terminologie tabel&quot;&#xD;&#xA;&#xD;&#xA;The information determined as a result of making the observation, if the information has a simple value." />
+      <short value="Actual result. [DISCLAIMER]: exacte waardelijsten zullen aangegeven worden onder het tabje &quot;Proeftuin&quot; &gt; &quot;terminologie tabel&quot;" />
       <type>
         <code value="CodeableConcept" />
       </type>
@@ -399,7 +399,7 @@
       </extension>
       <path value="Observation.bodySite.extension" />
       <sliceName value="bodyStructureReference" />
-      <definition value="[DISCLAIMER]: SBB-BodyStructure is nog in ontwikkeling&#xD;&#xA;&#xD;&#xA;Record details about the anatomical location of a specimen or body part. This resource may be used when a coded concept does not provide the necessary detail needed for the use case." />
+      <short value="Target anatomic location or structure. [DISCLAIMER]: SBB-BodyStructure is nog in ontwikkeling" />
       <type>
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/bodySite" />
