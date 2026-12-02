@@ -206,12 +206,12 @@
       <mapping>
         <identity value="requirements-HumanName" />
         <map value="4" />
-        <comment value="Name assembly order" />
+        <comment value="Family name" />
       </mapping>
       <mapping>
         <identity value="lm-HumanName" />
-        <map value="HumanName.nameUsage" />
-        <comment value="Name assembly order" />
+        <map value="HumanName.family" />
+        <comment value="fullFamily" />
       </mapping>
     </element>
     <element id="HumanName.family.extension:humanNameOwnPrefix">
