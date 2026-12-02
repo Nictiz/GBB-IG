@@ -113,7 +113,7 @@
         <map value="5" />
         <comment value="Status" />
       </mapping>
-    </element>    
+    </element>
     <element id="Observation.code">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
@@ -132,11 +132,27 @@
         </extension>
       </extension>
       <path value="Observation.code" />
+      <comment value="[DISCLAIMER]: exacte waardelijsten zullen aangegeven worden onder het tabje &quot;Proeftuin&quot; &gt; &quot;terminologie tabel&quot;&#xD;&#xA;&#xD;&#xA;*All* code-value and, if present, component.code-component.value pairs need to be taken into account to correctly understand the meaning of the observation." />
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-FunctionalStatus" />
         <map value="10" />
         <comment value="Observation type" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="32" />
+        <comment value="Type fysieke of mentale functie" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="33" />
+        <comment value="Type fysieke of mentale functie - ICF" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="34" />
+        <comment value="Type fysieke of mentale functie - SNOMED" />
       </mapping>
     </element>
     <element id="Observation.subject">
@@ -157,11 +173,10 @@
         </extension>
       </extension>
       <path value="Observation.subject" />
+      <min value="1" />
       <type>
         <code value="Reference" />
         <targetProfile value="http://hl7.org/fhir/StructureDefinition/Patient" />
-        <targetProfile value="http://hl7.org/fhir/StructureDefinition/Group" />
-        <targetProfile value="http://hl7.org/fhir/StructureDefinition/Device" />
       </type>
       <mustSupport value="true" />
       <mapping>
@@ -188,11 +203,17 @@
         </extension>
       </extension>
       <path value="Observation.effective[x]" />
+      <min value="1" />
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-FunctionalStatus" />
         <map value="9" />
         <comment value="Observation date" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="35" />
+        <comment value="Evaluatiemoment van fysieke of mentale functie" />
       </mapping>
     </element>
     <element id="Observation.issued">
@@ -217,7 +238,7 @@
       <mapping>
         <identity value="requirements-FunctionalStatus" />
         <map value="4" />
-        <comment value="Date" />
+        <comment value="Issued date" />
       </mapping>
     </element>
     <element id="Observation.performer">
@@ -246,19 +267,47 @@
         </extension>
       </extension>
       <path value="Observation.value[x]" />
-      <type>
-        <code value="CodeableConcept" />
-      </type>
+      <slicing>
+        <discriminator>
+          <type value="value" />
+          <path value="$this" />
+        </discriminator>
+        <rules value="open" />
+      </slicing>
+      <min value="1" />
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-FunctionalStatus" />
         <map value="17" />
         <comment value="Result" />
       </mapping>
+    </element>
+    <element id="Observation.value[x]:valueCodeableConcept">
+      <path value="Observation.value[x]" />
+      <sliceName value="valueCodeableConcept" />
+      <type>
+        <code value="CodeableConcept" />
+      </type>
+      <mustSupport value="true" />
       <mapping>
         <identity value="requirements-FunctionalStatus" />
         <map value="23" />
-        <comment value="Result (coding)" />
+        <comment value="Result (code)" />
+      </mapping>
+      <mapping>
+        <identity value="lm-FunctionalStatus" />
+        <map value="37" />
+        <comment value="De mate van zelfstandig uitvoeren van fysieke of mentale functie" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="38" />
+        <comment value="De mate van zelfstandig uitvoeren van fysieke of mentale functie -ICF" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="39" />
+        <comment value="De mate van zelfstandig uitvoeren van fysieke of mentale functie - SNOMED" />
       </mapping>
     </element>
     <element id="Observation.note">
@@ -312,6 +361,27 @@
         <identity value="requirements-FunctionalStatus" />
         <map value="16" />
         <comment value="Body location" />
+      </mapping>
+    </element>
+    <element id="Observation.bodySite.extension:bodyStructureReference">
+      <path value="Observation.bodySite.extension" />
+      <sliceName value="bodyStructureReference" />
+      <comment value="[DISCLAIMER]: SBB-BodyStructure is nog in ontwikkeling&#xD;&#xA;&#xD;&#xA;There can be no stigma associated with the use of extensions by any application, project, or standard - regardless of the institution or jurisdiction that uses or defines the extensions.  The use of extensions is what allows the FHIR specification to retain a core level of simplicity for everyone." />
+      <type>
+        <code value="Extension" />
+        <profile value="http://hl7.org/fhir/StructureDefinition/bodySite" />
+      </type>
+      <mustSupport value="true" />
+      <isModifier value="false" />
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="16" />
+        <comment value="Body location" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-FunctionalStatus" />
+        <map value="43" />
+        <comment value="Lichaamslocatie waarop functie betrekking heeft" />
       </mapping>
     </element>
   </differential>
