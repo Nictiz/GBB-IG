@@ -518,6 +518,14 @@
         <comment value="Start date and, if applicable, time" />
       </mapping>
     </element>
+    <element id="AllergyIntolerance.recordedDate">
+      <path value="AllergyIntolerance.recordedDate" />
+      <mapping>
+        <identity value="requirements-AllergyIntolerance" />
+        <map value="7" />
+        <comment value="Date and if applicable time of object" />
+      </mapping>
+    </element>
     <element id="AllergyIntolerance.recorder">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
