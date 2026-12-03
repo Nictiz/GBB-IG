@@ -90,6 +90,15 @@
       </mapping>
     </element>
     <element id="AllergyIntolerance.extension:abatement">
+      <path value="AllergyIntolerance.extension" />
+      <sliceName value="abatement" />
+      <definition value="Date of resolution of the allergy (e.g. when the clinician deemed there is no longer any need to track the underlying condition)" />
+      <type>
+        <code value="Extension" />
+        <profile value="http://hl7.org/fhir/StructureDefinition/allergyintolerance-abatement" />
+      </type>
+    </element>
+    <element id="AllergyIntolerance.extension:abatement.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
           <valueCode value="SHOULD:populate-if-known" />
@@ -106,17 +115,9 @@
           <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
         </extension>
       </extension>
-      <path value="AllergyIntolerance.extension" />
-      <sliceName value="abatement" />
-      <definition value="Date of resolution of the allergy (e.g. when the clinician deemed there is no longer any need to track the underlying condition)" />
-      <type>
-        <code value="Extension" />
-        <profile value="http://hl7.org/fhir/StructureDefinition/allergyintolerance-abatement" />
-      </type>
-    </element>
-    <element id="AllergyIntolerance.extension:abatement.value[x]">
       <path value="AllergyIntolerance.extension.value[x]" />
       <short value="When the allergy or intolerance resolved" />
+      <alias value="EindDatumTijd" />
       <mapping>
         <identity value="requirements-AllergyIntolerance" />
         <map value="EU-08" />
@@ -570,6 +571,9 @@
         </extension>
       </extension>
       <path value="AllergyIntolerance.onset[x]" />
+      <short value="Date of onset" />
+      <alias value="BeginDatumTijd" />
+      <mustSupport value="true" />
       <mapping>
         <identity value="requirements-AllergyIntolerance" />
         <map value="EU-07" />
