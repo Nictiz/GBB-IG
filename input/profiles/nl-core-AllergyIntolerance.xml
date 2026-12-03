@@ -581,6 +581,28 @@
         <comment value="DiagnostischInzichtDatum" />
       </mapping>
     </element>
+    <element id="AllergyIntolerance.recordedDate">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHOULD:populate-if-known" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:no-error" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="AllergyIntolerance.recordedDate" />
+      <short value="Date of record" />
+      <alias value="RegistratieDatumTijd" />
+      <mustSupport value="true" />
+    </element>
     <element id="AllergyIntolerance.recorder">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
