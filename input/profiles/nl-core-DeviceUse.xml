@@ -90,8 +90,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="MedischHulpmiddel.identificatienummer" />
-        <comment value="Mapping to logical model element MedischHulpmiddel.identificatienummer." />
+        <map value="DeviceUseStatement.identifier" />
+        <comment value="Mapping to logical model element DeviceUseStatement.identifier" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.status">
@@ -120,8 +120,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="MedischHulpmiddel.status" />
-        <comment value="Mapping to logical model element MedischHulpmiddel.status." />
+        <map value="DeviceUseStatement.status" />
+        <comment value="Mapping to logical model element DeviceUseStatement.status" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.subject">
@@ -155,8 +155,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="MedischHulpmiddel.patient" />
-        <comment value="Mapping to logical model element MedischHulpmiddel.patient." />
+        <map value="DeviceUseStatement.subject" />
+        <comment value="Mapping to logical model element DeviceUseStatement.subject" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.timing[x]">
@@ -198,8 +198,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="MedischHulpmiddel.periode" />
-        <comment value="Mapping to logical model element MedischHulpmiddel.periode." />
+        <map value="DeviceUseStatement.timing" />
+        <comment value="Mapping to logical model element DeviceUseStatement.timing" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.recordedOn">
@@ -228,8 +228,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="MedischHulpmiddel.registratieDatumTijd" />
-        <comment value="Mapping to logical model element MedischHulpmiddel.registratieDatumTijd." />
+        <map value="DeviceUseStatement.recordedOn" />
+        <comment value="Mapping to logical model element DeviceUseStatement.recordedOn" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.source">
@@ -262,6 +262,11 @@
         <identity value="requirements-DeviceUse" />
         <map value="DEVICEUSE-07" />
         <comment value="Mapping to information requirement DEVICEUSE-07." />
+      </mapping>
+      <mapping>
+        <identity value="lm-DeviceUse" />
+        <map value="DeviceUseStatement.source[x]" />
+        <comment value="Mapping to logical model element DeviceUseStatement.source[x]" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.device">
@@ -309,8 +314,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="MedischHulpmiddel.device" />
-        <comment value="Mapping to logical model element MedischHulpmiddel.device." />
+        <map value="DeviceUseStatement.device" />
+        <comment value="Mapping to logical model element DeviceUseStatement.device" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.reasonCode">
@@ -339,8 +344,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="MedischHulpmiddel.redenVanGebruik" />
-        <comment value="Mapping to logical model element MedischHulpmiddel.redenVanGebruik." />
+        <map value="DeviceUseStatement.reasonCode" />
+        <comment value="Mapping to logical model element DeviceUseStatement.reasonCode" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.reasonReference">
@@ -386,8 +391,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="MedischHulpmiddel.motivatieVanGebruik[x]" />
-        <comment value="Mapping to logical model element MedischHulpmiddel.motivatieVanGebruik[x]." />
+        <map value="DeviceUseStatement.reasonReference[x]" />
+        <comment value="Mapping to logical model element DeviceUseStatement.reasonReference[x]." />
       </mapping>
     </element>
     <element id="DeviceUseStatement.bodySite">
@@ -431,8 +436,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="MedischHulpmiddel.anatomischeLocatie" />
-        <comment value="Mapping to logical model element MedischHulpmiddel.anatomischeLocatie." />
+        <map value="DeviceUseStatement.bodySite" />
+        <comment value="Mapping to logical model element DeviceUseStatement.bodySite" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.note.text">
@@ -461,8 +466,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="MedischHulpmiddel.toelichting" />
-        <comment value="Mapping to logical model element MedischHulpmiddel.toelichting." />
+        <map value="DeviceUseStatement.note" />
+        <comment value="Mapping to logical model element DeviceUseStatement.note" />
       </mapping>
     </element>
   </differential>
