@@ -406,6 +406,17 @@
       </mapping>
     </element>
     <element id="Observation.bodySite.extension:bodyStructureReference">
+      <path value="Observation.bodySite.extension" />
+      <sliceName value="bodyStructureReference" />
+      <short value="Target anatomic location or structure. [DISCLAIMER]: SBB-BodyStructure is nog in ontwikkeling" />
+      <type>
+        <code value="Extension" />
+        <profile value="http://hl7.org/fhir/StructureDefinition/bodySite" />
+      </type>
+      <mustSupport value="false" />
+      <isModifier value="false" />
+    </element>
+    <element id="Observation.bodySite.extension:bodyStructureReference.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
           <valueCode value="SHOULD:populate-if-known" />
@@ -422,15 +433,8 @@
           <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
         </extension>
       </extension>
-      <path value="Observation.bodySite.extension" />
-      <sliceName value="bodyStructureReference" />
-      <short value="Target anatomic location or structure. [DISCLAIMER]: SBB-BodyStructure is nog in ontwikkeling" />
-      <type>
-        <code value="Extension" />
-        <profile value="http://hl7.org/fhir/StructureDefinition/bodySite" />
-      </type>
+      <path value="Observation.bodySite.extension.value[x]" />
       <mustSupport value="true" />
-      <isModifier value="false" />
       <mapping>
         <identity value="requirements-FunctionalAbility" />
         <map value="16" />
