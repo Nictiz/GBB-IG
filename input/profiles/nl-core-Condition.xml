@@ -63,11 +63,13 @@
       <mustSupport value="true"/>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-7" />
+        <map value="13" />
+        <comment value="Language" />
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.language"/>
+        <comment value="Language" />
       </mapping>
     </element>
     <element id="Condition.extension">
@@ -124,11 +126,13 @@
       <mustSupport value="true"/>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-18" />
+        <map value="38" />
+        <comment value="External resources" />
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.relatedArtifact"/>
+        <comment value="External resources" />
       </mapping>
     </element>
     <element id="Condition.identifier">
@@ -153,11 +157,18 @@
       <mustSupport value="true"/>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-2" />
+        <map value="3" />
+        <comment value="Identifier" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Condition" />
+        <map value="4" />
+        <comment value="Episode identifier" />
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.identifier"/>
+        <comment value="Identifier" />
       </mapping>
     </element>
     <element id="Condition.clinicalStatus">
@@ -186,11 +197,13 @@
       </binding>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-5" />
+        <map value="10" />
+        <comment value="Status" />
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.clinicalStatus"/>
+        <comment value="Clinical status" />
       </mapping>
     </element>
     <element id="Condition.verificationStatus">
@@ -218,15 +231,18 @@
       </binding>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-5" />
+        <map value="34" />
+        <comment value="Assertion status of diagnosis" />
       </mapping>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-16" />
+        <map value="35" />
+        <comment value="Verification status" />
       </mapping>
       <mapping>
         <identity value="lm-Condition" />
         <map value="Condition.verificationStatus" />
+        <comment value="Verification status" />
       </mapping>
     </element>
     <element id="Condition.category">
@@ -251,11 +267,18 @@
       <mustSupport value="true"/>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-11" />
+        <map value="24" />
+        <comment value="Category" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Condition" />
+        <map value="25" />
+        <comment value="Category" />
       </mapping>
       <mapping>
         <identity value="lm-Condition" />
         <map value="Condition.category" />
+        <comment value="Category" />
       </mapping>
     </element>
     <element id="Condition.severity">
@@ -279,11 +302,18 @@
       <mustSupport value="true"/>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-13" />
+        <map value="28" />
+        <comment value="Severity" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Condition" />
+        <map value="29" />
+        <comment value="Severity of diagnosis" />
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.severity"/>
+        <comment value="Severity" />
       </mapping>
     </element>
     <element id="Condition.code">
@@ -331,11 +361,28 @@
       </binding>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-8" />
+        <map value="14" />
+        <comment value="Problem" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Condition" />
+        <map value="15" />
+        <comment value="Problem/Diagnosis" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Condition" />
+        <map value="17" />
+        <comment value="Care episode title" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Condition" />
+        <map value="18" />
+        <comment value="Name of the diagnosis" />
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.code"/>
+        <comment value="Condition code" />
       </mapping>
     </element>
     <element id="Condition.code.text">
@@ -359,11 +406,13 @@
       <mustSupport value="true"/>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-20" />
+        <map value="16" />
+        <comment value="Name of the problem" />
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.code"/>
+        <comment value="Condition code" />
       </mapping>
     </element>
     <element id="Condition.bodySite">
@@ -445,11 +494,23 @@
       <mustSupport value="true"/>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-14" />
+        <map value="30" />
+        <comment value="Anatomical location" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Condition" />
+        <map value="31" />
+        <comment value="Anatomical location" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Condition" />
+        <map value="32" />
+        <comment value="Laterality" />
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.bodySite"/>
+        <comment value="Body site" />
       </mapping>
     </element>
     <element id="Condition.subject">
@@ -478,11 +539,13 @@
       <mustSupport value="true"/>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-1" />
+        <map value="1" />
+        <comment value="Patient" />
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.subject.patient"/>
+        <comment value="Subject of the condition" />
       </mapping>
     </element>
     <element id="Condition.onset[x]">
@@ -539,11 +602,18 @@
       <mustSupport value="true"/>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-9" />
+        <map value="19" />
+        <comment value="Date of onset" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Condition" />
+        <map value="20" />
+        <comment value="Onset date of the problem" />
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.onset"/>
+        <comment value="Onset date" />
       </mapping>
     </element>
     <element id="Condition.abatement[x]">
@@ -600,11 +670,18 @@
       <mustSupport value="true"/>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-10" />
+        <map value="22" />
+        <comment value="End date of the condition" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Condition" />
+        <map value="23" />
+        <comment value="End date of the care episode" />
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.abatement"/>
+        <comment value="Abatement date" />
       </mapping>
     </element>
     <element id="Condition.recordedDate">
@@ -629,11 +706,18 @@
       <mustSupport value="true"/>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-4" />
+        <map value="8" />
+        <comment value="Date of registration" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Condition" />
+        <map value="9" />
+        <comment value="Date of registration of the episode" />
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.recordedDate"/>
+        <comment value="Date of registration" />
       </mapping>
     </element>
     <element id="Condition.recorder">
@@ -664,11 +748,13 @@
       <mustSupport value="true"/>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-3" />
+        <map value="5" />
+        <comment value="PractitionerRole as the author" />
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.recorder[x]"/>
+        <comment value="Recorder" />
       </mapping>
     </element>
     <element id="Condition.asserter">
@@ -700,11 +786,18 @@
       <mustSupport value="true"/>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-6" />
+        <map value="12" />
+        <comment value="Source" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Condition" />
+        <map value="40" />
+        <comment value="Source of the information" />
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.asserter"/>
+        <comment value="Asserter" />
       </mapping>
     </element>
     <element id="Condition.stage">
@@ -750,11 +843,13 @@
       <mustSupport value="true"/>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-15" />
+        <map value="33" />
+        <comment value="Stage" />
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.stage.summary"/>
+        <comment value="Stage summary" />
       </mapping>
     </element>
     <element id="Condition.stage.type">
@@ -803,19 +898,33 @@
       <path value="Condition.note.text" />
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-12" />
+        <map value="27" />
+        <comment value="Reason for status change" />
       </mapping>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-17" />
+        <map value="36" />
+        <comment value="Contact details of the specialist" />
       </mapping>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="CON-19" />
+        <map value="37" />
+        <comment value="External practitioner" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Condition" />
+        <map value="39" />
+        <comment value="Note" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Condition" />
+        <map value="41" />
+        <comment value="Explanatory note" />
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.note"/>
+        <comment value="Note" />
       </mapping>
     </element>
   </differential>
