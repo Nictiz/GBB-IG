@@ -1,5 +1,8 @@
 {% include_relative Procedure-Concept.md %}
-<img src="lm-mindmap-Procedure.svg" alt="Vaccinatie icoon" width="100%">
+<figure class="mindmap">
+  {% include lm-mindmap-Procedure2.svg %}
+  <figcaption>Mind the map</figcaption>
+</figure>
 
 ### Bekende problemen
 

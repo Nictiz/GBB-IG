@@ -1,0 +1,43 @@
+@startmindmap
+!function $icon_nl()
+!return "<img:data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFoAAAA8CAIAAABpZzoSAAAAnklEQVR4nO3SMRHDMAAEQcs43LgLkpALl1CUKxeHQCp2Efzc/Phfn4PXuXrAXuQIOUKOkCPkCDlCjpAj5Ag5Qo6QI+QIOUKOkCPkCDlCjhhzztUbNuIdIUfIEXKEHCFHyBFyhBwhR8gRcoQcIUfIEXKEHCFHjPv7W71hI94RcoQcIUfIEXKEHCFHyBFyhBwhR8gRcoQcIUfIEXKEHPEAVKQFV0kRW5MAAAAASUVORK5CYII={scale=0.25}>"
+!endfunction
+!function $icon_eu()
+!return "<img:data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFoAAAA8CAIAAABpZzoSAAABo0lEQVR4nO2aUY6DMAxEQ7U36qE4E6ftfqBFHQgpSzzjVJr3Vwo4GTmOGWUqz6WYPx7ZAxgLywFYDsByAJYDGEWO1zJnD6GUceQYhEnTd7yWeZr3gc4yonrn8SKDzOyozlAz7TN0clRzYTf5qhbKsvJDfftuJtvPKynQ8+xtuNnxcTmsk5zmZb34LkHKUqIvlo/LYbvS+OvshnCSN1r9hNtwa0c57JH/2jJ7nr1HfN8h6xEYgdyVAmHZcb3FHDlKWHZo9kV2lMjFotkmqFFcO4BIObYWM/CdDY6NbD/B2bEOUaAIKZDI7/gWXDuA+NqhJzCuswPorR2aZlQWtzc7svxOUtyAxZLlWTDiunYAAXI0/E4qjLgx2dHwO6mEx3VXCrh2APFyiGtHLM4OwF4pYK8UsFcKuHYA9koBnVfaM+7jsySvlFU7qDnCCySqHbGpwYP7zdJzNjDFZ+Oe77h4xCn82dvQj7s0SDkM14ZeO3oOw+mNJUUp7TkMJzaW8u0fcXVok9ykZ/msZ+R/s2T5rFXyF8tQ5GfHUFgOwHIAlgOwHMAvpvnhcHRTKOQAAAAASUVORK5CYII={scale=0.25}>"
+!endfunction
+!function $icon_eu_nl()
+!return "<img:data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFoAAAA8CAIAAABpZzoSAAAB8UlEQVR4nO2ay1HDMBRFrxg6oAJYsacRqoh6oAUWrNVEaCSNsKUBs9CMxpF/MnrfGZ1djGPjO0fvvSgJeEvwyfXni/yaD+RXlIEjC/iNgwmXcTCpAadx8OEvDj41YCeOKcWW01izgJ04jBBk5o4pxRDrG20ZsXpmiIlbDejasXzsrYNiyMWx6kL18KtZ5DcKqAHgkfXqVQTlZYsCjcWVFl47DpdDfuYQUz44j2B+2vf7K+N/OYN9sRwuh3Jk509iKDfaltohpga4awcWLXa14+6/9wqJIpqhnztOPfAhMg2lMKbSO8jsaB8x2xFWA4R2kI+Y8lmAdrG0tAnjsHeW/zHdLsBF/r6UdpQRk/CawhB3lpxFZyLTTcGLjNB+xykU4zA3dyhmAY7a4Rpbduiqgf5G27PBY5BeOwiHUXU1QLJYSIZRC1nAWu1QhyCOnf3O1ivYUANUduzsd/pCfyq1owZG7aigj+NU7TClBoYdFZp7pdbUgOW9UhWIO8vWl6xLnp9+Ce9Lxagdd+jsldpUA5J7pWUdmc0CfN+zuCuiGaHa4UINcH9mWQ4jLx+ffLfrR+IjXAnFeBYYjbZC4tc/AEJMxqtGRsIOR11GaPvHhRoYtaNCIg4vamDYUcEehyM1wB2HrywwFksFYxzu1MCwo+IPEd+6o3rXmQ0AAAAASUVORK5CYII={scale=0.25}>"
+!endfunction
+<style>
+mindmapDiagram {
+  node {
+    FontSize 12
+    BackgroundColor #D9EAF7
+    LineColor #7EA6C4
+    RoundCorner 10
+  }
+  .container {
+    LineColor #356A96
+    LineThickness 2
+  }
+}
+</style>
++ **Procedure** <<container>>
+-- **feederAuditOriginatingSystemItemIds** $icon_nl()\n""Identifier""
+-- **subject** <<container>>
+--- **patient** $icon_eu()\n""Reference""
+-- **participations** $icon_eu() <<container>>
+-- **currentActionState** $icon_eu()\n""CodeableConcept""
+-- **eventContextHealthcareFacility** <<container>>
+--- **location** $icon_nl()\n""Reference""
+-- **procedureName** $icon_eu()\n""CodeableConcept""
+++ **indicationReference<U+005b>x<U+005d>** $icon_eu()\n""Reference""
+++ **method** $icon_nl()\n""CodeableConcept""
+++ **procedureDetail** <<container>>
++++ **focalDevice** <<container>>
+++++ **device** $icon_eu()\n""Reference""
++++ **anatomicalLocation** $icon_nl() <<container>>
+++ **outcome** $icon_eu()\n""CodeableConcept""
+++ **complication** $icon_eu()\n""CodeableConcept""
+++ **procedureType** $icon_nl()\n""CodeableConcept""
+@endmindmap
