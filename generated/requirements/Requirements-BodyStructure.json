@@ -1,0 +1,602 @@
+{
+  "resourceType": "Requirements",
+  "id": "BodyStructure",
+  "language": "nl",
+  "url": "http://ig.nictiz.nl/gbb/Requirements/BodyStructure",
+  "status": "active",
+  "statement": [
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "1",
+      "label": "EU: BOSTR Morfologie",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "EU: BOSTR Morphology"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Het type structuur dat wordt weergegeven door de lichaamsstructuur op BodyStructure.location. Dit kan zowel normale als afwijkende morfologieën omvatten.\n* *Onderbouwing*: Noodzakelijk om een nadere specificatie te kunnen geven binnen/van de lichaamsstructuur.\n* *Variabiliteit*: Binding Description (preferred): SNOMED CT\n* *Aanwezigheid*: 0..1\n* *Context voor toepassing*: In alle contexten relevant",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: The kind of structure being represented by the body structure at BodyStructure.location. This can define both normal and abnormal morphologies.\n* *Rationale*: This is necessary in order to provide a more detailed description of the body's structure.\n* *Variability*: Binding Description (preferred): SNOMED CT\n* *Presence*: 0..1\n* *Context for use*: Relevant in all contexts"
+              }
+            ]
+          }
+        ]
+      },
+      "source": [
+        {
+          "reference": "https://www.xt-ehr.eu/fhir/models/en/StructureDefinition-EHDSBodyStructure.html",
+          "display": "Body Structure 1.0.0"
+        },
+        {
+          "reference": "https://hl7.org/fhir/R4/bodystructure.html",
+          "display": "BodyStructure 4.0.1"
+        },
+        {
+          "reference": "https://hl7.org/FHIR/R5/bodystructure.html",
+          "display": "BodyStructure 5.0.0"
+        }
+      ]
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "2",
+      "label": "EU: BOSTR Locatie",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "EU: BOSTR Location"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Anatomische locatie\n* *Onderbouwing*: Noodzakelijk om een anatomische locatie te kunnen duiden.\n* *Variabiliteit*: Binding Description (preferred): SNOMED CT\n* *Aanwezigheid*: 0..1\n* *Context voor toepassing*: In alle contexten relevant",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Body Site\n* *Rationale*: This is necessary to be able to identify an anatomical location.\n* *Variability*: Binding Description (preferred): SNOMED CT\n* *Presence*: 0..1\n* *Context for use*: Relevant in all contexts"
+              }
+            ]
+          }
+        ]
+      },
+      "source": [
+        {
+          "reference": "https://www.xt-ehr.eu/fhir/models/en/StructureDefinition-EHDSBodyStructure.html",
+          "display": "Body Structure 1.0.0"
+        },
+        {
+          "reference": "https://hl7.org/fhir/R4/bodystructure.html",
+          "display": "BodyStructure 4.0.1"
+        }
+      ]
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "3",
+      "label": "EU: BOSTR LocatieDuiding",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "EU: BOSTR LocationQualifier"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Nadere specificatie van de lichaamsstructuur (bijv. boven, onder, distale, proximale)\n* *Onderbouwing*: Noodzakelijk om nadere specificatie van de lichaamsstructuur te kunnen specificeren.\n* *Variabiliteit*: Binding Description (preferred): SNOMED CT\n* *Aanwezigheid*: 0..*\n* *Context voor toepassing*: In alle contexten relevant",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Additional qualifier of the body structure (e.g. upper, lower, distal, proximal).\n* *Rationale*: This is necessary to specify the body structure in greater detail.\n* *Variability*: Binding Description (preferred): SNOMED CT\n* *Presence*: 0..*\n* *Context for use*: Relevant in all contexts"
+              }
+            ]
+          }
+        ]
+      },
+      "source": [
+        {
+          "reference": "https://www.xt-ehr.eu/fhir/models/en/StructureDefinition-EHDSBodyStructure.html",
+          "display": "Body Structure 1.0.0"
+        },
+        {
+          "reference": "https://hl7.org/fhir/R4/bodystructure.html",
+          "display": "BodyStructure 4.0.1"
+        }
+      ]
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "4",
+      "label": "EU: BOSTR Lateraliteit",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "EU: BOSTR Laterality"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Lateraliteit van de lichaamsstructuur (bijv. links/rechts)\n* *Onderbouwing*: Noodzakelijk om de lateraliteit van de lichaamsstructuur aan te kunnen geven.\n* *Variabiliteit*: Binding Description (preferred): SNOMED CT\n* *Aanwezigheid*: 0..1\n* *Context voor toepassing*: In alle contexten relevant",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Body structure laterality (e.g. left, right).\n* *Rationale*: This is necessary to indicate the laterality of the body's structure.\n* *Variability*: Binding Description (preferred): SNOMED CT\n* *Presence*: 0..1\n* *Context for use*: Relevant in all contexts"
+              }
+            ]
+          }
+        ]
+      },
+      "source": [
+        {
+          "reference": "https://www.xt-ehr.eu/fhir/models/en/StructureDefinition-EHDSBodyStructure.html",
+          "display": "Body Structure 1.0.0"
+        }
+      ]
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "5",
+      "label": "EU: BOSTR Omschrijving",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "EU: BOSTR Description"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Tekstuele omschrijving van de lichaamsstructuur.\n* *Onderbouwing*: Noodzakelijk om een lichaamsstructuur tekstueel te kunnen omschrijven.\n* *Aanwezigheid*: 0..1\n* *Context voor toepassing*: In alle contexten relevant",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Textual description of the body structure.\n* *Rationale*: Necessary for describing a body structure in writing.\n* *Presence*: 0..1\n* *Context for use*: Relevant in all contexts"
+              }
+            ]
+          }
+        ]
+      },
+      "source": [
+        {
+          "reference": "https://www.xt-ehr.eu/fhir/models/en/StructureDefinition-EHDSBodyStructure.html",
+          "display": "Body Structure 1.0.0"
+        },
+        {
+          "reference": "https://hl7.org/fhir/R4/bodystructure.html",
+          "display": "BodyStructure 4.0.1"
+        },
+        {
+          "reference": "https://hl7.org/FHIR/R5/bodystructure.html",
+          "display": "BodyStructure 5.0.0"
+        }
+      ]
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "6",
+      "label": "NL: BOSTR Locatie",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: BOSTR Location"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Lokalisatie op/in het lichaam.\n* *Onderbouwing*: Noodzakelijk om een locatie op/in het lichaam te kunnen duiden.\n* *Variabiliteit*: Binding Description: LocatieCodelijst, LocatieCD-O-3Codelijst\n* *Aanwezigheid*: 0..1\n* *Context voor toepassing*: In alle Nederlandse contexten relevant\n\nAanscherping van requirement [#2](#2)",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Location on/in the body.\n* *Rationale*: Necessary for identifying a location on or inside the body.\n* *Variability*: Binding Description: LocationCodelist, LocationCD-O-3Codelist\n* *Presence*: 0..1\n* *Context for use*: Relevant in all Dutch contexts\n\nRefinement of requirement [#2](#2)"
+              }
+            ]
+          }
+        ]
+      },
+      "parent": "http://ig.nictiz.nl/gbb/Requirements/BodyStructure#2",
+      "source": [
+        {
+          "reference": "https://www.zibs.nl/wiki/AnatomischeLocatie-v1.0.4(2024NL)",
+          "display": "Anatomische Locatie 1.0.4"
+        }
+      ]
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "7",
+      "label": "NL: BOSTR Lateraliteit",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: BOSTR Laterality"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Lateraliteit verbijzondert de anatomische locatie door, indien van toepassing, de zijdigheid vast te leggen, bijvoorbeeld links.\n* *Onderbouwing*: Noodzakelijk om de lateraliteit van de anatomische locatie aan te kunnen geven.\n* *Variabiliteit*: Binding Description: LateraliteitCodelijst\n* *Aanwezigheid*: 0..1\n* *Context voor toepassing*: In alle Nederlandse contexten relevant\n\nAanscherping van requirement [#4](#4)",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Laterality adds information about side of the body as additional information to the anatomic location, e.g. \"left\" toe.\n* *Rationale*: This is necessary to specify the laterality of the anatomical location as to uniquely identify the anatomical location.\n* *Variability*: Binding Description: LateralityCodelist\n* *Presence*: 0..1\n* *Context for use*: Relevant in all Dutch contexts\n\nRefinement of requirement [#4](#4)"
+              }
+            ]
+          }
+        ]
+      },
+      "parent": "http://ig.nictiz.nl/gbb/Requirements/BodyStructure#4",
+      "source": [
+        {
+          "reference": "https://www.zibs.nl/wiki/AnatomischeLocatie-v1.0.4(2024NL)",
+          "display": "Anatomische Locatie 1.0.4"
+        }
+      ]
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "8",
+      "label": "NL: BOSTR Patiënt",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: BOSTR Patient"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Over wie dit gaat\n* *Onderbouwing*: Noodzakelijk om aan te duiden welke patiënt het betreft.\n* *Variabiliteit*: Verwijzing naar patiënt bouwblok\n* *Aanwezigheid*: 1..1\n* *Context voor toepassing*: In alle Nederlandse contexten relevant",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Who this is about\n* *Rationale*: It is necessary to specify which patient is involved.\n* *Variability*: Referral to building block Patient\n* *Presence*: 1..1\n* *Context for use*: Relevant in all contexts"
+              }
+            ]
+          }
+        ]
+      },
+      "source": [
+        {
+          "reference": "https://hl7.org/fhir/R4/bodystructure.html",
+          "display": "BodyStructure 4.0.1"
+        },
+        {
+          "reference": "https://hl7.org/FHIR/R5/bodystructure.html",
+          "display": "BodyStructure 5.0.0"
+        }
+      ]
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "9",
+      "label": "NL: BOSTR Naam anatomische locatie",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: BOSTR Body site name"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Identificatie van een enkele fysieke locatie op of in het menselijk lichaam\n* *Onderbouwing*: Noodzakelijk om een enkele fysieke locatie op/in het menselijk lichaam aan te kunnen identificeren\n* *Variabiliteit*: String of gecodeerde tekst\n* *Aanwezigheid*: 1..1\n* *Context voor toepassing*: In alle Nederlandse contexten relevant\n\nAanscherping van requirement [#2](#2)",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Identification of a single physical site either on, or within, the human body.\n* *Rationale*: Necessary to be able to identify a single physical location on or within the human body.\n* *Variability*: String or Coded Text\n* *Presence*: 1..1\n* *Context for use*: Relevant in all contexts\n\nRefinement of requirement [#2](#2)"
+              }
+            ]
+          }
+        ]
+      },
+      "parent": "http://ig.nictiz.nl/gbb/Requirements/BodyStructure#2",
+      "source": [
+        {
+          "reference": "https://ckm.openehr.org/ckm/archetypes/1013.1.587",
+          "display": "Anatomical Location 1.5.1"
+        }
+      ]
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "10",
+      "label": "NL: BOSTR GeincludeerdeStructuur",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: BOSTR IncludedStructure"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Geïncludeerde anatomische locatie(s)\n* *Onderbouwing*: Noodzakelijk om een structuur of een verzameling van structuren te beschrijven, die (gezamenlijk) het doel of object zijn.\n* *Aanwezigheid*: 1..*\n* *Context voor toepassing*: In alle contexten relevant",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Included anatomic location(s)\n* *Rationale*: Necessary to describe a structure or a union of multiple structures that can be the target or object.\n* *Presence*: 1..*\n* *Context for use*: Relevant in all contexts"
+              }
+            ]
+          }
+        ]
+      },
+      "source": [
+        {
+          "reference": "https://hl7.org/FHIR/R5/bodystructure.html",
+          "display": "BodyStructure 5.0.0"
+        }
+      ]
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "11",
+      "label": "NL: BOSTR Structuur",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: BOSTR Structure"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Code die de betreffende structuur representeert\n* *Onderbouwing*: Noodzakelijk om een structuur te kunnen benoemen die niet noodzakelijkerwijs een lichaamsstructuur is.\n* *Variabiliteit*: Binding Description: SNOMED CT  Body Structures\n* *Aanwezigheid*: 1..1\n* *Context voor toepassing*: In alle contexten relevant\n\nAanscherping van requirement [#2](#2)",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Code that represents the included structure.\n* *Rationale*: Necessary to include a bodystructure that is not necessarily an anatomical structure.\n* *Variability*: Binding Description: SNOMED CT  Body Structures\n* *Presence*: 1..1\n* *Context for use*: Relevant in all contexts\n\nRefinement of requirement [#2](#2)"
+              }
+            ]
+          }
+        ]
+      },
+      "parent": "http://ig.nictiz.nl/gbb/Requirements/BodyStructure#2",
+      "source": [
+        {
+          "reference": "https://hl7.org/FHIR/R5/bodystructure.html",
+          "display": "BodyStructure 5.0.0"
+        }
+      ]
+    }
+  ]
+}
