@@ -69,6 +69,7 @@
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.language"/>
+        <comment value="Language" />
       </mapping>
     </element>
     <element id="Condition.extension">
@@ -131,6 +132,7 @@
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.relatedArtifact"/>
+        <comment value="External resources" />
       </mapping>
     </element>
     <element id="Condition.identifier">
@@ -166,6 +168,7 @@
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.identifier"/>
+        <comment value="Identifier" />
       </mapping>
     </element>
     <element id="Condition.clinicalStatus">
@@ -200,6 +203,7 @@
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.clinicalStatus"/>
+        <comment value="Clinical status" />
       </mapping>
     </element>
     <element id="Condition.verificationStatus">
@@ -238,6 +242,7 @@
       <mapping>
         <identity value="lm-Condition" />
         <map value="Condition.verificationStatus" />
+        <comment value="Verification status" />
       </mapping>
     </element>
     <element id="Condition.category">
@@ -273,6 +278,7 @@
       <mapping>
         <identity value="lm-Condition" />
         <map value="Condition.category" />
+        <comment value="Category" />
       </mapping>
     </element>
     <element id="Condition.severity">
@@ -307,6 +313,7 @@
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.severity"/>
+        <comment value="Severity" />
       </mapping>
     </element>
     <element id="Condition.code">
@@ -375,6 +382,7 @@
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.code"/>
+        <comment value="Condition code" />
       </mapping>
     </element>
     <element id="Condition.code.text">
@@ -404,6 +412,7 @@
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.code"/>
+        <comment value="Condition code" />
       </mapping>
     </element>
     <element id="Condition.bodySite">
@@ -501,6 +510,7 @@
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.bodySite"/>
+        <comment value="Body site" />
       </mapping>
     </element>
     <element id="Condition.subject">
@@ -535,6 +545,7 @@
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.subject.patient"/>
+        <comment value="Subject of the condition" />
       </mapping>
     </element>
     <element id="Condition.onset[x]">
@@ -602,6 +613,7 @@
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.onset"/>
+        <comment value="Onset date" />
       </mapping>
     </element>
     <element id="Condition.abatement[x]">
@@ -669,6 +681,7 @@
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.abatement"/>
+        <comment value="Abatement date" />
       </mapping>
     </element>
     <element id="Condition.recordedDate">
@@ -704,6 +717,7 @@
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.recordedDate"/>
+        <comment value="Date of registration" />
       </mapping>
     </element>
     <element id="Condition.recorder">
@@ -740,6 +754,7 @@
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.recorder[x]"/>
+        <comment value="Recorder" />
       </mapping>
     </element>
     <element id="Condition.asserter">
@@ -782,6 +797,7 @@
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.asserter"/>
+        <comment value="Asserter" />
       </mapping>
     </element>
     <element id="Condition.stage">
@@ -833,6 +849,7 @@
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.stage.summary"/>
+        <comment value="Stage summary" />
       </mapping>
     </element>
     <element id="Condition.stage.type">
@@ -907,6 +924,7 @@
       <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.note"/>
+        <comment value="Note" />
       </mapping>
     </element>
   </differential>
