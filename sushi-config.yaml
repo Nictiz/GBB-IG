@@ -127,7 +127,7 @@ menu:
     BodyStructure:
       Overzicht: BodyStructure.html
       Requirements: Requirements-BodyStructure.html
-      Afsprakenmodel: StructureDefinition-BodyStructure-model.html
+      Afsprakenmodel: StructureDefinition-LogicalModelBodyStructure.html
       FHIR-profiel: StructureDefinition-nl-core-BodyStructure.html
     Contactgegevens:
       Overzicht: ContactPoint.html
