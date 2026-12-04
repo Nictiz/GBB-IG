@@ -36,7 +36,7 @@
     <element id="Observation">
       <path value="Observation" />
       <short value="FunctionalAbility" />
-      <alias value="FunctioneleStatus" />
+      <alias value="Functioneel vermogen" />
     </element>
     <element id="Observation.language">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">

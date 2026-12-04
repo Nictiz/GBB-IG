@@ -134,7 +134,7 @@ menu:
       Requirements: Requirements-Device.html
       Afsprakenmodel: StructureDefinition-LogicalModelDevice.html
       FHIR-profiel: StructureDefinition-nl-core-Device.html
-    FunctioneleStatus:
+    FunctioneelVermogen:
       Overzicht: FunctionalAbility.html
       Requirements: Requirements-FunctionalAbility.html
       Afsprakenmodel: StructureDefinition-LogicalModelFunctionalAbility.html
@@ -190,7 +190,7 @@ menu:
       FHIR-profiel: StructureDefinition-nl-core-PractitionerRole.html
   Artefacten: artifacts.html
   Proeftuin: 
-    FunctioneleStatus:
+    FunctioneelVermogen:
       Overzicht: FunctionalAbility.html
       Requirements: Requirements-FunctionalAbility.html
       FHIR-profiel: StructureDefinition-nl-core-FunctionalAbility.html
