@@ -380,6 +380,11 @@
         <comment value="Name of the diagnosis" />
       </mapping>
       <mapping>
+        <identity value="requirements-Condition" />
+        <map value="43" />
+        <comment value="Problem code" />
+      </mapping>
+      <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.code"/>
         <comment value="Condition code" />
