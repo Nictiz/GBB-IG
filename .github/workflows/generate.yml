@@ -50,16 +50,10 @@ jobs:
         with:
           app-id: ${{ secrets.FHIR_IG_ARTIFACT_GENERATOR_ID }}
           private-key: ${{ secrets.FHIR_IG_ARTIFACT_GENERATOR_PRIVATE_KEY }}
-      - name: Get branch name for generated artifacts
-        id: get-branch-name
-        run: |
-          current_branch="${GITHUB_REF_NAME}"
-          generated_branch="_generated_${current_branch}"
-          echo "generated_branch=$generated_branch" >> "$GITHUB_OUTPUT"
       - name: Check out repository code
         uses: actions/checkout@v6
         with:
-          ref: ${{ steps.get-branch-name.outputs.generated_branch }}
+          ref: ${{ jobs.GetFromAd.steps.create-branch.outputs.generated_branch }}
           token: ${{ steps.app-token.outputs.token }}
       - name: Install IG tooling
         run: npm install -g github:Nictiz/Nictiz-tooling-for-IGs
@@ -80,7 +74,7 @@ jobs:
           git add -f input/includes/menu.xml
           git add -f input/translations/en/includes/menu.xml
           git commit -m "Check in generated artifacts"
-          git push --force --set-upstream origin ${{ steps.checkout-branch.outputs.generated_branch }}
+          git push --force --set-upstream origin ${{ jobs.GetFromAd.steps.create-branch.outputs.generated_branch }}
       - name: Start IG Build
         run: |
-          curl -X POST  "https://us-central1-fhir-org-starter-project.cloudfunctions.net/ig-commit-trigger" -H "Content-type: application/json" --data '{"ref": "refs/heads/${{ steps.checkout-branch.outputs.generated_branch }}", "repository": {"full_name": "Nictiz/GBB-IG"}}'
+          curl -X POST  "https://us-central1-fhir-org-starter-project.cloudfunctions.net/ig-commit-trigger" -H "Content-type: application/json" --data '{"ref": "refs/heads/${{ jobs.GetFromAd.steps.create-branch.outputs.generated_branch }}", "repository": {"full_name": "Nictiz/GBB-IG"}}'
