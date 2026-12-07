@@ -8,8 +8,8 @@ name: Build IG for branch
 on: [push]
 
 jobs:
-  GetFRomAd:
-    runs-on: mediawiki-artdecor
+  GetFromAd:
+    runs-on: mediawiki-artdeco
     steps:
       - uses: actions/create-github-app-token@v1
         id: app-token
