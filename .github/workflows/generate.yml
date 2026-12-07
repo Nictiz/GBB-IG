@@ -42,7 +42,6 @@ jobs:
           git push --force --set-upstream origin ${{ steps.create-branch.outputs.generated_branch }}
 
   PrepareAutoBuild:
-    if: ${{ !startsWith(github.ref_name, '_generated_') }}
     needs: GetFromAd
     runs-on: ubuntu-latest
     steps:
@@ -55,6 +54,13 @@ jobs:
         uses: actions/checkout@v6
         with:
           token: ${{ steps.app-token.outputs.token }}
+      - name: Checkout branch for generated artifacts
+        id: checkout-branch
+        run: |
+          current_branch="${GITHUB_REF_NAME}"
+          generated_branch="_generated_${current_branch}"
+          git switch "$generated_branch"
+          echo "generated_branch=$generated_branch" >> "$GITHUB_OUTPUT"
       - name: Install IG tooling
         run: npm install -g github:Nictiz/Nictiz-tooling-for-IGs
       - name: Generate artifacts
@@ -74,7 +80,7 @@ jobs:
           git add -f input/includes/menu.xml
           git add -f input/translations/en/includes/menu.xml
           git commit -m "Check in generated artifacts"
-          git push --force --set-upstream origin ${{ steps.create-branch.outputs.generated_branch }}
+          git push --force --set-upstream origin ${{ steps.checkout-branch.outputs.generated_branch }}
       - name: Start IG Build
         run: |
-          curl -X POST  "https://us-central1-fhir-org-starter-project.cloudfunctions.net/ig-commit-trigger" -H "Content-type: application/json" --data '{"ref": "refs/heads/${{ steps.create-branch.outputs.generated_branch }}", "repository": {"full_name": "Nictiz/GBB-IG"}}'
+          curl -X POST  "https://us-central1-fhir-org-starter-project.cloudfunctions.net/ig-commit-trigger" -H "Content-type: application/json" --data '{"ref": "refs/heads/${{ steps.checkout-branch.outputs.generated_branch }}", "repository": {"full_name": "Nictiz/GBB-IG"}}'
