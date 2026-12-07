@@ -32,7 +32,7 @@ jobs:
       - name: Install IG tooling
         run: npm install github:Nictiz/Nictiz-tooling-for-IGs
       - name: Get from A-D
-        run: get-from-ad --actors --lm input/requirements --profile-artifacts input/profiles --cache-folder /opt/ghrunner/artdecor-cache generated
+        run: npm exec -- get-from-ad --actors --lm input/requirements --profile-artifacts input/profiles --cache-folder /opt/ghrunner/artdecor-cache generated
       - name: Commit generated artifacts
         run: |
           git config --global user.name 'Nictiz FHIR IG artifacts generator'
