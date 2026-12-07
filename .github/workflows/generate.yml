@@ -30,7 +30,7 @@ jobs:
           git switch "$generated_branch"
           echo "generated_branch=$generated_branch" >> "$GITHUB_OUTPUT"
       - name: Install IG tooling
-        run: npm install -g github:Nictiz/Nictiz-tooling-for-IGs
+        run: npm install github:Nictiz/Nictiz-tooling-for-IGs
       - name: Get from A-D
         run: get-from-ad --actors --lm input/requirements --profile-artifacts input/profiles --cache-folder /opt/ghrunner/artdecor-cache generated
       - name: Commit generated artifacts
