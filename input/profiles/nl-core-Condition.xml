@@ -749,6 +749,11 @@
       <mapping>
         <identity value="requirements-Condition" />
         <map value="5" />
+        <comment value="Practitioner as the author" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Condition" />
+        <map value="42" />
         <comment value="PractitionerRole as the author" />
       </mapping>
       <mapping>
