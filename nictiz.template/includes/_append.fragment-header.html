@@ -3,21 +3,3 @@
         <img height="50" alt="Nictiz website" src="assets/images/nictiz-logo.png"/>
     </a>
 </div>
-
-<!-- <script defer="defer" src="assets/js/svg-pan-zoom.min.js"></script> -->
-<script type="text/javascript">
-  window.addEventListener('load', function () {
-    let svgElement = document.querySelector('figure.mindmap svg');
-    let relativeHeight = parseInt(svgElement.getAttribute("height")) / parseInt(svgElement.getAttribute("width"));
-    svgElement.removeAttribute("width");
-    svgElement.removeAttribute("height");
-    svgElement.style.width = "100%";
-    svgElement.style.height = "auto";
-    svgElement.style.aspectRatio = "1 / " + relativeHeight
-    // var panZoomMindmap = svgPanZoom(svgElement, {
-    //   controlIconsEnabled: true,
-    //   mouseWheelZoomEnabled: false,
-    //   contain: true
-    // });
-   });
-</script>
