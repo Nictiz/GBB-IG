@@ -50,17 +50,17 @@ jobs:
         with:
           app-id: ${{ secrets.FHIR_IG_ARTIFACT_GENERATOR_ID }}
           private-key: ${{ secrets.FHIR_IG_ARTIFACT_GENERATOR_PRIVATE_KEY }}
-      - name: Check out repository code
-        uses: actions/checkout@v6
-        with:
-          token: ${{ steps.app-token.outputs.token }}
-      - name: Checkout branch for generated artifacts
-        id: checkout-branch
+      - name: Get branch name for generated artifacts
+        id: get-branch-name
         run: |
           current_branch="${GITHUB_REF_NAME}"
           generated_branch="_generated_${current_branch}"
-          git switch "$generated_branch"
           echo "generated_branch=$generated_branch" >> "$GITHUB_OUTPUT"
+      - name: Check out repository code
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ steps.get-branch-name.outputs.generated_branch }}
+          token: ${{ steps.app-token.outputs.token }}
       - name: Install IG tooling
         run: npm install -g github:Nictiz/Nictiz-tooling-for-IGs
       - name: Generate artifacts
