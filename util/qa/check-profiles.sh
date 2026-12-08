@@ -33,15 +33,7 @@ if ! [ -x "$(command -v sync-obligations)" ]; then
   fi
 fi
 
-if [[ $write_github == 1 ]]; then
-  echo "::group::Downloading logical models from ART-DECOR"
-  lm_folder=$(mktemp -d)
-  excel-to-artifacts.sh --lm --dont-descend input/requirements $lm_folder
-  lm_folder=$lm_folder/logicalmodels
-  echo "::endgroup::"
-else
-  lm_folder="generated/logicalmodels"
-fi
+lm_folder="generated/logicalmodels"
 
 cd $work_dir
 sync-profiles --card --bindings --actor http://ig.nictiz.nl/gbb/ActorDefinition/SendingSystem --actor http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem --lm-folder $lm_folder --suppressions known-issues.yml $@
