@@ -1,27 +1,40 @@
 name: Profile QA - changed files
-on:
-  workflow_run:
-    workflows: ["Build IG for branch"]
-    types: [completed]
+on: [pull_request]
 
 jobs:
   nictiz-r4-qa-changed:
     name: Strict QA on changed materials
     runs-on: ubuntu-latest
     steps:
-      - uses: 8BitJonny/gh-get-current-pr@4.0.0
-        id: PR
       - name: Checkout code
-        if: steps.PR.outputs.pr_found == 'true'
         uses: actions/checkout@v6
         with:
           fetch-depth: 0
-      - name: Get ART-DECOR cache from _generated_ branch
+      - name: Wait for generated branch and checkout folder
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.head_ref }}
+          TIMEOUT_SECONDS: "1800"
+        shell: bash
         run: |
-          current_branch="${GITHUB_REF_NAME}"
-          generated_branch="_generated_${current_branch}"
-          git checkout $generated_branch -- generated
-      - name: GB QA
+          generated_branch="_generated_${BRANCH}"
+          deadline=$((SECONDS + TIMEOUT_SECONDS))
+
+          until git ls-remote --exit-code --heads origin \
+            "refs/heads/${generated_branch}" >/dev/null 2>&1; do
+            if (( SECONDS >= deadline )); then
+              echo "Timed out waiting for branch ${generated_branch}."
+              exit 1
+            fi
+            echo "Branch ${generated_branch} not found; retrying in 15 seconds..."
+            sleep 15
+          done
+
+          git fetch --no-tags origin \
+            "refs/heads/${generated_branch}:refs/remotes/generated/${generated_branch}"
+
+          mkdir -p generated
+          git archive "refs/remotes/generated/${generated_branch}" generated | tar -x
         uses: Nictiz/Nictiz-tooling-R4-QA@7.0.3
         with:
           changed-only: true
