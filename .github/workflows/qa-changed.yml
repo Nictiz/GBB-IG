@@ -35,6 +35,7 @@ jobs:
 
           mkdir -p generated
           git archive "refs/remotes/generated/${generated_branch}" generated | tar -x
+      - name: GBB QA
         uses: Nictiz/Nictiz-tooling-R4-QA@7.0.3
         with:
           changed-only: true
