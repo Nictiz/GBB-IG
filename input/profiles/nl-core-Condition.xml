@@ -448,6 +448,11 @@
       <binding>
         <strength value="preferred" />
       </binding>
+      <mapping>
+        <identity value="requirements-Condition" />
+        <map value="44" />
+        <comment value="Body site" />
+      </mapping>
     </element>
     <element id="Condition.bodySite.extension:bodySite">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
