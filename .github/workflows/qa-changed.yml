@@ -8,15 +8,8 @@ jobs:
     outputs:
       generated_branch: ${{ steps.create-branch.outputs.generated_branch }}
     steps:
-      - uses: actions/create-github-app-token@v1
-        id: app-token
-        with:
-          app-id: ${{ secrets.FHIR_IG_ARTIFACT_GENERATOR_ID }}
-          private-key: ${{ secrets.FHIR_IG_ARTIFACT_GENERATOR_PRIVATE_KEY }}
       - name: Check out repository code
         uses: actions/checkout@v6
-        with:
-          token: ${{ steps.app-token.outputs.token }}
       - name: Install IG tooling
         run: npm install github:Nictiz/Nictiz-tooling-for-IGs
       - name: Get from A-D
