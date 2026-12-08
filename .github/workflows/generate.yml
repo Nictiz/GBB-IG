@@ -5,7 +5,9 @@
 # generated content is committed to this branch and the IG build is started on this branch.
 
 name: Build IG for branch
-on: [push]
+on:
+  push:
+    branches-ignore: _generated_*
 
 jobs:
   GetFromAd:
