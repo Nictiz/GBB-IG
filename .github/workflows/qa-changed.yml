@@ -26,7 +26,7 @@ jobs:
       - name: Find latest ART-DECOR downloader run on this branch
         id: producer
         env:
-          BRANCH: ${{ github.ref_name }}
+          BRANCH: ${{ github.head_ref }}
           GH_TOKEN: ${{ github.token }}
         run: |
           run_id=$(gh run list \
