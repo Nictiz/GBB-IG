@@ -27,7 +27,7 @@ jobs:
           workflow: generate.yml
           name: ART-DECOR-artifacts-${{ github.head_ref }}
           path: generated
-          github-token: ${{ secrets.GITHUB_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
       - name: GBB QA
         uses: Nictiz/Nictiz-tooling-R4-QA@7.0.3
         with:
