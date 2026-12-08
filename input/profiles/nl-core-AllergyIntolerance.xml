@@ -118,6 +118,7 @@
       <path value="AllergyIntolerance.extension.value[x]" />
       <short value="When the allergy or intolerance resolved" />
       <alias value="EindDatumTijd" />
+      <mustSupport value="true" />
       <mapping>
         <identity value="requirements-AllergyIntolerance" />
         <map value="EU-08" />
