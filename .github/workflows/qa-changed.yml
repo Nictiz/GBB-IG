@@ -1,7 +1,7 @@
 name: Profile QA - changed files
 on:
   workflow_run:
-    workflows: [Build IG for branch]
+    workflows: ["Build IG for branch"]
     types: [completed]
 
 jobs:
