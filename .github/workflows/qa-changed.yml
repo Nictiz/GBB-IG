@@ -21,13 +21,26 @@ jobs:
         uses: actions/checkout@v6
         with:
           fetch-depth: 0
-      - name: Download ART-DECOR artifacts from latest generation
-        uses: dawidd6/action-download-artifact@v26
+      - name: Find latest ART-DECOR downloader run on this branch
+        id: producer
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          run_id=$(gh run list \
+            --workflow generate.yml \
+            --branch "$BRANCH" \
+            --status success \
+            --limit 1 \
+            --json databaseId \
+            --jq '.[0].databaseId')
+          test -n "$run_id" || { echo "No successful build run found"; exit 1; }
+          echo "run_id=$run_id" >> "$GITHUB_OUTPUT"
+      - name: Download ART-DECOR artifacts from latest generation on this branch
+        uses: actions/download-artifact@v5
         with:
-          workflow: generate.yml
-          name: ART-DECOR-artifacts-${{ github.head_ref }}
-          path: generated
-          github_token: ${{ secrets.GITHUB_TOKEN }}
+          name: my-artifact
+          run-id: ${{ steps.producer.outputs.run_id }}
+          github-token: ${{ github.token }}
       - name: GBB QA
         uses: Nictiz/Nictiz-tooling-R4-QA@7.0.3
         with:
