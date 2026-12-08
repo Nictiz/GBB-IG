@@ -1,35 +1,24 @@
 name: Profile QA - changed files
-on: [pull_request]
-
-jobs:
-  GetFromAd:
-    if: ${{ !startsWith(github.ref_name, '_generated_') }}
-    runs-on: self-hosted
-    outputs:
-      generated_branch: ${{ steps.create-branch.outputs.generated_branch }}
-    steps:
-      - uses: actions/create-github-app-token@v1
-        id: app-token
-        with:
-          app-id: ${{ secrets.FHIR_IG_ARTIFACT_GENERATOR_ID }}
-          private-key: ${{ secrets.FHIR_IG_ARTIFACT_GENERATOR_PRIVATE_KEY }}
-      - name: Check out repository code
-        uses: actions/checkout@v6
-        with:
-          token: ${{ steps.app-token.outputs.token }}
-      - name: Install IG tooling
-        run: npm install github:Nictiz/Nictiz-tooling-for-IGs
-      - name: Get from A-D
-        run: npm exec -- get-from-ad --actors --lm input/requirements --profile-artifacts input/profiles --cache-folder /opt/ghrunner/artdecor-cache generated
-
+on:
+  workflow_run:
+    workflows: Build IG for branch
+    types: completed
   nictiz-r4-qa-changed:
     name: Strict QA on changed materials
     runs-on: ubuntu-latest
     steps:
+      - uses: 8BitJonny/gh-get-current-pr@4.0.0
+        id: PR
       - name: Checkout code
-        uses: actions/checkout@v4
+        if: steps.PR.outputs.pr_found == 'true'
+        uses: actions/checkout@v6
         with:
           fetch-depth: 0
+      - name: Get ART-DECOR cache from _generated_ branch
+        run: |
+          current_branch="${GITHUB_REF_NAME}"
+          generated_branch="_generated_${current_branch}"
+          git checkout $generated_branch -- generated
       - name: GB QA
         uses: Nictiz/Nictiz-tooling-R4-QA@7.0.3
         with:
