@@ -11,8 +11,9 @@ jobs:
         with:
           fetch-depth: 0
       - name: Download ART-DECOR artifacts from latest generation
-        uses: actions/download-artifact@v8
+        uses: dawidd6/action-download-artifact@v26
         with:
+          workflow: generate.yml
           name: ${{ github.head_ref }}
           path: generated
           github-token: ${{ secrets.GITHUB_TOKEN }}
