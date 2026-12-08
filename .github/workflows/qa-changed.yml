@@ -1,8 +1,8 @@
 name: Profile QA - changed files
 on:
   workflow_run:
-    workflows: Build IG for branch
-    types: completed
+    workflows: [Build IG for branch]
+    types: [completed]
 
 jobs:
   nictiz-r4-qa-changed:
