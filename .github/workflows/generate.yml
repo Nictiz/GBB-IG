@@ -44,6 +44,12 @@ jobs:
           git add -f generated
           git commit -m "Check in artifacts from ART-DECOR"
           git push --force --set-upstream origin ${{ steps.create-branch.outputs.generated_branch }}
+      - name: Save ART-DECOR artifacts for later
+        uses: actions/download-artifact@v8
+        with:
+          name: ${GITHUB_REF_NAME}
+          path: generated
+          overwrite: true
 
   PrepareAutoBuild:
     needs: GetFromAd
