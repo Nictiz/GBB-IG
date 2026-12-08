@@ -47,7 +47,7 @@ jobs:
       - name: Save ART-DECOR artifacts for later
         uses: actions/upload-artifact@v7
         with:
-          name: ${{ github.ref }}
+          name: ${{ github.head.ref }}
           path: generated
           overwrite: true
 
