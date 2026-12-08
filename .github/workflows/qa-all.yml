@@ -30,6 +30,7 @@ jobs:
         id: producer
         env:
           BRANCH: ${{ github.ref_name }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           run_id=$(gh run list \
             --workflow generate.yml \
@@ -43,7 +44,6 @@ jobs:
       - name: Download ART-DECOR artifacts from latest generation on this branch
         uses: actions/download-artifact@v5
         with:
-          name: my-artifact
           run-id: ${{ steps.producer.outputs.run_id }}
           github-token: ${{ github.token }}
       - name: GBB QA
