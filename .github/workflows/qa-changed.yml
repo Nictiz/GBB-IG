@@ -14,9 +14,8 @@ jobs:
         uses: dawidd6/action-download-artifact@v26
         with:
           workflow: generate.yml
-          name: ${{ github.head_ref }}
+          name: ART-DECOR-artifacts-${{ github.head_ref }}
           path: generated
-          github-token: ${{ secrets.GITHUB_TOKEN }}
       - name: GBB QA
         uses: Nictiz/Nictiz-tooling-R4-QA@7.0.3
         with:
