@@ -12,7 +12,7 @@
 name: Profile QA - changed files
 on:
   pull_request:
-    types: [synchronize]
+    types: [opened, synchronize]
 
 jobs:
   nictiz-r4-qa-changed:
