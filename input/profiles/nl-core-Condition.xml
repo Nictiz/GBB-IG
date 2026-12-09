@@ -307,24 +307,7 @@
       <definition value="The problem code specifies the problem. Depending on the setting, different code systems can be used. The ProblemCodelist provides an overview of the possible code systems." />
       <min value="1" />
       <mustSupport value="true"/>
-      <binding>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
-          <extension url="key">
-            <valueId value="gbb-conditionCode" />
-          </extension>
-          <extension url="purpose">
-            <valueCode value="preferred" />
-          </extension>
-          <extension url="valueSet">
-            <valueCanonical value="http://terminology.ehdsi.eu/ValueSet/eHDSIIllnessandDisorder" />
-          </extension>
-          <extension url="documentation">
-            <valueMarkdown value="Additional conformance binding to a problem code when ICD-10 or Orphanet codes are used." />
-          </extension>
-          <extension url="shortDoco">
-            <valueString value="For cross border data exchange" />
-          </extension>
-        </extension>
+      <binding>        
         <strength value="preferred" />
         <description value="Valueset to describe the actual problem experienced by the patient" />
         <valueSet value="http://hl7.org/fhir/uv/ips/ValueSet/problems-uv-ips" />
