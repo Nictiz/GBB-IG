@@ -363,7 +363,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
-        <map value="Condition.code"/>
+        <map value="Condition.codeText"/>
       </mapping>
     </element>
     <element id="Condition.bodySite">
