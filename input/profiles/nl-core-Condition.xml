@@ -798,9 +798,6 @@
       <path value="Condition.note" />
       <definition value="Comment by the one who determined or updated the Problem." />
       <mustSupport value="true"/>
-    </element>
-    <element id="Condition.note.text">
-      <path value="Condition.note.text" />
       <mapping>
         <identity value="requirements-Condition" />
         <map value="CON-12" />
