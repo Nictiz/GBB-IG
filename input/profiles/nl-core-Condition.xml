@@ -394,6 +394,10 @@
       <binding>
         <strength value="preferred" />
       </binding>
+      <mapping>
+        <identity value="lm-Condition"/>
+        <map value="Condition.anatomicalLocation.bodySite"/>
+      </mapping>
     </element>
     <element id="Condition.bodySite.extension:bodySite">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -449,7 +453,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
-        <map value="Condition.bodySite"/>
+        <map value="Condition.anatomicalLocation.bodyStructure"/>
       </mapping>
     </element>
     <element id="Condition.subject">
@@ -536,14 +540,14 @@
       <type>
         <code value="dateTime" />
       </type>
-      <mustSupport value="true"/>
+      <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Condition" />
         <map value="CON-9" />
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
-        <map value="Condition.onset"/>
+        <map value="Condition.onsetDate"/>
       </mapping>
     </element>
     <element id="Condition.abatement[x]">
