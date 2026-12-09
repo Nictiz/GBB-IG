@@ -105,6 +105,16 @@
         <comment value="Value" />
       </mapping>
       <mapping>
+        <identity value="requirements-ContactPoint" />
+        <map value="CTP-03" />
+        <comment value="Telephone Number" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-ContactPoint" />
+        <map value="CTP-04" />
+        <comment value="EmailAddress" />
+      </mapping>
+      <mapping>
         <identity value="lm-ContactPoint" />
         <map value="ContactPoint.value" />
         <comment value="Value" />
