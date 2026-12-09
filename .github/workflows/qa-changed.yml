@@ -1,5 +1,18 @@
+# A "strict" QA check on the changed artifacts in this branch.
+#
+# This workflow needs to have some ART-DECOR artifacts. Due to security
+# considerations, these artifacts can only be downloaded using a self-hosted
+# runner, and this may only be fired on the push trigger -- otherwise,
+# non-privileged users can start this self-hosted runner from a fork. So this
+# workflow re-uses A-D artifacts generated using the generate.yml workflow.
+#
+# In rare cases, this workflow is started before the generate workflow
+# completes, and will fail. If this happens, manually re-run the workflow.
+
 name: Profile QA - changed files
-on: [pull_request]
+on:
+  pull_request:
+    types: [opened, synchronize]
 
 jobs:
   nictiz-r4-qa-changed:
@@ -7,10 +20,31 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           fetch-depth: 0
-      - name: GB QA
+      - name: Find latest ART-DECOR downloader run on this branch
+        id: producer
+        env:
+          BRANCH: ${{ github.head_ref }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          run_id=$(gh run list \
+            --workflow generate.yml \
+            --branch "$BRANCH" \
+            --status success \
+            --limit 1 \
+            --json databaseId \
+            --jq '.[0].databaseId')
+          test -n "$run_id" || { echo "No successful build run found"; exit 1; }
+          echo "run_id=$run_id" >> "$GITHUB_OUTPUT"
+      - name: Download ART-DECOR artifacts from latest generation on this branch
+        uses: actions/download-artifact@v8
+        with:
+          run-id: ${{ steps.producer.outputs.run_id }}
+          github-token: ${{ github.token }}
+          path: generated
+      - name: GBB QA
         uses: Nictiz/Nictiz-tooling-R4-QA@7.0.3
         with:
           changed-only: true
