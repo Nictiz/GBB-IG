@@ -747,6 +747,7 @@
       </extension>
       <path value="Condition.stage.summary" />
       <short value="Most recent Stage Group" />
+      <min value="1" />
       <mustSupport value="true"/>
       <mapping>
         <identity value="requirements-Condition" />
