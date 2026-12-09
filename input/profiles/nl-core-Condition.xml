@@ -273,7 +273,7 @@
       <mapping>
         <identity value="requirements-Condition" />
         <map value="25" />
-        <comment value="Category" />
+        <comment value="Relevant problem list" />
       </mapping>
       <mapping>
         <identity value="lm-Condition" />
@@ -914,7 +914,7 @@
       <mapping>
         <identity value="requirements-Condition" />
         <map value="27" />
-        <comment value="Reason for status change" />
+        <comment value="Resolution circumstances" />
       </mapping>
       <mapping>
         <identity value="requirements-Condition" />
@@ -929,12 +929,12 @@
       <mapping>
         <identity value="requirements-Condition" />
         <map value="39" />
-        <comment value="Note" />
+        <comment value="Comment" />
       </mapping>
       <mapping>
         <identity value="requirements-Condition" />
         <map value="41" />
-        <comment value="Explanatory note" />
+        <comment value="Comment" />
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
