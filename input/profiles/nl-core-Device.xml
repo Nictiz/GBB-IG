@@ -6,9 +6,6 @@
       No narrative is provided for definitional resources. A human-readable rendering can be found in the implementation guide(s) where this resource is used.
     </div>
   </text>
-  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-compliesWithProfile">
-      <valueCanonical value="http://hl7.eu/fhir/eps/StructureDefinition/device-eu-eps"/>
-  </extension>
   <url value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Device" />
   <name value="NlcoreDevice" />
   <title value="nl core Device" />
@@ -120,8 +117,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Device" />
-        <map value="Device.uniquedeviceidentifierUDI" />
-        <comment value="Unieke device identifier" />
+        <map value="Device.udiCarrier" />
+        <comment value="UdiCarrier" />
       </mapping>
     </element>
     <element id="Device.udiCarrier.deviceIdentifier">
@@ -171,8 +168,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Device" />
-        <map value="Device.uniquedeviceidentifierUDI.identifier" />
-        <comment value="Unieke device identifier" />
+        <map value="Device.udiCarrier.deviceIdentifier" />
+        <comment value="DeviceIdentifier" />
       </mapping>
     </element>
     <element id="Device.udiCarrier.issuer">
@@ -221,8 +218,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Device" />
-        <map value="Device.uniquedeviceidentifierUDI.issuer" />
-        <comment value="UDI Issuer" />
+        <map value="Device.udiCarrier.issuer" />
+        <comment value="Issuer" />
       </mapping>
     </element>
     <element id="Device.manufacturer">
@@ -281,8 +278,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Device" />
-        <map value="Device.manufacturerDate" />
-        <comment value="Production datetime" />
+        <map value="Device.manufactureDate" />
+        <comment value="ManufactureDate" />
       </mapping>
     </element>
     <element id="Device.expirationDate">
@@ -312,7 +309,7 @@
       <mapping>
         <identity value="lm-Device" />
         <map value="Device.expirationDate" />
-        <comment value="Expiration datetime" />
+        <comment value="ExpirationDate" />
       </mapping>
     </element>
     <element id="Device.lotNumber">
@@ -342,7 +339,7 @@
       <mapping>
         <identity value="lm-Device" />
         <map value="Device.lotNumber" />
-        <comment value="Lot number" />
+        <comment value="LotNumber" />
       </mapping>
     </element>
     <element id="Device.serialNumber">
@@ -387,7 +384,7 @@
       <mapping>
         <identity value="lm-Device" />
         <map value="Device.serialNumber" />
-        <comment value="Serial number" />
+        <comment value="SerialNumber" />
       </mapping>
     </element>
     <element id="Device.deviceName">
@@ -422,7 +419,7 @@
       <mapping>
         <identity value="lm-Device" />
         <map value="Device.deviceName" />
-        <comment value="Device name" />
+        <comment value="DeviceName" />
       </mapping>
     </element>
     <element id="Device.deviceName.name">
@@ -456,8 +453,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Device" />
-        <map value="Device.deviceName.name" />
-        <comment value="Device name" />
+        <map value="Device.deviceName.Name" />
+        <comment value="DeviceName.Name" />
       </mapping>
     </element>
     <element id="Device.deviceName.type">
@@ -487,7 +484,7 @@
       <mapping>
         <identity value="lm-Device" />
         <map value="Device.deviceName.type" />
-        <comment value="Device name type" />
+        <comment value="DeviceName.type" />
       </mapping>
     </element>
     <element id="Device.modelNumber">
@@ -517,7 +514,7 @@
       <mapping>
         <identity value="lm-Device" />
         <map value="Device.modelNumber" />
-        <comment value="Model number" />
+        <comment value="ModelNumber" />
       </mapping>
     </element>
     <element id="Device.type">
@@ -570,7 +567,7 @@
       <mapping>
         <identity value="lm-Device" />
         <map value="Device.type" />
-        <comment value="Device type" />
+        <comment value="Type" />
       </mapping>
     </element>
     <element id="Device.version">
@@ -595,7 +592,7 @@
       <mapping>
         <identity value="lm-Device" />
         <map value="Device.version" />
-        <comment value="Device version" />
+        <comment value="Version" />
       </mapping>
     </element>
     <element id="Device.version.value">
@@ -625,7 +622,7 @@
       <mapping>
         <identity value="lm-Device" />
         <map value="Device.version.value" />
-        <comment value="Device version" />
+        <comment value="Version.value" />
       </mapping>
     </element>
     <element id="Device.note.text">
@@ -660,7 +657,7 @@
       <mapping>
         <identity value="lm-Device" />
         <map value="Device.note" />
-        <comment value="Comment" />
+        <comment value="Note" />
       </mapping>
     </element>
   </differential>
