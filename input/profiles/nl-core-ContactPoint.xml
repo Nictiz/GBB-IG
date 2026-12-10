@@ -144,8 +144,13 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-ContactPoint" />
-        <map value="CTP-03" />
+        <map value="CTP-05" />
         <comment value="Use" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-ContactPoint" />
+        <map value="CTP-08" />
+        <comment value="Emailaddrestype" />
       </mapping>
       <mapping>
         <identity value="lm-ContactPoint" />
