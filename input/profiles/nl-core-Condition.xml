@@ -341,21 +341,15 @@
       <binding>
         <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
           <extension url="key">
-            <valueId value="gbb-conditionCode" />
+            <valueId value="gbb-conditionCodeList" />
           </extension>
           <extension url="purpose">
-            <valueCode value="preferred" />
+            <valueCode value="component" />
           </extension>
           <extension url="valueSet">
-            <valueCanonical value="http://terminology.ehdsi.eu/ValueSet/eHDSIIllnessandDisorder" />
+            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.30" />
           </extension>
-          <extension url="documentation">
-            <valueMarkdown value="Additional conformance binding to a problem code when ICD-10 or Orphanet codes are used." />
-          </extension>
-          <extension url="shortDoco">
-            <valueString value="For cross border data exchange" />
-          </extension>
-        </extension>
+        </extension>        
         <strength value="preferred" />
         <description value="Valueset to describe the actual problem experienced by the patient" />
         <valueSet value="http://hl7.org/fhir/uv/ips/ValueSet/problems-uv-ips" />
