@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<div xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="application/xhtml+xml; charset=UTF-8" />
+    <title>NlcoreOrganization → OrganizationEuCore</title>
+  </head>
+  <body>
+    <h3>NlcoreOrganization → OrganizationEuCore</h3>
+    <div class="table-wrap">
+      <strong>Mapping Context</strong>
+      <ul>
+        <li><strong>Source artifact:</strong> <a href="StructureDefinition-nl-core-Organization.html">NlcoreOrganization</a></li>
+        <li><strong>Target artifact:</strong> <a href="http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core">OrganizationEuCore</a></li>
+      </ul>
+    </div>
+    <div class="table-wrap">
+      <table summary="NlcoreOrganization → OrganizationEuCore">
+        <caption>NlcoreOrganization → OrganizationEuCore</caption>
+        <thead>
+          <tr><th colspan="1" class="src-head"><a href="StructureDefinition-nl-core-Organization.html">NlcoreOrganization</a></th><th colspan="1" class="relhead">Differential</th><th colspan="3" class="tgt-head"><a href="http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core">OrganizationEuCore</a></th></tr>
+          <tr><th class="src-sub">Element</th><th class="relsub">Verschillen</th><th class="tgt-sub">Element</th><th class="tgt-sub">Opmerkingen (nl)</th><th class="tgt-sub">Notes (en)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><a href="StructureDefinition-nl-core-Organization.html#Organization.type">Organization.type</a></td><td><ul><li>Bindingssterkte: preferred versus example</li></ul></td><td><a href="http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core#Organization.type">Organization.type</a></td><td></td><td></td></tr>
+          <tr><td><a href="StructureDefinition-nl-core-Organization.html#Organization.name">Organization.name</a></td><td><ul><li>Kardinaliteit: 0..1 versus 1..1</li></ul></td><td><a href="http://hl7.eu/fhir/base/StructureDefinition/organization-eu-core#Organization.name">Organization.name</a></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </body>
+</div>

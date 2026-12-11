@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<div xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="application/xhtml+xml; charset=UTF-8" />
+    <title>NlcoreProcedure → ProcedureEuCore</title>
+  </head>
+  <body>
+    <h3>NlcoreProcedure → ProcedureEuCore</h3>
+    <div class="table-wrap">
+      <strong>Mapping Context</strong>
+      <ul>
+        <li><strong>Source artifact:</strong> <a href="StructureDefinition-nl-core-Procedure.html">NlcoreProcedure</a></li>
+        <li><strong>Target artifact:</strong> <a href="http://hl7.eu/fhir/base/StructureDefinition/procedure-eu-core">ProcedureEuCore</a></li>
+      </ul>
+    </div>
+    <div class="table-wrap">
+      <table summary="NlcoreProcedure → ProcedureEuCore">
+        <caption>NlcoreProcedure → ProcedureEuCore</caption>
+        <thead>
+          <tr><th colspan="1" class="src-head"><a href="StructureDefinition-nl-core-Procedure.html">NlcoreProcedure</a></th><th colspan="1" class="relhead">Differential</th><th colspan="3" class="tgt-head"><a href="http://hl7.eu/fhir/base/StructureDefinition/procedure-eu-core">ProcedureEuCore</a></th></tr>
+          <tr><th class="src-sub">Element</th><th class="relsub">Verschillen</th><th class="tgt-sub">Element</th><th class="tgt-sub">Opmerkingen (nl)</th><th class="tgt-sub">Notes (en)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><a href="StructureDefinition-nl-core-Procedure.html#Procedure.extension:method">Procedure.extension:method</a></td><td><ul><li>Nieuwe extensie: method</li></ul></td><td></td><td></td><td></td></tr>
+          <tr><td><a href="StructureDefinition-nl-core-Procedure.html#Procedure.extension:extensionProcedureRecorded">Procedure.extension:extensionProcedureRecorded</a></td><td><ul><li>Nieuwe extensie: extensionProcedureRecorded</li></ul></td><td></td><td></td><td></td></tr>
+          <tr><td><a href="StructureDefinition-nl-core-Procedure.html#Procedure.bodySite.extension:bodyStructureReference">Procedure.bodySite.extension:bodyStructureReference</a></td><td><ul><li>Nieuwe extensie: bodyStructureReference</li></ul></td><td></td><td></td><td></td></tr>
+          <tr><td><a href="StructureDefinition-nl-core-Procedure.html#Procedure.category">Procedure.category</a></td><td><ul><li>Waardelijst: http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.25 versus http://hl7.org/fhir/ValueSet/procedure-category|4.0.1</li><li>Bindingssterkte: preferred versus example</li></ul></td><td><a href="http://hl7.eu/fhir/base/StructureDefinition/procedure-eu-core#Procedure.category">Procedure.category</a></td><td></td><td></td></tr>
+          <tr><td><a href="StructureDefinition-nl-core-Procedure.html#Procedure.code">Procedure.code</a></td><td><ul><li>Waardelijst: http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.7 versus http://hl7.org/fhir/uv/ips/ValueSet/procedures-uv-ips</li></ul></td><td><a href="http://hl7.eu/fhir/base/StructureDefinition/procedure-eu-core#Procedure.code">Procedure.code</a></td><td></td><td></td></tr>
+          <tr><td><a href="StructureDefinition-nl-core-Procedure.html#Procedure.performed%5Bx%5D">Procedure.performed[x]</a></td><td><ul><li>Kardinaliteit: 0..1 versus 1..1</li></ul></td><td><a href="http://hl7.eu/fhir/base/StructureDefinition/procedure-eu-core#Procedure.performed%5Bx%5D">Procedure.performed[x]</a></td><td></td><td></td></tr>
+          <tr><td><a href="StructureDefinition-nl-core-Procedure.html#Procedure.reasonCode">Procedure.reasonCode</a></td><td><ul><li>Waardelijst: http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.27 versus http://hl7.org/fhir/ValueSet/procedure-reason|4.0.1</li><li>Bindingssterkte: preferred versus example</li></ul></td><td><a href="http://hl7.eu/fhir/base/StructureDefinition/procedure-eu-core#Procedure.reasonCode">Procedure.reasonCode</a></td><td></td><td></td></tr>
+          <tr><td><a href="StructureDefinition-nl-core-Procedure.html#Procedure.bodySite">Procedure.bodySite</a></td><td><ul><li>Bindingssterkte: example versus preferred</li></ul></td><td><a href="http://hl7.eu/fhir/base/StructureDefinition/procedure-eu-core#Procedure.bodySite">Procedure.bodySite</a></td><td></td><td></td></tr>
+          <tr><td><a href="StructureDefinition-nl-core-Procedure.html#Procedure.outcome">Procedure.outcome</a></td><td><ul><li>Waardelijst: http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.22 versus http://hl7.org/fhir/ValueSet/procedure-outcome|4.0.1</li><li>Bindingssterkte: preferred versus example</li></ul></td><td><a href="http://hl7.eu/fhir/base/StructureDefinition/procedure-eu-core#Procedure.outcome">Procedure.outcome</a></td><td></td><td></td></tr>
+          <tr><td><a href="StructureDefinition-nl-core-Procedure.html#Procedure.complication">Procedure.complication</a></td><td><ul><li>Waardelijst: http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.28 versus http://hl7.org/fhir/ValueSet/condition-code|4.0.1</li><li>Bindingssterkte: preferred versus example</li></ul></td><td><a href="http://hl7.eu/fhir/base/StructureDefinition/procedure-eu-core#Procedure.complication">Procedure.complication</a></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </body>
+</div>
