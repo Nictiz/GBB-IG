@@ -857,6 +857,7 @@
       </extension>
       <path value="Condition.stage.summary" />
       <short value="Most recent Stage Group" />
+      <min value="1" />
       <mustSupport value="true"/>
       <mapping>
         <identity value="requirements-Condition" />
@@ -910,9 +911,6 @@
       <path value="Condition.note" />
       <definition value="Comment by the one who determined or updated the Problem." />
       <mustSupport value="true"/>
-    </element>
-    <element id="Condition.note.text">
-      <path value="Condition.note.text" />
       <mapping>
         <identity value="requirements-Condition" />
         <map value="27" />
