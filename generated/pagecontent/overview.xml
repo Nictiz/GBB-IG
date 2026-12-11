@@ -1,6 +1,0 @@
-<table id="concept-overview">
-    <thead><tr><th>{{ include.conceptNL }}</th><th>{{ include.conceptEN }}</th><th>{{ include.conceptCode }}</th></tr></thead>
-    <tbody>
-
-    </tbody>
-  </table>
