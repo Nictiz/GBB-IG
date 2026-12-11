@@ -351,19 +351,6 @@
       </extension>
       <path value="Condition.code.text" />
       <mustSupport value="true"/>
-      <binding>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
-          <extension url="key">
-            <valueId value="gbb-conditionCodeList" />
-          </extension>
-          <extension url="purpose">
-            <valueCode value="component" />
-          </extension>
-          <extension url="valueSet">
-            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.30" />
-          </extension>
-        </extension>
-      </binding>
       <mapping>
         <identity value="requirements-Condition" />
         <map value="CON-20" />
