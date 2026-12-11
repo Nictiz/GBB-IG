@@ -451,6 +451,11 @@
         <strength value="preferred" />
       </binding>
       <mapping>
+        <identity value="lm-Condition"/>
+        <map value="Condition.anatomicalLocation.bodySite"/>
+        <comment value="Body site" />
+      </mapping>
+      <mapping>
         <identity value="requirements-Condition" />
         <map value="44" />
         <comment value="Body site" />
@@ -521,7 +526,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
-        <map value="Condition.bodySite"/>
+        <map value="Condition.anatomicalLocation.bodyStructure"/>
         <comment value="Body site" />
       </mapping>
     </element>
@@ -611,7 +616,7 @@
       <type>
         <code value="dateTime" />
       </type>
-      <mustSupport value="true"/>
+      <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Condition" />
         <map value="19" />
@@ -624,7 +629,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
-        <map value="Condition.onset"/>
+        <map value="Condition.onsetDate"/>
         <comment value="Onset date" />
       </mapping>
     </element>
