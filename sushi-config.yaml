@@ -134,11 +134,6 @@ menu:
       Requirements: Requirements-Device.html
       Afsprakenmodel: StructureDefinition-LogicalModelDevice.html
       FHIR-profiel: StructureDefinition-nl-core-Device.html
-    Flag:
-      Overzicht: Flag.html
-      Requirements: Requirements-Flag.html
-      Afsprakenmodel: StructureDefinition-LogicalModelFlag.html
-      FHIR-profiel: StructureDefinition-nl-core-Flag.html
     Gezondheidstoestand:
       Overzicht: Condition.html
       Requirements: Requirements-Condition.html
@@ -178,6 +173,11 @@ menu:
       Requirements: Requirements-Procedure.html
       Afsprakenmodel: StructureDefinition-LogicalModelProcedure.html
       FHIR-profiel: StructureDefinition-nl-core-Procedure.html
+    Vlag:
+      Overzicht: Flag.html
+      Requirements: Requirements-Flag.html
+      Afsprakenmodel: StructureDefinition-LogicalModelFlag.html
+      FHIR-profiel: StructureDefinition-nl-core-Flag.html
     Zorgverlener:
       Overzicht: Practitioner.html
       Requirements: Requirements-Practitioner.html
