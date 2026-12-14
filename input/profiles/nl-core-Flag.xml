@@ -16,7 +16,7 @@
       <use value="work" />
     </telecom>
   </contact>
-  <description value="An alert describes a clinical or administrative fact that is brought to the attention of users of clinical systems so that they may take it into account when formulating diagnostic and therapeutic plans or when dealing with patients, usually because of a safety risk." />
+  <description value="A flag describes a clinical or administrative fact that is brought to the attention of users of clinical systems so that they may take it into account when formulating diagnostic and therapeutic plans or when dealing with patients, usually because of a safety risk." />
   <purpose value="This profile is the FHIR implementation of the general building block Flag (http://ig.nictiz.nl/gbb/Flag)." />
   <copyright value="Copyright and related rights waived via CC0, https://creativecommons.org/publicdomain/zero/1.0/. This does not apply to information from third parties, for example a medical terminology system. The implementer alone is responsible for identifying and obtaining any necessary licenses or authorizations to utilize third party IP in connection with the specification or otherwise." />
   <fhirVersion value="4.0.1" />
