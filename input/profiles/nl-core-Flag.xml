@@ -141,16 +141,6 @@
       </mapping>
       <mapping>
         <identity value="requirements-Flag" />
-        <map value="42" />
-        <comment value="AlertAllergyRelationship" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Flag" />
-        <map value="43" />
-        <comment value="MedicationContraindicationRelationship" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Flag" />
         <map value="37" />
         <comment value="Intolerance" />
       </mapping>
@@ -163,6 +153,16 @@
         <identity value="requirements-Flag" />
         <map value="39" />
         <comment value="Diagnosis" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Flag" />
+        <map value="42" />
+        <comment value="AlertAllergyRelationship" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Flag" />
+        <map value="43" />
+        <comment value="MedicationContraindicationRelationship" />
       </mapping>
       <mapping>
         <identity value="lm-Flag" />
