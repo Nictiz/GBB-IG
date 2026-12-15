@@ -555,7 +555,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
-        <map value="Condition.subject.patient"/>
+        <map value="Condition.subject"/>
         <comment value="Subject of the condition" />
       </mapping>
     </element>
