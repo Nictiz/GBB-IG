@@ -445,7 +445,7 @@
         <comment value="Mapping to logical model element DeviceUseStatement.bodySite" />
       </mapping>
     </element>
-    <element id="DeviceUseStatement.note.text">
+    <element id="DeviceUseStatement.note">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
           <valueCode value="SHOULD:populate-if-known" />
@@ -462,7 +462,7 @@
           <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
         </extension>
       </extension>
-      <path value="DeviceUseStatement.note.text" />
+      <path value="DeviceUseStatement.note" />
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-DeviceUse" />
