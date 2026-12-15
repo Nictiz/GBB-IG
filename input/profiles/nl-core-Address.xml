@@ -166,7 +166,6 @@
       <definition value="(Human-readable representation of the elements underneath) This component contains the house number, apartment number, street name, street direction, P.O. Box number, delivery hints, and similar address information." />
       <comment value="When extensions are used for providing structured information the line element SHOULD be populated with a human readable representation of the line." />
       <alias value="Adresregel" />
-      <max value="1" />
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Address" />
@@ -186,7 +185,6 @@
     <element id="Address.line.extension:streetName">
       <path value="Address.line.extension" />
       <sliceName value="streetName" />
-      <max value="1" />
       <type>
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-streetName" />
@@ -229,7 +227,6 @@
     <element id="Address.line.extension:houseNumber">
       <path value="Address.line.extension" />
       <sliceName value="houseNumber" />
-      <max value="1" />
       <type>
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-houseNumber" />
@@ -272,7 +269,6 @@
     <element id="Address.line.extension:buildingNumberSuffix">
       <path value="Address.line.extension" />
       <sliceName value="buildingNumberSuffix" />
-      <max value="1" />
       <type>
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-buildingNumberSuffix" />
@@ -315,7 +311,6 @@
     <element id="Address.line.extension:additionalLocator">
       <path value="Address.line.extension" />
       <sliceName value="additionalLocator" />
-      <max value="1" />
       <type>
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-additionalLocator" />
@@ -358,7 +353,6 @@
     <element id="Address.line.extension:unitID">
       <path value="Address.line.extension" />
       <sliceName value="unitID" />
-      <max value="1" />
       <type>
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-unitID" />
@@ -401,7 +395,6 @@
     <element id="Address.line.extension:postBox">
       <path value="Address.line.extension" />
       <sliceName value="postBox" />
-      <max value="1" />
       <type>
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-postBox" />
@@ -594,7 +587,7 @@
           </extension>
         </extension>
         <strength value="preferred" />
-        <description value="This value set defines the ISO 3166 Part 1 2-letter codes"/>
+        <description value="This value set defines the ISO 3166 Part 1 2-letter codes" />
         <valueSet value="http://hl7.org/fhir/ValueSet/iso3166-1-2" />
       </binding>
       <mapping>
