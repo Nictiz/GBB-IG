@@ -105,11 +105,11 @@
       </extension>
       <path value="Flag.extension" />
       <sliceName value="flagDetailExt" />
-      <mustSupport value="true" />
       <type>
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/flag-detail" />
       </type>
+      <mustSupport value="true" />
     </element>
     <element id="Flag.extension:flagDetailExt.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -129,12 +129,12 @@
         </extension>
       </extension>
       <path value="Flag.extension.value[x]" />
-      <mustSupport value="true" />
       <type>
         <code value="Reference" />
         <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-AllergyIntolerance" />
         <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Condition" />
       </type>
+      <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Flag" />
         <map value="10" />
@@ -195,11 +195,11 @@
       </extension>
       <path value="Flag.extension" />
       <sliceName value="flagPriorityExt" />
-      <mustSupport value="true" />
       <type>
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/flag-priority" />
       </type>
+      <mustSupport value="true" />
       <binding>
         <strength value="preferred" />
       </binding>
@@ -509,7 +509,6 @@
         </extension>
       </extension>
       <path value="Flag.subject" />
-      <mustSupport value="true" />
       <type>
         <code value="Reference" />
         <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Location" />
@@ -518,6 +517,7 @@
         <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Practitioner" />
         <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Procedure" />
       </type>
+      <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Flag" />
         <map value="12" />
@@ -647,7 +647,6 @@
         </extension>
       </extension>
       <path value="Flag.author" />
-      <mustSupport value="true" />
       <type>
         <code value="Reference" />
         <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Device" />
@@ -656,6 +655,7 @@
         <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Practitioner" />
         <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-PractitionerRole" />
       </type>
+      <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Flag" />
         <map value="14" />
