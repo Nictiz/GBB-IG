@@ -64,6 +64,7 @@
         </extension>
       </extension>
       <path value="Flag.language" />
+      <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Flag" />
         <map value="19" />
@@ -101,6 +102,7 @@
       </extension>
       <path value="Flag.extension" />
       <sliceName value="flagDetailExt" />
+      <mustSupport value="true" />
       <type>
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/flag-detail" />
@@ -124,6 +126,7 @@
         </extension>
       </extension>
       <path value="Flag.extension.value[x]" />
+      <mustSupport value="true" />
       <type>
         <code value="Reference" />
         <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-AllergyIntolerance" />
@@ -189,6 +192,7 @@
       </extension>
       <path value="Flag.extension" />
       <sliceName value="flagPriorityExt" />
+      <mustSupport value="true" />
       <type>
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/flag-priority" />
@@ -237,6 +241,7 @@
         </extension>
       </extension>
       <path value="Flag.extension.value[x].text" />
+      <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Flag" />
         <map value="35" />
@@ -271,6 +276,7 @@
         </extension>
       </extension>
       <path value="Flag.identifier" />
+      <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Flag" />
         <map value="13" />
@@ -305,6 +311,7 @@
         </extension>
       </extension>
       <path value="Flag.status" />
+      <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Flag" />
         <map value="18" />
@@ -334,6 +341,7 @@
         </extension>
       </extension>
       <path value="Flag.category" />
+      <mustSupport value="true" />
       <binding>
         <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
           <extension url="key">
@@ -382,6 +390,7 @@
         </extension>
       </extension>
       <path value="Flag.code" />
+      <mustSupport value="true" />
       <binding>
         <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
           <extension url="key">
@@ -497,6 +506,7 @@
         </extension>
       </extension>
       <path value="Flag.subject" />
+      <mustSupport value="true" />
       <type>
         <code value="Reference" />
         <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Location" />
@@ -544,6 +554,7 @@
         </extension>
       </extension>
       <path value="Flag.period" />
+      <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Flag" />
         <map value="5" />
@@ -573,6 +584,7 @@
         </extension>
       </extension>
       <path value="Flag.period.start" />
+      <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Flag" />
         <map value="7" />
@@ -602,6 +614,7 @@
         </extension>
       </extension>
       <path value="Flag.period.end" />
+      <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Flag" />
         <map value="9" />
@@ -631,6 +644,7 @@
         </extension>
       </extension>
       <path value="Flag.author" />
+      <mustSupport value="true" />
       <type>
         <code value="Reference" />
         <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Device" />
