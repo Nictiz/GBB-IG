@@ -625,7 +625,7 @@
         <comment value="Version.value" />
       </mapping>
     </element>
-    <element id="Device.note.text">
+    <element id="Device.note">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
           <valueCode value="SHOULD:populate-if-known" />
@@ -642,7 +642,7 @@
           <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
         </extension>
       </extension>
-      <path value="Device.note.text" />
+      <path value="Device.note" />
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Device" />
