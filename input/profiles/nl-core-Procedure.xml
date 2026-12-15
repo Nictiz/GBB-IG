@@ -66,7 +66,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.language" />
+        <map value="Procedure.Language" />
         <comment value="Language" />
       </mapping>
     </element>
@@ -170,7 +170,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.DateAndTimeActionstepPerformed" />
+        <map value="Procedure.Time" />
         <comment value="DateAndTimeActionstepPerformed" />
       </mapping>
     </element>
@@ -242,8 +242,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.CurrentActionState" />
-        <comment value="CurrentActionState" />
+        <map value="Procedure.IsmTransitionCurrentState" />
+        <comment value="ism transition currentState" />
       </mapping>
     </element>
     <element id="Procedure.category">
@@ -464,7 +464,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.DateAndTimeActionstepPerformed" />
+        <map value="Procedure.Time" />
         <comment value="DateAndTimeActionstepPerformed" />
       </mapping>
     </element>
@@ -509,13 +509,13 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.StartDateTime" />
-        <comment value="StartDateTime" />
+        <map value="Procedure.StartDatetime" />
+        <comment value="StartDatetime" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.ScheduledStartDateTime" />
-        <comment value="ScheduledStartDateTime" />
+        <map value="Procedure.ScheduledDatetime" />
+        <comment value="ScheduledDatetime" />
       </mapping>
     </element>
     <element id="Procedure.performed[x]:performedPeriod.end">
@@ -546,8 +546,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.EndDateTime" />
-        <comment value="EndDateTime" />
+        <map value="Procedure.EndDatetime" />
+        <comment value="EndDatetime" />
       </mapping>
     </element>
     <element id="Procedure.recorder">
@@ -580,8 +580,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.Author.Practitioner" />
-        <comment value="Author.Practitioner" />
+        <map value="Procedure.Composer.Practitioner" />
+        <comment value="Composer.Practitioner" />
       </mapping>
       <mapping>
         <identity value="requirements-Procedure" />
@@ -625,8 +625,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.InformationProvider" />
-        <comment value="InformationProvider" />
+        <map value="Procedure.Provider" />
+        <comment value="Provider" />
       </mapping>
     </element>
     <element id="Procedure.performer.actor">
@@ -674,17 +674,17 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.Participations.Performer.Patient" />
+        <map value="Procedure.OtherParticipationsPerformer.Patient" />
         <comment value="Performer.Patient" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.Participations.Performer.Practitioner" />
+        <map value="Procedure.OtherParticipationsPerformer.Practitioner" />
         <comment value="Performer.Practitioner" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.Participations.Performer.PractitionerRole" />
+        <map value="Procedure.OtherParticipationsPerformer.PractitionerRole" />
         <comment value="Performer.PractitionerRole" />
       </mapping>
     </element>
@@ -734,7 +734,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.EventContextHealthcareFacility.location" />
+        <map value="Procedure.HealthcareFacility.Location" />
         <comment value="Location" />
       </mapping>
     </element>
