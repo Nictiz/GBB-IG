@@ -1,8 +1,7 @@
 <StructureDefinition xmlns="http://hl7.org/fhir">
   <id value="nl-core-Procedure" />
   <text>
-    <status value="empty" /><div xmlns="http://www.w3.org/1999/xhtml">No narrative is provided for definitional resources. A human-readable rendering can be found in the implementation guide(s) where this resource is used.</div>
-  </text>
+    <status value="empty" /><div xmlns="http://www.w3.org/1999/xhtml">No narrative is provided for definitional resources. A human-readable rendering can be found in the implementation guide(s) where this resource is used.</div></text>
   <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-imposeProfile">
     <valueCanonical value="http://hl7.eu/fhir/base/StructureDefinition/procedure-eu-core" />
   </extension>
@@ -62,8 +61,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="22" />
-        <comment value="language" />
+        <map value="7" />
+        <comment value="Header.Language" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
@@ -118,8 +117,18 @@
       </binding>
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="13" />
-        <comment value="VerrichtingMethode" />
+        <map value="23" />
+        <comment value="ProcedureMethod" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Procedure" />
+        <map value="44" />
+        <comment value="ProcedureMethod" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Procedure" />
+        <map value="50" />
+        <comment value="SurgicalApproach" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
@@ -156,8 +165,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="1.6" />
-        <comment value="header.date" />
+        <map value="4" />
+        <comment value="Header.Date" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
@@ -186,8 +195,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="0" />
-        <comment value="Identificatienummer" />
+        <map value="2" />
+        <comment value="Header.Identifier" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
@@ -218,18 +227,18 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="9.1" />
-        <comment value="VerrichtingStatus" />
+        <map value="5" />
+        <comment value="Header.Status" />
       </mapping>
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="9.2" />
-        <comment value="VerrichtingStatusEHDS" />
+        <map value="26" />
+        <comment value="Status" />
       </mapping>
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="9.3" />
-        <comment value="VerrichtingStatusOpenEHR" />
+        <map value="30" />
+        <comment value="Current Action State" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
@@ -275,8 +284,8 @@
       </binding>
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="8" />
-        <comment value="Categorie" />
+        <map value="39" />
+        <comment value="Category" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
@@ -323,13 +332,38 @@
       </binding>
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="4.1" />
-        <comment value="VerrichtingNaam" />
+        <map value="8" />
+        <comment value="Code" />
       </mapping>
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="4.2" />
-        <comment value="VerrichtingNaamAnders" />
+        <map value="25" />
+        <comment value="ProcedureType" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Procedure" />
+        <map value="28" />
+        <comment value="ProcedureName" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Procedure" />
+        <map value="32" />
+        <comment value="Intervention" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Procedure" />
+        <map value="42" />
+        <comment value="Code" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Procedure" />
+        <map value="43" />
+        <comment value="Code" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Procedure" />
+        <map value="46" />
+        <comment value="ProcedureType Oral Care (NZa-prestatiecodes)" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
@@ -366,18 +400,18 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="10.1" />
-        <comment value="VerrichtingSubject" />
+        <map value="1" />
+        <comment value="Header.Subject" />
       </mapping>
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="10.2" />
-        <comment value="VerrichtingSubjectOpenEHR" />
+        <map value="27" />
+        <comment value="Subject" />
       </mapping>
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="10.3" />
-        <comment value="VerrichtingSubjectEHDS" />
+        <map value="31" />
+        <comment value="Subject of the Action" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
@@ -420,8 +454,13 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="1.1.1" />
-        <comment value="DatumTijdUitvoering" />
+        <map value="9" />
+        <comment value="ProcedureDate" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Procedure" />
+        <map value="18" />
+        <comment value="ProcedureStartDate" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
@@ -437,8 +476,8 @@
       </type>
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="1.1.2" />
-        <comment value="PeriodeUitvoering" />
+        <map value="9" />
+        <comment value="ProcedureDate" />
       </mapping>
     </element>
     <element id="Procedure.performed[x]:performedPeriod.start">
@@ -465,13 +504,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="1.2" />
-        <comment value="StartdatumTijdNietAfgerondeVerrichting" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Procedure" />
-        <map value="1.3" />
-        <comment value="GeplandeStartdatumTijd" />
+        <map value="18" />
+        <comment value="ProcedureStartDate" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
@@ -507,8 +541,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="1.1.3" />
-        <comment value="Einddatum" />
+        <map value="19" />
+        <comment value="ProcedureEndDate" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
@@ -551,8 +585,8 @@
       </mapping>
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="21" />
-        <comment value="Author" />
+        <map value="3" />
+        <comment value="Header.Author" />
       </mapping>
     </element>
     <element id="Procedure.asserter">
@@ -586,8 +620,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="20" />
-        <comment value="Source" />
+        <map value="6" />
+        <comment value="Header.Source" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
@@ -630,18 +664,13 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="3.1" />
-        <comment value="ZorgverlenerAlsUitvoerder" />
+        <map value="10" />
+        <comment value="Performer" />
       </mapping>
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="3.3" />
-        <comment value="PatientAlsUitvoerder" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Procedure" />
-        <map value="3.4" />
-        <comment value="ContactpersoonAlsUitvoerder" />
+        <map value="37" />
+        <comment value="Performer" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
@@ -695,13 +724,13 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="5.1" />
-        <comment value="ZorginstellingAlsLocatie" />
+        <map value="20" />
+        <comment value="Location" />
       </mapping>
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="5.2" />
-        <comment value="AdresAlsLocatie" />
+        <map value="40" />
+        <comment value="AdressAsLocation" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
@@ -747,13 +776,13 @@
       </binding>
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="7.1" />
-        <comment value="Indicatie" />
+        <map value="12" />
+        <comment value="Reason" />
       </mapping>
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="7.2" />
-        <comment value="Reden" />
+        <map value="22" />
+        <comment value="Indication" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
@@ -794,13 +823,13 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="7.1" />
-        <comment value="Indicatie" />
+        <map value="12" />
+        <comment value="Reason" />
       </mapping>
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="7.2" />
-        <comment value="Reden" />
+        <map value="22" />
+        <comment value="Indication" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
@@ -814,6 +843,33 @@
       </mapping>
     </element>
     <element id="Procedure.bodySite">
+      <path value="Procedure.bodySite" />
+      <short value="ProcedureBodySite" />
+      <alias value="AnatomischeLocatie" />
+      <constraint>
+        <key value="eu-bodysite-1" />
+        <severity value="error" />
+        <human value="Either a body site code or a reference to a BodyStructure resource SHALL be used, but not both." />
+        <expression value="(coding.empty() and text.empty()) or extension('http://hl7.org/fhir/StructureDefinition/bodySite').empty()" />
+        <source value="http://hl7.eu/fhir/base/StructureDefinition/procedure-eu-core" />
+      </constraint>
+      <mustSupport value="false" />
+    </element>
+    <element id="Procedure.bodySite.extension:bodyStructureReference">
+      <path value="Procedure.bodySite.extension" />
+      <sliceName value="bodyStructureReference" />
+      <type>
+        <code value="Extension" />
+        <profile value="http://hl7.org/fhir/StructureDefinition/bodySite" />
+      </type>
+      <isModifier value="false" />
+      <mapping>
+        <identity value="lm-Procedure" />
+        <map value="Procedure.ProcedureDetail.AnatomicalLocation" />
+        <comment value="AnatomicalLocation" />
+      </mapping>
+    </element>
+    <element id="Procedure.bodySite.extension:bodyStructureReference.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
           <valueCode value="SHOULD:populate-if-known" />
@@ -830,35 +886,17 @@
           <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
         </extension>
       </extension>
-      <path value="Procedure.bodySite" />
-      <short value="ProcedureBodySite" />
-      <alias value="AnatomischeLocatie" />
-      <constraint>
-        <key value="eu-bodysite-1" />
-        <severity value="error" />
-        <human value="Either a body site code or a reference to a BodyStructure resource SHALL be used, but not both." />
-        <expression value="(coding.empty() and text.empty()) or extension('http://hl7.org/fhir/StructureDefinition/bodySite').empty()" />
-        <source value="http://hl7.eu/fhir/base/StructureDefinition/procedure-eu-core" />
-      </constraint>
+      <path value="Procedure.bodySite.extension.value[x]" />
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="6" />
-        <comment value="AnatomischeLocatie" />
+        <map value="11" />
+        <comment value="BodySite" />
       </mapping>
-    </element>
-    <element id="Procedure.bodySite.extension:bodyStructureReference">
-      <path value="Procedure.bodySite.extension" />
-      <sliceName value="bodyStructureReference" />
-      <type>
-        <code value="Extension" />
-        <profile value="http://hl7.org/fhir/StructureDefinition/bodySite" />
-      </type>
-      <isModifier value="false" />
       <mapping>
-        <identity value="lm-Procedure" />
-        <map value="Procedure.ProcedureDetail.AnatomicalLocation" />
-        <comment value="AnatomicalLocation" />
+        <identity value="requirements-Procedure" />
+        <map value="21" />
+        <comment value="ProcedureAnatomicalLocation" />
       </mapping>
     </element>
     <element id="Procedure.outcome">
@@ -888,8 +926,8 @@
       </binding>
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="16" />
-        <comment value="Uitkomst" />
+        <map value="13" />
+        <comment value="Outcome" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
@@ -924,8 +962,8 @@
       </binding>
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="17" />
-        <comment value="Complicatie" />
+        <map value="14" />
+        <comment value="Complication" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
@@ -964,8 +1002,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="18" />
-        <comment value="Toelichting" />
+        <map value="17" />
+        <comment value="Note" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
@@ -1001,8 +1039,13 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Procedure" />
-        <map value="14" />
-        <comment value="FocusMedischHulpmiddel" />
+        <map value="16" />
+        <comment value="FocalDevice" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Procedure" />
+        <map value="24" />
+        <comment value="MedicalDevice" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
@@ -1041,7 +1084,7 @@
       <mapping>
         <identity value="requirements-Procedure" />
         <map value="15" />
-        <comment value="GebruiktMedischHulpmiddel" />
+        <comment value="DeviceUsed" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
