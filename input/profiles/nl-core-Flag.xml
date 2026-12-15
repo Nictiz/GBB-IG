@@ -79,6 +79,10 @@
     <element id="Flag.extension">
       <path value="Flag.extension" />
       <slicing>
+        <discriminator>
+          <type value="value"/>
+          <path value="url"/>
+        </discriminator>
         <ordered value="false" />
         <rules value="open" />
       </slicing>
