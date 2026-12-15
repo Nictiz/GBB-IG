@@ -446,7 +446,7 @@
       </binding>
       <mapping>
         <identity value="lm-Condition"/>
-        <map value="Condition.anatomicalLocation.bodySite"/>
+        <map value="Condition.anatomicalLocation[x].bodySite"/>
         <comment value="Body site" />
       </mapping>
       <mapping>
@@ -520,7 +520,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
-        <map value="Condition.anatomicalLocation.bodyStructure"/>
+        <map value="Condition.anatomicalLocation[x].bodyStructure"/>
         <comment value="Body site" />
       </mapping>
     </element>
