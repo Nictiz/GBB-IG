@@ -453,8 +453,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Device" />
-        <map value="Device.deviceName.Name" />
-        <comment value="DeviceName.Name" />
+        <map value="Device.deviceName.name" />
+        <comment value="DeviceName.name" />
       </mapping>
     </element>
     <element id="Device.deviceName.type">
