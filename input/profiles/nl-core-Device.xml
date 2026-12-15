@@ -457,7 +457,7 @@
         <comment value="DeviceName.name" />
       </mapping>
     </element>
-    <element id="Device.deviceName.type.coding">
+    <element id="Device.deviceName.type">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
           <valueCode value="SHALL:populate" />
@@ -474,7 +474,7 @@
           <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
         </extension>
       </extension>
-      <path value="Device.deviceName.type.coding" />
+      <path value="Device.deviceName.type" />
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Device" />
