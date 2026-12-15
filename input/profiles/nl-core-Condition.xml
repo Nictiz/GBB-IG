@@ -858,6 +858,11 @@
       <short value="Most recent Stage Group" />
       <min value="1" />
       <mustSupport value="true"/>
+      <binding>   
+        <strength value="example" />
+        <description value="Example value set for the type of stages of cancer and other conditions" />
+        <valueSet value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.31" />
+      </binding>
       <mapping>
         <identity value="requirements-Condition" />
         <map value="33" />
