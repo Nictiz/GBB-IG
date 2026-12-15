@@ -203,8 +203,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="DeviceUseStatement.timing" />
-        <comment value="Mapping to logical model element DeviceUseStatement.timing" />
+        <map value="DeviceUseStatement.timing[x]" />
+        <comment value="Mapping to logical model element DeviceUseStatement.timing[x]" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.recordedOn">
