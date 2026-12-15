@@ -335,7 +335,7 @@
         </extension>
       </extension>
       <path value="Condition.code" />
-      <definition value="The problem code specifies the problem. Depending on the setting, different code systems can be used. The ProblemCodelist provides an overview of the possible code systems." />
+      <definition value="The problem code specifies the problem." />
       <min value="1" />
       <mustSupport value="true"/>
       <binding>    
