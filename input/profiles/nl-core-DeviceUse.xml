@@ -6,9 +6,6 @@
       No narrative is provided for definitional resources. A human-readable rendering can be found in the implementation guide(s) where this resource is used.
     </div>
   </text>
-  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-compliesWithProfile">
-    <valueCanonical value="http://hl7.eu/fhir/eps/StructureDefinition/deviceUseStatement-eu-eps"/>
-  </extension>
   <url value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-DeviceUse" />
   <name value="NlcoreDeviceUse" />
   <title value="nl core DeviceUse" />
@@ -66,6 +63,11 @@
         <map value="DEVICEUSE-08" />
         <comment value="FHIR element mapped to information requirement DEVICEUSE-08." />
       </mapping>
+      <mapping>
+        <identity value="lm-DeviceUse" />
+        <map value="DeviceUseStatement.language" />
+        <comment value="Mapping to logical model element DeviceUseStatement.language." />
+      </mapping>
     </element>
     <element id="DeviceUseStatement.identifier">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -93,8 +95,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="MedischHulpmiddel.identificatienummer" />
-        <comment value="Mapping to logical model element MedischHulpmiddel.identificatienummer." />
+        <map value="DeviceUseStatement.identifier" />
+        <comment value="Mapping to logical model element DeviceUseStatement.identifier" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.status">
@@ -123,8 +125,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="MedischHulpmiddel.status" />
-        <comment value="Mapping to logical model element MedischHulpmiddel.status." />
+        <map value="DeviceUseStatement.status" />
+        <comment value="Mapping to logical model element DeviceUseStatement.status" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.subject">
@@ -158,8 +160,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="MedischHulpmiddel.patient" />
-        <comment value="Mapping to logical model element MedischHulpmiddel.patient." />
+        <map value="DeviceUseStatement.subject" />
+        <comment value="Mapping to logical model element DeviceUseStatement.subject" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.timing[x]">
@@ -201,8 +203,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="MedischHulpmiddel.periode" />
-        <comment value="Mapping to logical model element MedischHulpmiddel.periode." />
+        <map value="DeviceUseStatement.timing" />
+        <comment value="Mapping to logical model element DeviceUseStatement.timing" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.recordedOn">
@@ -231,8 +233,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="MedischHulpmiddel.registratieDatumTijd" />
-        <comment value="Mapping to logical model element MedischHulpmiddel.registratieDatumTijd." />
+        <map value="DeviceUseStatement.recordedOn" />
+        <comment value="Mapping to logical model element DeviceUseStatement.recordedOn" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.source">
@@ -265,6 +267,11 @@
         <identity value="requirements-DeviceUse" />
         <map value="DEVICEUSE-07" />
         <comment value="Mapping to information requirement DEVICEUSE-07." />
+      </mapping>
+      <mapping>
+        <identity value="lm-DeviceUse" />
+        <map value="DeviceUseStatement.source[x]" />
+        <comment value="Mapping to logical model element DeviceUseStatement.source[x]" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.device">
@@ -312,8 +319,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="MedischHulpmiddel.device" />
-        <comment value="Mapping to logical model element MedischHulpmiddel.device." />
+        <map value="DeviceUseStatement.device" />
+        <comment value="Mapping to logical model element DeviceUseStatement.device" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.reasonCode">
@@ -342,8 +349,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="MedischHulpmiddel.redenVanGebruik" />
-        <comment value="Mapping to logical model element MedischHulpmiddel.redenVanGebruik." />
+        <map value="DeviceUseStatement.reasonCode" />
+        <comment value="Mapping to logical model element DeviceUseStatement.reasonCode" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.reasonReference">
@@ -389,8 +396,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="MedischHulpmiddel.motivatieVanGebruik[x]" />
-        <comment value="Mapping to logical model element MedischHulpmiddel.motivatieVanGebruik[x]." />
+        <map value="DeviceUseStatement.reasonReference[x]" />
+        <comment value="Mapping to logical model element DeviceUseStatement.reasonReference[x]." />
       </mapping>
     </element>
     <element id="DeviceUseStatement.bodySite">
@@ -434,8 +441,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="MedischHulpmiddel.anatomischeLocatie" />
-        <comment value="Mapping to logical model element MedischHulpmiddel.anatomischeLocatie." />
+        <map value="DeviceUseStatement.bodySite" />
+        <comment value="Mapping to logical model element DeviceUseStatement.bodySite" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.note.text">
@@ -464,8 +471,8 @@
       </mapping>
       <mapping>
         <identity value="lm-DeviceUse" />
-        <map value="MedischHulpmiddel.toelichting" />
-        <comment value="Mapping to logical model element MedischHulpmiddel.toelichting." />
+        <map value="DeviceUseStatement.note" />
+        <comment value="Mapping to logical model element DeviceUseStatement.note" />
       </mapping>
     </element>
   </differential>
