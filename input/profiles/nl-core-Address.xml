@@ -74,8 +74,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.AddressUse" />
-        <comment value="Use" />
+        <map value="Address.Use" />
+        <comment value="Adresgebruik" />
       </mapping>
     </element>
     <element id="Address.type">
@@ -107,8 +107,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.type" />
-        <comment value="Type" />
+        <map value="Address.Type" />
+        <comment value="Adressoort" />
       </mapping>
     </element>
     <element id="Address.text">
@@ -140,8 +140,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.text" />
-        <comment value="text/FullAddress" />
+        <map value="Address.FullAddress" />
+        <comment value="VolledigAdres" />
       </mapping>
     </element>
     <element id="Address.line">
@@ -170,8 +170,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.use" />
-        <comment value="Line" />
+        <map value="Address.Line" />
+        <comment value="Adresregel" />
       </mapping>
     </element>
     <element id="Address.line.extension">
@@ -217,8 +217,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.streetName" />
-        <comment value="StreetName" />
+        <map value="Address.StreetName" />
+        <comment value="Straatnaam" />
       </mapping>
     </element>
     <element id="Address.line.extension:houseNumber">
@@ -260,8 +260,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.houseNumber" />
-        <comment value="HouseNumber" />
+        <map value="Address.HouseNumber" />
+        <comment value="Huisnummer" />
       </mapping>
     </element>
     <element id="Address.line.extension:buildingNumberSuffix">
@@ -294,7 +294,7 @@
       <path value="Address.line.extension.value[x]" />
       <short value="BuildingNumberSuffix" />
       <definition value="A letter following the house number as assigned by the municipal authorities. Any alphabetic character, fraction or other text that may appear after the numeric portion of a building number." />
-      <alias value="Huisnummerletter" />
+      <alias value="HuisnummerToevoeging" />
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Address" />
@@ -303,8 +303,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.buildingNumberSuffix" />
-        <comment value="BuildingNumberSuffix" />
+        <map value="Address.BuildingNumberSuffix" />
+        <comment value="HuisnummerToevoeging" />
       </mapping>
     </element>
     <element id="Address.line.extension:additionalLocator">
@@ -346,8 +346,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.additionalLocator" />
-        <comment value="AdditionalLocator" />
+        <map value="Address.AdditionalLocator" />
+        <comment value="AanduidingBijNummer" />
       </mapping>
     </element>
     <element id="Address.line.extension:unitID">
@@ -384,8 +384,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.additionalInformation" />
-        <comment value="UnitID/AdditionalInformation" />
+        <map value="Address.AdditionalInformation" />
+        <comment value="AdditioneleInformatie" />
       </mapping>
     </element>
     <element id="Address.line.extension:postBox">
@@ -428,8 +428,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.postbox" />
-        <comment value="Postbox" />
+        <map value="Address.PostBox" />
+        <comment value="Postbus" />
       </mapping>
     </element>
     <element id="Address.city">
@@ -461,8 +461,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.placeOfResidence" />
-        <comment value="PlaceOfResidence" />
+        <map value="Address.City" />
+        <comment value="Stad" />
       </mapping>
     </element>
     <element id="Address.district">
@@ -494,8 +494,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.municipality" />
-        <comment value="Municipality" />
+        <map value="Address.Municipality" />
+        <comment value="Gemeente" />
       </mapping>
     </element>
     <element id="Address.postalCode">
@@ -527,7 +527,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.postcode" />
+        <map value="Address.PostalCode" />
         <comment value="Postcode" />
       </mapping>
     </element>
@@ -584,7 +584,7 @@
           </extension>
         </extension>
         <strength value="preferred" />
-        <description value="This value set defines the ISO 3166 Part 1 2-letter codes"/>
+        <description value="This value set defines the ISO 3166 Part 1 2-letter codes" />
         <valueSet value="http://hl7.org/fhir/ValueSet/iso3166-1-2" />
       </binding>
       <mapping>
@@ -599,8 +599,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.country" />
-        <comment value="Country" />
+        <map value="Address.Country" />
+        <comment value="Land" />
       </mapping>
     </element>
     <element id="Address.period">
@@ -627,13 +627,13 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Address" />
-        <map value=" NL:ADDR17" />
-        <comment value="UsablePeriod" />
+        <map value="NL:ADDR17" />
+        <comment value="Period" />
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.usablePeriod" />
-        <comment value="UsablePeriod" />
+        <map value="Address.Period" />
+        <comment value="Periode" />
       </mapping>
     </element>
     <element id="Address.period.start">
