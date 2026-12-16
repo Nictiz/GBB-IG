@@ -355,8 +355,8 @@
       </mapping>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="17" />
-        <comment value="Care episode title" />
+        <map value="16" />
+        <comment value="Name of the problem" />
       </mapping>
       <mapping>
         <identity value="requirements-Condition" />
@@ -395,8 +395,8 @@
       <mustSupport value="true"/>
       <mapping>
         <identity value="requirements-Condition" />
-        <map value="16" />
-        <comment value="Name of the problem" />
+        <map value="17" />
+        <comment value="Care episode title" />
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
