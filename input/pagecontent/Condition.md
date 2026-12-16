@@ -1,11 +1,7 @@
 {% include_relative Condition-Concept-nl.md %}
 
 ### Afwijking van EHDS in het implementatie-artefact 
-De informatiebehoefte afkomstig uit het logische model van EHDSCondition zijn verwerkt in het afsprakenmodel van deze GBB. Echter, EHDSCondition is moeilijk volledig te implementeren in FHIR. Het dataelement header.author[x] is volgens het logische model een herhalend element, maar het meest relevante resourcetype van FHIR, Condition, hanteert strengere kardinaliteit (0..1), waardoor niet aan de EHDS-richtlijnen kan worden voldaan. Voor dit probleem is een Jira-ticket aangemaakt op het [HL7 Jira bord](https://jira.hl7.org/browse/FHIR-58077).
-
-### Bekende toekomstige ontwikkelpunten
-Deze versie van GBB Gezondheidstoestand is volop in ontwikkeling. In de volgende iteratie worden minstens Nederlandse informatiebehoefte uit de zibs Diagnose en AandoeningOfGesteldheid uit de publicatie van 2024 geanalyseerd, welke goed kunnen aansluiten bij bestaande modellering van de huidige versDeie van deze GBB of kunnen resulteren in aanvullende data-elementen.  
-Daarnaast zal in een toekomstige versie van ART-DECOR het mogelijk worden om obligations per data-element per systeemrol te duiden en additionele bindings in terminologie te koppelen. Informatiebehoefte van andere informatiestandaarden zullen in de toekomst worden geanalyseerd.
+De informatiebehoefte afkomstig uit het logische model van EHDSCondition zijn verwerkt in het afsprakenmodel van deze GBB. Echter, EHDSCondition is moeilijk volledig te implementeren in FHIR. Het dataelement header.author[x] is volgens het logische model een herhalend element, maar het meest relevante resourcetype van FHIR, Condition, hanteert strengere kardinaliteit (0..1), waardoor niet aan de EHDS-richtlijnen kan worden voldaan. Voor dit probleem is een Jira-ticket aangemaakt op het [HL7 Jira bord](https://jira.hl7.org/browse/FHIR-58077) en ook [Nictiz Productarchitectuur Jira board](https://nictiz.atlassian.net/jira/browse/PAT-422).
 
 ### Bekende problemen
 
