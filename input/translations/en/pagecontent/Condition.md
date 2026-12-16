@@ -1,4 +1,4 @@
-{% include_relative Condition-Concept.md %}
+{% include_relative Condition-Concept-en.md %}
 
 ### Deviation from EHDS in the implementation artifact
 The information requirements from the EHDSCondition logical model have been incorporated into the specification model of this GBB. However, EHDSCondition is difficult to implement fully in FHIR. According to the logical model, the header.author[x] data element is repeatable, but the most relevant FHIR resource type, Condition, applies a stricter cardinality (0..1). Consequently, the EHDS guidelines cannot be met. A Jira ticket has been created for this issue on the [HL7 Jira board](https://jira.hl7.org/browse/FHIR-58077).
