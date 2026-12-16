@@ -21,6 +21,3 @@ issues should occur: false
     "StructureDefinition.differential.element[*].extension[*].extension[1].value.ofType(canonical)":
       - message: "A definition could not be found for Canonical URL 'http://ig.nictiz.nl/gbb/ActorDefinition/"
         reason: ActorDefinitions are normally not part of the input, they are downloaded from ART-DECOR at build time. They aren't required for succesful validation, the Validator only outputs a message, but since these messages clutter the output, the issue is suppressed here.
-    "*":
-        message: "OBLIGATION NOT PRESENT IN LOGICAL MODEL: Condition.anatomicalLocation.bodyStructure in logical model has no obligation for actor [http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem,] while Condition.bodySite.extension:bodySite in the profile does"
-        reason: The QA tooling reports a mismatch between the obligation defined in the profile and the corresponding element in the logical model. This is a known tooling limitation and does not represent an intentional deviation in the profile.

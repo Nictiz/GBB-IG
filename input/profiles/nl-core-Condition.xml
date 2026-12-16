@@ -434,13 +434,18 @@
         <strength value="preferred" />
       </binding>
       <mapping>
+        <identity value="requirements-Condition" />
+        <map value="44" />
+        <comment value="Body site" />
+      </mapping>
+      <mapping>
         <identity value="lm-Condition"/>
         <map value="Condition.anatomicalLocation.bodySite"/>
         <comment value="Body site" />
       </mapping>
       <mapping>
-        <identity value="requirements-Condition" />
-        <map value="44" />
+        <identity value="lm-Condition"/>
+        <map value="Condition.anatomicalLocation.bodyStructure"/>
         <comment value="Body site" />
       </mapping>
     </element>
@@ -468,11 +473,6 @@
         <profile value="http://hl7.org/fhir/StructureDefinition/bodySite" />
       </type>
       <mustSupport value="true"/>
-      <mapping>
-        <identity value="lm-Condition"/>
-        <map value="Condition.anatomicalLocation.bodyStructure"/>
-        <comment value="Body site" />
-      </mapping>
     </element>
     <element id="Condition.bodySite.extension:bodySite.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
