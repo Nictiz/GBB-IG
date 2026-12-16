@@ -677,7 +677,7 @@
       <mapping>
         <identity value="requirements-Condition" />
         <map value="23" />
-        <comment value="End date of the care episode" />
+        <comment value="End date of the episode" />
       </mapping>
       <mapping>
         <identity value="lm-Condition"/>
