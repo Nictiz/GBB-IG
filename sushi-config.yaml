@@ -176,7 +176,7 @@ menu:
     Vlag:
       Overzicht: Flag.html
       Requirements: Requirements-Flag.html
-      Afsprakenmodel: StructureDefinition-Flag-model.html
+      Afsprakenmodel: StructureDefinition-LogicalModelFlag.html
       FHIR-profiel: StructureDefinition-nl-core-Flag.html
     Zorgverlener:
       Overzicht: Practitioner.html
