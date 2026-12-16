@@ -443,11 +443,6 @@
         <map value="Condition.anatomicalLocation.bodySite"/>
         <comment value="Body site" />
       </mapping>
-      <mapping>
-        <identity value="lm-Condition"/>
-        <map value="Condition.anatomicalLocation.bodyStructure"/>
-        <comment value="Body site" />
-      </mapping>
     </element>
     <element id="Condition.bodySite.extension:bodySite">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -473,6 +468,12 @@
         <profile value="http://hl7.org/fhir/StructureDefinition/bodySite" />
       </type>
       <mustSupport value="true"/>
+      <!-- Temporarily disabled because this element causes an issue with the logical model generation. 
+      <mapping>
+        <identity value="lm-Condition"/>
+        <map value="Condition.anatomicalLocation.bodyStructure"/>
+        <comment value="Body site" />
+      </mapping> -->
     </element>
     <element id="Condition.bodySite.extension:bodySite.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
