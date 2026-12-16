@@ -68,6 +68,7 @@
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/note" />
       </type>
+      <mustSupport value="true" />
       <isModifier value="false" />
     </element>
     <element id="Address.extension:note.value[x]">
@@ -88,15 +89,16 @@
         </extension>
       </extension>
       <path value="Address.extension.value[x]" />
-      <mapping>
-        <identity value="requirements-Address" />
-        <map value="NL:ADDR18" />
-        <comment value="Entry instructions" />
-      </mapping>
+      <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Address" />
         <map value="NL:ADDR19" />
         <comment value="Comments" />
+      </mapping>
+      <mapping>
+        <identity value="lm-Address" />
+        <map value="Address.note" />
+        <comment value="Toelichting" />
       </mapping>
     </element>
     <element id="Address.use">
