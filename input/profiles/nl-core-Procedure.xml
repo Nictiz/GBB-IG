@@ -246,6 +246,21 @@
         <comment value="ism transition currentState" />
       </mapping>
     </element>
+    <element id="Procedure.statusReason">
+      <path value="Procedure.statusReason" />
+      <short value="Reason" />
+      <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-Procedure" />
+        <map value="47" />
+        <comment value="Reason stopped/not performed" />
+      </mapping>
+      <mapping>
+        <identity value="lm-Procedure" />
+        <map value="Procedure.Reason" />
+        <comment value="Reason" />
+      </mapping>
+    </element>
     <element id="Procedure.category">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
@@ -463,6 +478,16 @@
         <comment value="ProcedureStartDate" />
       </mapping>
       <mapping>
+        <identity value="requirements-Procedure" />
+        <map value="29" />
+        <comment value="Date and time Action step performed" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Procedure" />
+        <map value="41" />
+        <comment value="Performed" />
+      </mapping>
+      <mapping>
         <identity value="lm-Procedure" />
         <map value="Procedure.Time" />
         <comment value="DateAndTimeActionstepPerformed" />
@@ -478,6 +503,11 @@
         <identity value="requirements-Procedure" />
         <map value="9" />
         <comment value="ProcedureDate" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Procedure" />
+        <map value="41" />
+        <comment value="Performed" />
       </mapping>
     </element>
     <element id="Procedure.performed[x]:performedPeriod.start">
@@ -548,6 +578,11 @@
         <identity value="lm-Procedure" />
         <map value="Procedure.EndDatetime" />
         <comment value="EndDatetime" />
+      </mapping>
+      <mapping>
+        <identity value="lm-Procedure" />
+        <map value="Procedure.Time" />
+        <comment value="DateAndTimeActionstepPerformed" />
       </mapping>
     </element>
     <element id="Procedure.recorder">
