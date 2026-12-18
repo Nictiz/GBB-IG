@@ -1,0 +1,3883 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "2.16.840.1.113883.2.4.3.11.60.40.3.14.1--20260617000000",
+  "language": "en",
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+      "valuePeriod": {
+        "start": "2026-06-17T00:00:00Z"
+      }
+    }
+  ],
+  "url": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.40.3.14.1--20260617000000",
+  "identifier": [
+    {
+      "use": "official",
+      "system": "urn:ietf:rfc:3986",
+      "value": "urn:oid:2.16.840.1.113883.2.4.3.11.60.40.3.14.1"
+    }
+  ],
+  "version": "2026-06-17T00:00:00",
+  "name": "Procedure",
+  "_name": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "nl"
+          },
+          {
+            "url": "content",
+            "valueString": "Verrichting"
+          }
+        ]
+      }
+    ]
+  },
+  "title": "Procedure",
+  "_title": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "nl"
+          },
+          {
+            "url": "content",
+            "valueString": "Verrichting"
+          }
+        ]
+      }
+    ]
+  },
+  "status": "draft",
+  "publisher": "Kerngroep Registratie aan de Bron",
+  "description": "**Concept** \n\nThe concept Procedure describes therapeutic or diagnostic procedure undergone by the patient or which the patient will undergo. The concept can describe in the right context historical, future as well as advised procedures.\nA procedure can be a simple blood pressure measurement, but also a complex heart surgery.\nIn some care settings, the term treatment t is used instead of the term procedure.\n\n **Purpose** \n\nA procedure is carried out or planned as part of a planned policy or to obtain additional information in the diagnostic process. Procedures are documented to gain insight into the treatment of a patient. In addition, procedures are documented for administrative purposes such as invoicing and workload measurement, scientific research and/or education.\n\n **Example Instances** \n\n![nl.zorg.Verrichting-5.2-ExampleInstances-1579833181-1.png](http://decor.nictiz.nl/decor/data/projects/zib2020bbr/zib2020bbr-images/nl.zorg.Verrichting-5.2-ExampleInstances-1579833181-1.png)",
+  "_description": {
+    "extension": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/translation",
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "nl"
+          },
+          {
+            "url": "content",
+            "valueMarkdown": "**Concept** \n\nHet concept Verrichting beschrijft een therapeutische of diagnostische verrichting, die de patiënt heeft ondergaan of zal ondergaan. Het concept kan in de juiste context zowel historische, toekomstige als geadviseerde verrichtingen beschrijven. \nEen verrichting kan een simpele bloeddrukmeting zijn maar ook een complexe hartoperatie.\nIn sommige zorgsectoren wordt in plaats van  de term verrichting de term behandeling gebruikt.\n\n **Purpose** \n\nEen verrichting wordt uitgevoerd of gepland in het kader van een uitgezet beleid of voor het verkrijgen van aanvullende informatie in het diagnostisch proces. Het vastleggen van verrichtingen dient om inzicht te krijgen in de behandeling van de patiënt. Daarnaast worden verrichtingen vastgelegd ten behoeve van administratieve doeleinden zoals facturering en werklastmeting, wetenschappelijk onderzoek en/of onderwijs.\n\n **Example Instances** \n\n![nl.zorg.Verrichting-5.2-ExampleInstances-1579833181-1.png](http://decor.nictiz.nl/decor/data/projects/zib2020bbr/zib2020bbr-images/nl.zorg.Verrichting-5.2-ExampleInstances-1579833181-1.png)\n\n **References** \n\n1. Waardelijst GGZ-Verrichtingen [Online] Beschikbaar op: http://https://www.vippggz.nl/waardelijst-ggz-verrichtingen.html [Geraadpleegd: 03-08-2020].\n\n **Revision History** \n\n __Publicatieversie 1.0__ (15-02-2013)\n\n __Publicatieversie 1.1__ (01-07-2013)\nBevat:[ZIB-55](https://bits.nictiz.nl/browse/ZIB-55),[ZIB-24](https://bits.nictiz.nl/browse/ZIB-24).\n\n __Publicatieversie 1.2__ (01-04-2015)\nBevat:[ZIB-84](https://bits.nictiz.nl/browse/ZIB-84),[ZIB-93](https://bits.nictiz.nl/browse/ZIB-93),[ZIB-95](https://bits.nictiz.nl/browse/ZIB-95),[ZIB-122](https://bits.nictiz.nl/browse/ZIB-122),[ZIB-270](https://bits.nictiz.nl/browse/ZIB-270),[ZIB-271](https://bits.nictiz.nl/browse/ZIB-271),[ZIB-272](https://bits.nictiz.nl/browse/ZIB-272),[ZIB-273](https://bits.nictiz.nl/browse/ZIB-273),[ZIB-308](https://bits.nictiz.nl/browse/ZIB-308),[ZIB-325](https://bits.nictiz.nl/browse/ZIB-325),[ZIB-353](https://bits.nictiz.nl/browse/ZIB-353).\n\nIncl. algemene wijzigingsverzoeken:\n[ZIB-94](https://bits.nictiz.nl/browse/ZIB-94),[ZIB-154](https://bits.nictiz.nl/browse/ZIB-154),[ZIB-200](https://bits.nictiz.nl/browse/ZIB-200),[ZIB-201](https://bits.nictiz.nl/browse/ZIB-201),[ZIB-309](https://bits.nictiz.nl/browse/ZIB-309),[ZIB-324](https://bits.nictiz.nl/browse/ZIB-324),[ZIB-326](https://bits.nictiz.nl/browse/ZIB-326).\n\n __Publicatieversie 3.0__ (01-05-2016)\nBevat:[ZIB-401](https://bits.nictiz.nl/browse/ZIB-401),[ZIB-453](https://bits.nictiz.nl/browse/ZIB-453).\n\n __Publicatieversie 3.1__ (04-09-2017)\nBevat:[ZIB-475](https://bits.nictiz.nl/browse/ZIB-475),[ZIB-549](https://bits.nictiz.nl/browse/ZIB-549),[ZIB-564](https://bits.nictiz.nl/browse/ZIB-564),[ZIB-576](https://bits.nictiz.nl/browse/ZIB-576),[ZIB-578](https://bits.nictiz.nl/browse/ZIB-578)\n\n __Publicatieversie 4.0__ (04-09-2017)\nBevat:[ZIB-457](https://bits.nictiz.nl/browse/ZIB-457),[ZIB-458](https://bits.nictiz.nl/browse/ZIB-458),[ZIB-515](https://bits.nictiz.nl/browse/ZIB-515),[ZIB-518](https://bits.nictiz.nl/browse/ZIB-518),[ZIB-549](https://bits.nictiz.nl/browse/ZIB-549),[ZIB-564](https://bits.nictiz.nl/browse/ZIB-564),[ZIB-574](https://bits.nictiz.nl/browse/ZIB-574),[ZIB-576](https://bits.nictiz.nl/browse/ZIB-576),[ZIB-578](https://bits.nictiz.nl/browse/ZIB-578),[ZIB-581](https://bits.nictiz.nl/browse/ZIB-581),[ZIB-585](https://bits.nictiz.nl/browse/ZIB-585).\n\n __Publicatieversie 4.1__ (31-12-2017)\nBevat:[ZIB-646](https://bits.nictiz.nl/browse/ZIB-646).\n\n __Publicatieversie 4.2__ (26-02-2019)\nBevat:[ZIB-624](https://bits.nictiz.nl/browse/ZIB-624),[ZIB-633](https://bits.nictiz.nl/browse/ZIB-633),[ZIB-625](https://bits.nictiz.nl/browse/ZIB-625),[ZIB-675](https://bits.nictiz.nl/browse/ZIB-675).\n\nPublicatieversie __5.0__ (06-07-2019)\nBevat:[ZIB-821](https://bits.nictiz.nl/browse/ZIB-821).\n\nPublicatieversie __5.1__ (31-01-2020)\nBevat:[ZIB-954](https://bits.nictiz.nl/browse/ZIB-954),[ZIB-908](https://bits.nictiz.nl/browse/ZIB-908).\n\nPublicatieversie __5.2__ (01-09-2020)\nBevat:[ZIB-666](https://bits.nictiz.nl/browse/ZIB-666),[ZIB-993](https://bits.nictiz.nl/browse/ZIB-993),[ZIB-1087](https://bits.nictiz.nl/browse/ZIB-1087),[ZIB-1088](https://bits.nictiz.nl/browse/ZIB-1088),[ZIB-1095](https://bits.nictiz.nl/browse/ZIB-1095),[ZIB-1116](https://bits.nictiz.nl/browse/ZIB-1116)."
+          }
+        ]
+      }
+    ]
+  },
+  "fhirVersion": "4.0.1",
+  "mapping": [
+    {
+      "identity": "NlzorgpartAnatomicalLocation-1.0",
+      "uri": "http://decor.nictiz.nl/decor/services/RetrieveDataSet?prefix=zib2020bbr-&version=&language=en-US&id=2.16.840.1.113883.2.4.3.11.60.40.3.20.7&effectiveDate=2020-09-01T00:00:00",
+      "name": "nl.zorg.part.AnatomicalLocation 1.0"
+    },
+    {
+      "identity": "NlzorgProcedure-5.2",
+      "uri": "http://decor.nictiz.nl/decor/services/RetrieveDataSet?prefix=zib2020bbr-&version=&language=en-US&id=2.16.840.1.113883.2.4.3.11.60.40.3.14.1&effectiveDate=2020-09-01T00:00:00",
+      "name": "nl.zorg.Procedure 5.2"
+    },
+    {
+      "identity": "Procedure",
+      "uri": "http://ig.nictiz.nl/gbb/Requirements/Procedure",
+      "name": "Procedure"
+    }
+  ],
+  "kind": "logical",
+  "abstract": false,
+  "type": "http://decor.nictiz.nl/fhir/StructureDefinition/Procedure",
+  "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Base",
+  "derivation": "specialization",
+  "snapshot": {
+    "element": [
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.40.1.14.1.1--20260617000000",
+        "path": "Procedure",
+        "short": "Root concept of the Procedure information model.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Rootconcept van de bouwsteen Verrichting."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Root concept of the Procedure information model. This root concept contains all data elements of the Procedure information model.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Rootconcept van de bouwsteen Verrichting. Dit rootconcept bevat alle gegevenselementen van de bouwsteen Verrichting."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Verrichting"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure",
+          "min": 0,
+          "max": "*"
+        },
+        "mapping": [
+          {
+            "identity": "NlzorgProcedure-5.2",
+            "map": "NL-CM-14.1.1",
+            "comment": "Procedure (SPEC)"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.604--20260930122800",
+        "path": "Procedure.feederAuditOriginatingSystemItemIds",
+        "short": "Business identifier for the object, unique within its system.Class: LOCATABLE.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Identificatienummer voor het object, uniek binnen het betreffende systeem."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Business identifier for the object, unique within its system.\nClass: LOCATABLE.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Identificatienummer voor het object, uniek binnen het betreffende systeem."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Identificatienummer"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.feederAuditOriginatingSystemItemIds",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "Identifier"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.444--20260713114047",
+        "path": "Procedure.subject",
+        "short": "The human subject referred to in this Action.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De natuurlijke persoon waarop deze handeling betrekking heeft."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "The human subject referred to in this Action. This is usually the Subject of the Health Record, that is the patient. However in certain circumstances it may refer to others, for example an organ donor, a fetus, or a family member.\nClass: ENTRY.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De natuurlijke persoon waarop deze handeling betrekking heeft. Dit is meestal de betrokkene van het gezondheidsdossier (de patiënt). In specifieke situaties kan dit echter ook een andere persoon zijn, zoals een orgaandonor, een foetus of een familielid."
+                }
+              ]
+            }
+          ]
+        },
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.subject",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "Base"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.445--20260714081221",
+        "path": "Procedure.subject.patient",
+        "code": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "116154003",
+            "display": "patiënt"
+          }
+        ],
+        "short": "Root concept of the Patient information model.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Rootconcept van de bouwsteen Patiënt."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Root concept of the Patient information model. This root concept contains all data elements of the Patient information model.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Rootconcept van de bouwsteen Patiënt. Dit rootconcept bevat alle gegevenselementen van de bouwsteen Patiënt."
+                }
+              ]
+            }
+          ]
+        },
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.subject.patient",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.1--20260529090058"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.607--20261011214317",
+        "path": "Procedure.composer[x]",
+        "short": "The Author/composer is the person who is responsible for creation of the content of the clinical document/composition, in this case Procedure.Class: COMPOSITION.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De auteur/componist is de persoon die verantwoordelijk is voor het creëren van de inhoud van het klinische document/de compositie, in dit geval Verrichting."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "The Author/composer is the person who is responsible for creation of the content of the clinical document/composition, in this case Procedure.\n\nClass: COMPOSITION.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De auteur/componist is de persoon die verantwoordelijk is voor het creëren van de inhoud van het klinische document/de compositie, in dit geval Verrichting."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Auteur[x]"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.composer[x]",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.4--20260608135054"
+          },
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.7--20260611062624"
+          },
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.11--20260709095827"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.611--20261011220301",
+        "path": "Procedure.provider[x]",
+        "short": "A record of the person or agent who provided the information.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Een registratie van de persoon of entiteit die de informatie heeft verstrekt."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "A record of the person or agent who provided the information. This could include the patient; a patient agent, e.g. parent, guardian; the clinician or a device/software. It is generally only used when the information provider needs to be made explicit - that is, it is NOT the overall Composition Author/composer or other identified individuals/parties participating in the event.\nClass: ENTRY.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Een registratie van de persoon of entiteit die de informatie heeft verstrekt. Dit kan de patiënt zijn, een vertegenwoordiger van de patiënt (bijvoorbeeld een ouder of voogd), de behandelaar of een apparaat/software. Dit wordt doorgaans alleen gebruikt wanneer de informatieverstrekker expliciet moet worden vermeld. Het gaat dus NIET om de algemene auteur/componist van de compositie of om andere geïdentificeerde personen/partijen die aan de gebeurtenis deelnemen."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "InformatieVerstrekker[x]"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.provider[x]",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.1--20260529090058"
+          },
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.4--20260608135054"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.614--20261011220536",
+        "path": "Procedure.language",
+        "short": "Optional indicator of the localised language in which the value is written.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Optionele aanduiding van de gelokaliseerde taal waarin de waarde is geschreven."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Optional indicator of the localised language in which the value is written. Only used when either the text object is in a different language from the enclosing`ENTRY`, or else the text object is being used outside of an`ENTRY`or other enclosing structure which indicates the language.\n\n *Coded from openEHR Code Set languages.*  *\n* Class: ENTRY.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Optionele aanduiding van de gelokaliseerde taal waarin de waarde is geschreven. Alleen gebruikt wanneer het tekstobject in een andere taal is dan de omringende`ENTRY`, of wanneer het tekstobject buiten een`ENTRY`of andere omringende structuur wordt gebruikt die de taal aangeeft.\n\n *Gecodeerd volgens de openEHR-codeset voor talen.*"
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Taal"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.language",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ],
+        "binding": {
+          "strength": "preferred",
+          "description": "Common Languages",
+          "valueSet": "http://hl7.org/fhir/ValueSet/languages"
+        }
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.40.1.14.1.6--20260617000000",
+        "path": "Procedure.otherParticipationsPerformer[x]",
+        "short": "Identification of other individuals/parties involved in the Action, the method by which they interacted, and the duration of the interaction.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Identificatie van andere personen of partijen die betrokken waren bij de verrichting, de wijze waarop zij hierbij betrokken waren en de duur van deze betrokkenheid."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Identification of other individuals/parties involved in the Action, the method by which they interacted, and the duration of the interaction. Normally not required, but may be appropriate where the Evaluation is reached by another healthcare professional or group, rather than the Composition Author/composer.\n\nClass: ENTRY.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Identificatie van andere personen of partijen die betrokken waren bij de verrichting, de wijze waarop zij hierbij betrokken waren en de duur van deze betrokkenheid. Dit element is doorgaans niet vereist, maar kan relevant zijn wanneer de evaluatie tot stand is gekomen door een andere zorgverlener of een groep zorgverleners dan de auteur/samensteller van de Composition."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Betrokkenen"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.otherParticipationsPerformer[x]",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.1--20260529090058"
+          },
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.4--20260608135054"
+          },
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.6--20260610052410"
+          }
+        ],
+        "mapping": [
+          {
+            "identity": "NlzorgProcedure-5.2",
+            "map": "NL-CM-14.1.6",
+            "comment": "Performer (SPEC)"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.443--20260713112536",
+        "path": "Procedure.ismTransitionCurrentState",
+        "short": "The current 'machine state' of the overall ACTION after the step was performed, coded with openEHR 'Instruction states'.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De huidige ‘machinestatus’ van de algehele ACTIE nadat de stap is uitgevoerd, gecodeerd volgens de ‘Instruction states’ van openEHR."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "The current 'machine state' of the overall ACTION after the step was performed, coded with openEHR 'Instruction states'. One of: 'planned'; 'postponed'; 'cancelled'; 'scheduled'; 'suspended'; 'aborted'; 'active'; or 'completed'.\nClass: ACTION.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De huidige ‘machinestatus’ van de algehele ACTIE nadat de stap is uitgevoerd, gecodeerd volgens de ‘Instruction states’ van openEHR. Een van de volgende waarden: ‘planned’ (gepland), ‘postponed’ (uitgesteld), ‘cancelled’ (geannuleerd), ‘scheduled’ (ingepland), ‘suspended’ (opgeschort), ‘aborted’ (afgebroken), ‘active’ (actief) of ‘completed’ (voltooid)."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "HuidigeActieStatus"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.ismTransitionCurrentState",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ],
+        "binding": {
+          "strength": "required",
+          "description": "Instruction States Value Set",
+          "valueSet": "https://specifications.openehr.org/fhir/valueset-instruction_states"
+        }
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.40.1.14.1.5--20260617000000",
+        "path": "Procedure.healthcareFacility",
+        "short": "The Healthcare Facility or Organisation in which the session/event took place.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De zorginstelling of zorgorganisatie waar de sessie of gebeurtenis heeft plaatsgevonden."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "The Healthcare Facility or Organisation in which the session/event took place. This is the most specific workgroup or delivery unit within a care delivery enterprise that has an official identifier in the health system, and can be used to ensure medico-legal accountability.\n\nClass: COMPOSITION.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De zorginstelling of zorgorganisatie waar de sessie of gebeurtenis heeft plaatsgevonden. Dit is de meest specifieke werkeenheid of zorgeenheid binnen een zorgorganisatie die beschikt over een officiële identificatie binnen het zorgstelsel en die kan worden gebruikt om de medisch-juridische verantwoordelijkheid vast te leggen."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "ZorgLocatie"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.healthcareFacility",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "Base"
+          }
+        ],
+        "mapping": [
+          {
+            "identity": "NlzorgProcedure-5.2",
+            "map": "NL-CM-14.1.5",
+            "comment": "Location (SPEC)"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.584--20260910212438",
+        "path": "Procedure.healthcareFacility.location",
+        "short": "Additional details about the location that could be displayed as further information to identify the location beyond its name.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Aanvullende informatie over de locatie die kan worden weergegeven om deze, naast de naam, beter te identificeren."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Additional details about the location that could be displayed as further information to identify the location beyond its name.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Aanvullende informatie over de locatie die kan worden weergegeven om deze, naast de naam, beter te identificeren."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Locatie"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.healthcareFacility.location",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.9--20260625093417"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.436--20260713095549",
+        "path": "Procedure.procedureName",
+        "short": "Identification of the procedure by name.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Identificatie van de procedure aan de hand van de naam."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Identification of the procedure by name. Coding of the specific procedure with a terminology is preferred, where possible.\n\nClass: NA.This is part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Identificatie van de procedure aan de hand van de naam. Waar mogelijk heeft codering van de specifieke procedure met behulp van een terminologie de voorkeur."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "VerrichtingNaam"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.procedureName",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ],
+        "binding": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/tools/StructureDefinition/additional-binding",
+              "extension": [
+                {
+                  "url": "key",
+                  "valueId": "bbc6ce50-c60b-4b08-86ce-50c60b0b08ba"
+                },
+                {
+                  "url": "purpose",
+                  "valueCode": "component"
+                },
+                {
+                  "url": "valueSet",
+                  "valueCanonical": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.4"
+                }
+              ]
+            },
+            {
+              "url": "http://hl7.org/fhir/tools/StructureDefinition/additional-binding",
+              "extension": [
+                {
+                  "url": "key",
+                  "valueId": "8a69644e-b94a-4713-a964-4eb94a971379"
+                },
+                {
+                  "url": "purpose",
+                  "valueCode": "component"
+                },
+                {
+                  "url": "valueSet",
+                  "valueCanonical": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.3"
+                }
+              ]
+            },
+            {
+              "url": "http://hl7.org/fhir/tools/StructureDefinition/additional-binding",
+              "extension": [
+                {
+                  "url": "key",
+                  "valueId": "0bc16449-23a9-4e0f-8164-4923a98e0ffd"
+                },
+                {
+                  "url": "purpose",
+                  "valueCode": "component"
+                },
+                {
+                  "url": "valueSet",
+                  "valueCanonical": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.5"
+                }
+              ]
+            },
+            {
+              "url": "http://hl7.org/fhir/tools/StructureDefinition/additional-binding",
+              "extension": [
+                {
+                  "url": "key",
+                  "valueId": "44fd896a-dbf3-4614-bd89-6adbf3361405"
+                },
+                {
+                  "url": "purpose",
+                  "valueCode": "component"
+                },
+                {
+                  "url": "valueSet",
+                  "valueCanonical": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.1"
+                }
+              ]
+            },
+            {
+              "url": "http://hl7.org/fhir/tools/StructureDefinition/additional-binding",
+              "extension": [
+                {
+                  "url": "key",
+                  "valueId": "e27a2480-8e15-4675-ba24-808e15f6752a"
+                },
+                {
+                  "url": "purpose",
+                  "valueCode": "candidate"
+                },
+                {
+                  "url": "valueSet",
+                  "valueCanonical": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.2"
+                }
+              ]
+            }
+          ],
+          "strength": "preferred",
+          "description": "VerrichtingNaamSNOMEDCodelijst",
+          "valueSet": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.7"
+        }
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.455--20260714205651",
+        "path": "Procedure.indication",
+        "short": "The clinical or process-related reason for the procedure.Class: NA.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De klinische of procesgerelateerde reden voor de procedure."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "The clinical or process-related reason for the procedure.\n\nClass: NA. This is part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De klinische of procesgerelateerde reden voor de procedure."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Indicatie"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.indication",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ],
+        "binding": {
+          "strength": "required",
+          "description": "IndicatieCodelijstenMainBinding",
+          "valueSet": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.27"
+        }
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.615--20261011221359",
+        "path": "Procedure.indicationReference[x]",
+        "short": "The clinical or process-related reason for the procedure.This includes a reference to TBB Condition, TBB Procedure and TBB Observation from a link on ENTRY level in OpenEHR with the meaning 'Indication'.Class: LINK.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De klinische of procesgerelateerde reden voor de procedure."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "The clinical or process-related reason for the procedure.\n\nThis includes a reference to TBB Condition, TBB Procedure and TBB Observation from a link on ENTRY level in OpenEHR with the meaning 'Indication'.\n\nClass: LINK.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De klinische of procesgerelateerde reden voor de procedure.\n\nDit omvat een verwijzing naar`TBB Condition`,`TBB Procedure`en`TBB Observation`via een koppeling op`ENTRY`-niveau in openEHR met de betekenis ‘Indicatie’."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "IndicatieReferentie[x]"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.indicationReference[x]",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.13--20260727112751"
+          },
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.40.3.14.1--20260617000000"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.704--20261215095528",
+        "path": "Procedure.intent",
+        "short": "The intended outcome of the procedure.",
+        "definition": "The intended outcome of the procedure. For example: An operation with curative intent may be planned, while during the operation it is discovered that curative treatment is not possible and the operation is carried out with a palliative intent instead. Coding of the 'Intent' with a terminology is recommended, if available. This data element allows multiple occurrences to enable the user to record multiple responses, if required.\nClass: NA. Part of procedure description.",
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.intent",
+          "min": 0,
+          "max": "*"
+        }
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.40.1.14.1.12--20260617000000",
+        "path": "Procedure.method",
+        "short": "Identification of specific method or technique for the procedure.Class: NA.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Identificatie van de specifieke methode of techniek die voor de procedure is toegepast."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Identification of specific method or technique for the procedure.\n\nClass: NA. This is part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Identificatie van de specifieke methode of techniek die voor de procedure is toegepast."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Methode"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.method",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ],
+        "binding": {
+          "strength": "required",
+          "description": "VerrichtingMethodeCodelijst",
+          "valueSet": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.21"
+        },
+        "mapping": [
+          {
+            "identity": "NlzorgProcedure-5.2",
+            "map": "NL-CM-14.1.12",
+            "comment": "ProcedureMethod (ADAPT)"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.705--20261215100016",
+        "path": "Procedure.urgency",
+        "short": "Urgency of the procedure.",
+        "definition": "Urgency of the procedure. Coding of the 'Urgency' with a terminology is recommended, if available.\nClass: NA. This is part of procedure description.",
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.urgency",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.40.1.14.1.7--20260617000000",
+        "path": "Procedure.procedureDetail",
+        "short": "Structured information about the procedure.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De container bevat gestructureerde informatie over de procedure."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Structured information about the procedure. Use to capture detailed, structured information about anatomical location, method & technique, equipment used, devices implanted, results, findings etc.\nIncludes: device\\_v1 and specialisations; anatomical\\_location\\_v1 and specialisations; anatomical\\_location\\_circle\\_v1 and specialisations; anatomical\\_location\\_relative\\_v2 and specialisations.\nClass: NA. Part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De container bevat gestructureerde informatie over de procedure.\n\n* een eenduidige, voorlopige naam of identifier van het beoogde GB\n    * Procedure Detail – Medisch hulpmiddel (tijdelijke container binnen GB Verrichting).\n\n* een omschrijving van het benodigde concept, inclusief doel en beoogde betekenis;\n    * Deze container bevat informatie over medische hulpmiddelen die tijdens een verrichting worden gebruikt of waarop de verrichting is gericht, zoals implantaten, prothesen of diagnostische hulpmiddelen.\n\n* de bron en aanleiding voor de verwijzing, bijvoorbeeld een use case, zib, informatiestandaard of internationale standaard;\n    * Gebaseerd op het openEHR Procedure-model ( *Procedure Detail* ), de zib Verrichting (2024) en XTEHR Procedure (v0.2.1). Opgenomen vanwege de behoefte om medische hulpmiddelen binnen verrichtingen vast te leggen.\n\n* de relatie tussen het bestaande GB en het toekomstige GB;\n    * Medische hulpmiddelen die gebruikt zijn voor de verrichting. Deze container is een tijdelijke voorziening en wordt gevuld met een verwijzing naar het toekomstige generieke bouwblok Medisch hulpmiddel.\n\n* de functionele en semantische requirements die het toekomstige GB moet ondersteunen;\n    * Het toekomstige GB moet ondersteuning bieden voor het identificeren van één of meerdere medische hulpmiddelen, zowel als doel van een verrichting als hulpmiddel dat tijdens de verrichting wordt gebruikt.\n\n* de status ‘tijdelijke verwijzing naar nog te realiseren GB’;\n    * Nog niet ontwikkeld"
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "VerrichtingDetail"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.procedureDetail",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "Base"
+          }
+        ],
+        "mapping": [
+          {
+            "identity": "NlzorgProcedure-5.2",
+            "map": "NL-CM-14.1.7",
+            "comment": "MedicalDevice (SPEC)"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.617--20261011221909",
+        "path": "Procedure.procedureDetail.deviceUsed",
+        "short": "Device used to perform the procedure. In OpenEHR adding this context for TBB Device can only be done by creating a template.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Medisch hulpmiddel dat is gebruikt om de procedure uit te voeren. In openEHR kan deze context voor TBB Device alleen worden toegevoegd door een template te maken."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Device used to perform the procedure.\n\nIn OpenEHR adding this context for TBB Device can only be done by creating a template.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Medisch hulpmiddel dat is gebruikt om de procedure uit te voeren.\n\nIn openEHR kan deze context voor`TBB Device`alleen worden toegevoegd door een template te maken."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "GebruiktMedischHulpmiddel"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.procedureDetail.deviceUsed",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "Base"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.582--20260910211628",
+        "path": "Procedure.procedureDetail.deviceUsed.device",
+        "short": "Device",
+        "definition": "Device",
+        "alias": [
+          "MedischHulpmiddel"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.procedureDetail.deviceUsed.device",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.11--20260709095827"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.618--20261011221945",
+        "path": "Procedure.procedureDetail.focalDevice",
+        "short": "Device(s) that is/are implanted, removed, or otherwise manipulated (calibration, battery replacement, fitting a prosthesis, attaching a wound-vac, etc.) as a focal portion of the Procedure. In OpenEHR adding this context for TBB Device can only be done by creating a template.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Medisch hulpmiddel(en) dat/die als centraal onderdeel van de procedure wordt/worden geïmplanteerd, verwijderd of anderszins gemanipuleerd (zoals kalibratie, vervanging van de batterij, het aanmeten van een prothese of het aansluiten van een wondvacuümsysteem). In openEHR kan deze context voor TBB Device alleen worden toegevoegd door een template te maken."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Device(s) that is/are implanted, removed, or otherwise manipulated (calibration, battery replacement, fitting a prosthesis, attaching a wound-vac, etc.) as a focal portion of the Procedure.\n\nIn OpenEHR adding this context for TBB Device can only be done by creating a template.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Medisch hulpmiddel(en) dat/die als centraal onderdeel van de procedure wordt/worden geïmplanteerd, verwijderd of anderszins gemanipuleerd (zoals kalibratie, vervanging van de batterij, het aanmeten van een prothese of het aansluiten van een wondvacuümsysteem).\n\nIn openEHR kan deze context voor`TBB Device`alleen worden toegevoegd door een template te maken."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "BetrokkenMedischHulpmiddel"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.procedureDetail.focalDevice",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "Base"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.619--20261011222004",
+        "path": "Procedure.procedureDetail.focalDevice.device",
+        "short": "Device",
+        "definition": "Device",
+        "alias": [
+          "MedischHulpmiddel"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.procedureDetail.focalDevice.device",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.11--20260709095827"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.40.1.14.1.13--20260617000000",
+        "path": "Procedure.procedureDetail.anatomicalLocation",
+        "short": "Identification of the body site for the procedure.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Identificatie van de anatomische locatie waarop de procedure is uitgevoerd."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Identification of the body site for the procedure.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Identificatie van de anatomische locatie waarop de procedure is uitgevoerd."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "AnatomischeLocatie"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.procedureDetail.anatomicalLocation",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "Base"
+          }
+        ],
+        "mapping": [
+          {
+            "identity": "NlzorgpartAnatomicalLocation-1.0",
+            "map": "NL-CM-20.7.1",
+            "comment": "AnatomicalLocation (SPEC)"
+          },
+          {
+            "identity": "NlzorgProcedure-5.2",
+            "map": "NL-CM-14.1.13",
+            "comment": "ProcedureAnatomicalLocation (SPEC)"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.706--20261215100446",
+        "path": "Procedure.procedureDetail.anatomicalLocation.bodyStructure",
+        "short": "This concept describes the morphology of a body structure and its anatomical location (including laterality, where relevant) to which a healthcare concept relates.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Dit concept beschrijft een lichaamsstructuur en indien relevant de morfologie daarvan."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "This concept describes the morphology of a body structure and its anatomical location (including laterality, where relevant) to which a healthcare concept relates. It can be used to describe an anatomical location or to describe the body structure as the target/subject of an action. The model may be the same in both situations within the EHDS Logical Information Models (LIMs), but the context used may differ.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Dit concept beschrijft een lichaamsstructuur en indien relevant de morfologie daarvan. Deze lichaamssstructuur wordt beschreven op basis van een (verzameling van) anatomische locatie(s) inclusief lateraliteit indien relevant. Het kan gebruikt worden om een anatomische locatie of de lichaamsstructuur te beschrijven buiten de context van een ander zorgconcept."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Lichaamsstructuur"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.procedureDetail.anatomicalLocation.bodyStructure",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.2.1.654--20261123102316"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.437--20260713104629",
+        "path": "Procedure.outcome",
+        "short": "Outcome of procedure performed.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De uitkomst van de uitgevoerde procedure."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Outcome of procedure performed. Coding of the 'Outcome' with a terminology is recommended, if available.\n\nClass: NA. This is part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De uitkomst van de uitgevoerde procedure."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Uitkomst"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.outcome",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ],
+        "binding": {
+          "strength": "required",
+          "description": "UitkomstSNOMEDCodelijst",
+          "valueSet": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.22"
+        }
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.460--20260714211953",
+        "path": "Procedure.complication",
+        "short": "Details about any complication arising from the procedure.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Gegevens over eventuele complicaties die zijn ontstaan als gevolg van de procedure."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Details about any complication arising from the procedure. Use this data element to record simple terms or precoordinated complications. For example: Hematuria after a kidney biopsy, tissue irritation after insertion of intravenous catheter. If the requirements for recording complication are more complex then use of a specific CLUSTER archetype within the 'Procedure detail' SLOT in this archetype is advised and this data element becomes redundant.\n\nClass: NA. This is part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Gegevens over eventuele complicaties die zijn ontstaan als gevolg van de procedure."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Complicatie"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.complication",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ],
+        "binding": {
+          "strength": "required",
+          "description": "ComplicatieCodelijsten",
+          "valueSet": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.28"
+        }
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.40.1.14.1.2--20260617000000",
+        "path": "Procedure.startDatetime",
+        "short": "The date or datetime when the entire procedure, or the first component of a multicomponent procedure, was first started.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De datum of datum en tijd waarop de gehele procedure, of bij een procedure die uit meerdere onderdelen bestaat het eerste onderdeel daarvan, is gestart."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "The date or datetime when the entire procedure, or the first component of a multicomponent procedure, was first started. For example: the knife to skin time. Only for use in association with the 'Procedure performed', 'Procedure suspended', 'Procedure aborted' or 'Procedure completed' pathway steps. This may be the same as the RM 'time' attribute for the 'Procedure commenced' pathway step.\nClass: NA. This is part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De datum of datum en tijd waarop de gehele procedure, of bij een procedure die uit meerdere onderdelen bestaat het eerste onderdeel daarvan, is gestart."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "StartDatumTijd"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.startDatetime",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "dateTime"
+          }
+        ],
+        "example": [
+          {
+            "label": "1",
+            "valueDateTime": "2012-06-05"
+          }
+        ],
+        "mapping": [
+          {
+            "identity": "NlzorgProcedure-5.2",
+            "map": "NL-CM-14.1.2",
+            "comment": "ProcedureStartDate (SPEC)"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.40.1.14.1.3--20260617000000",
+        "path": "Procedure.endDatetime",
+        "short": "The date or datetime when the entire procedure, or the last component of a multicomponent procedure, was finished.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De datum of datum en tijd waarop de gehele procedure, of bij een procedure die uit meerdere onderdelen bestaat het laatste onderdeel daarvan, is voltooid."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "The date or datetime when the entire procedure, or the last component of a multicomponent procedure, was finished. Only for use in association with the 'Procedure performed' pathway step, and in situations where the procedure is repeated on multiple occasions before being completed or there are multiple components to the whole procedure. This may be the same as the RM time attribute for the 'Procedure completed' pathway step.\n\nClass: NA. This is part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De datum of datum en tijd waarop de gehele procedure, of bij een procedure die uit meerdere onderdelen bestaat het laatste onderdeel daarvan, is voltooid."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "EindDatumTijd"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.endDatetime",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "dateTime"
+          }
+        ],
+        "example": [
+          {
+            "label": "1",
+            "valueDateTime": "2012-07-06"
+          }
+        ],
+        "mapping": [
+          {
+            "identity": "NlzorgProcedure-5.2",
+            "map": "NL-CM-14.1.3",
+            "comment": "ProcedureEndDate (SPEC)"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.438--20260713110518",
+        "path": "Procedure.scheduledDatetime",
+        "short": "The date or datetime on which the procedure is intended to be performed.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De datum of datum en tijd waarop de procedure naar verwachting zal worden uitgevoerd."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "The date or datetime on which the procedure is intended to be performed. Only for use in association with the 'Procedure scheduled' pathway step.\n\nClass: NA. This is part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De datum of datum en tijd waarop de procedure naar verwachting zal worden uitgevoerd."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "GeplandeStartDatumTijd"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.scheduledDatetime",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "dateTime"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.605--20261002091436",
+        "path": "Procedure.time",
+        "short": "Date/time at which this action step was performed.Class: ACTION.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De datum en het tijdstip waarop deze stap van de actie is uitgevoerd."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Date/time at which this action step was performed.\n\nClass: ACTION.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De datum en het tijdstip waarop deze stap van de actie is uitgevoerd."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "DatumEnTijdActiestapUitgevoerd"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.time",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "dateTime"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.439--20260713111315",
+        "path": "Procedure.procedureType",
+        "short": "The type of procedure.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De categorie van de verrichting."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "The type of procedure. This pragmatic data element may be used to support organisation within the user interface.\n\nClass: NA. This is part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De categorie van de verrichting."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "VerrichtingCategorie"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.procedureType",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ],
+        "binding": {
+          "strength": "required",
+          "description": "VerrichtingCategorieCodelijst",
+          "valueSet": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.25"
+        }
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.708--20261215102400",
+        "path": "Procedure.reason[x]",
+        "short": "Reason that the activity or care pathway step for the identified procedure was carried out.",
+        "definition": "Reason that the activity or care pathway step for the identified procedure was carried out. For example: the reason for the cancellation or suspension of the procedure.\n\nClass: NA. This is part of procedure description.",
+        "alias": [
+          "Reason [x]"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.reason[x]",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "CodeableConcept"
+          },
+          {
+            "code": "string"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.440--20260713111609",
+        "path": "Procedure.comment",
+        "short": "Additional narrative about the procedure or care pathway step not captured in other fields.Class: NA.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Aanvullende toelichting op de procedure of stap in het zorgpad die niet in andere gegevensvelden is vastgelegd."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Additional narrative about the procedure or care pathway step not captured in other fields.\n\nClass: NA. This is part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Aanvullende toelichting op de procedure of stap in het zorgpad die niet in andere gegevensvelden is vastgelegd."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Toelichting"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.comment",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "string"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.710--20261215104358",
+        "path": "Procedure.requestor[x]",
+        "short": "Details about the healthcare provider or organisation requesting the service.",
+        "definition": "Details about the healthcare provider or organisation requesting the service. Includes: any CLUSTER archetype.\n\nClass: PROTOCOL.",
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.requestor[x]",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.4--20260608135054"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.398--20260707114835",
+        "path": "Procedure.prullenbak",
+        "short": "Plaats hier elementen die verkeerd zijn ingevoerd of niet meer geldig zijn.",
+        "definition": "Plaats hier elementen die verkeerd zijn ingevoerd of niet meer geldig zijn.",
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.prullenbak",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "Base"
+          }
+        ]
+      }
+    ]
+  },
+  "differential": {
+    "element": [
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.40.1.14.1.1--20260617000000",
+        "path": "Procedure",
+        "short": "Root concept of the Procedure information model.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Rootconcept van de bouwsteen Verrichting."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Root concept of the Procedure information model. This root concept contains all data elements of the Procedure information model.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Rootconcept van de bouwsteen Verrichting. Dit rootconcept bevat alle gegevenselementen van de bouwsteen Verrichting."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Verrichting"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure",
+          "min": 0,
+          "max": "*"
+        },
+        "mapping": [
+          {
+            "identity": "NlzorgProcedure-5.2",
+            "map": "NL-CM-14.1.1",
+            "comment": "Procedure (SPEC)"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.604--20260930122800",
+        "path": "Procedure.feederAuditOriginatingSystemItemIds",
+        "short": "Business identifier for the object, unique within its system.Class: LOCATABLE.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Identificatienummer voor het object, uniek binnen het betreffende systeem."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Business identifier for the object, unique within its system.\nClass: LOCATABLE.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Identificatienummer voor het object, uniek binnen het betreffende systeem."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Identificatienummer"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.feederAuditOriginatingSystemItemIds",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "Identifier"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.444--20260713114047",
+        "path": "Procedure.subject",
+        "short": "The human subject referred to in this Action.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De natuurlijke persoon waarop deze handeling betrekking heeft."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "The human subject referred to in this Action. This is usually the Subject of the Health Record, that is the patient. However in certain circumstances it may refer to others, for example an organ donor, a fetus, or a family member.\nClass: ENTRY.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De natuurlijke persoon waarop deze handeling betrekking heeft. Dit is meestal de betrokkene van het gezondheidsdossier (de patiënt). In specifieke situaties kan dit echter ook een andere persoon zijn, zoals een orgaandonor, een foetus of een familielid."
+                }
+              ]
+            }
+          ]
+        },
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.subject",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "Base"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.445--20260714081221",
+        "path": "Procedure.subject.patient",
+        "code": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "116154003",
+            "display": "patiënt"
+          }
+        ],
+        "short": "Root concept of the Patient information model.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Rootconcept van de bouwsteen Patiënt."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Root concept of the Patient information model. This root concept contains all data elements of the Patient information model.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Rootconcept van de bouwsteen Patiënt. Dit rootconcept bevat alle gegevenselementen van de bouwsteen Patiënt."
+                }
+              ]
+            }
+          ]
+        },
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.subject.patient",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.1--20260529090058"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.607--20261011214317",
+        "path": "Procedure.composer[x]",
+        "short": "The Author/composer is the person who is responsible for creation of the content of the clinical document/composition, in this case Procedure.Class: COMPOSITION.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De auteur/componist is de persoon die verantwoordelijk is voor het creëren van de inhoud van het klinische document/de compositie, in dit geval Verrichting."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "The Author/composer is the person who is responsible for creation of the content of the clinical document/composition, in this case Procedure.\n\nClass: COMPOSITION.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De auteur/componist is de persoon die verantwoordelijk is voor het creëren van de inhoud van het klinische document/de compositie, in dit geval Verrichting."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Auteur[x]"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.composer[x]",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.4--20260608135054"
+          },
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.7--20260611062624"
+          },
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.11--20260709095827"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.611--20261011220301",
+        "path": "Procedure.provider[x]",
+        "short": "A record of the person or agent who provided the information.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Een registratie van de persoon of entiteit die de informatie heeft verstrekt."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "A record of the person or agent who provided the information. This could include the patient; a patient agent, e.g. parent, guardian; the clinician or a device/software. It is generally only used when the information provider needs to be made explicit - that is, it is NOT the overall Composition Author/composer or other identified individuals/parties participating in the event.\nClass: ENTRY.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Een registratie van de persoon of entiteit die de informatie heeft verstrekt. Dit kan de patiënt zijn, een vertegenwoordiger van de patiënt (bijvoorbeeld een ouder of voogd), de behandelaar of een apparaat/software. Dit wordt doorgaans alleen gebruikt wanneer de informatieverstrekker expliciet moet worden vermeld. Het gaat dus NIET om de algemene auteur/componist van de compositie of om andere geïdentificeerde personen/partijen die aan de gebeurtenis deelnemen."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "InformatieVerstrekker[x]"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.provider[x]",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.1--20260529090058"
+          },
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.4--20260608135054"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.614--20261011220536",
+        "path": "Procedure.language",
+        "short": "Optional indicator of the localised language in which the value is written.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Optionele aanduiding van de gelokaliseerde taal waarin de waarde is geschreven."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Optional indicator of the localised language in which the value is written. Only used when either the text object is in a different language from the enclosing`ENTRY`, or else the text object is being used outside of an`ENTRY`or other enclosing structure which indicates the language.\n\n *Coded from openEHR Code Set languages.*  *\n* Class: ENTRY.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Optionele aanduiding van de gelokaliseerde taal waarin de waarde is geschreven. Alleen gebruikt wanneer het tekstobject in een andere taal is dan de omringende`ENTRY`, of wanneer het tekstobject buiten een`ENTRY`of andere omringende structuur wordt gebruikt die de taal aangeeft.\n\n *Gecodeerd volgens de openEHR-codeset voor talen.*"
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Taal"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.language",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ],
+        "binding": {
+          "strength": "preferred",
+          "description": "Common Languages",
+          "valueSet": "http://hl7.org/fhir/ValueSet/languages"
+        }
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.40.1.14.1.6--20260617000000",
+        "path": "Procedure.otherParticipationsPerformer[x]",
+        "short": "Identification of other individuals/parties involved in the Action, the method by which they interacted, and the duration of the interaction.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Identificatie van andere personen of partijen die betrokken waren bij de verrichting, de wijze waarop zij hierbij betrokken waren en de duur van deze betrokkenheid."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Identification of other individuals/parties involved in the Action, the method by which they interacted, and the duration of the interaction. Normally not required, but may be appropriate where the Evaluation is reached by another healthcare professional or group, rather than the Composition Author/composer.\n\nClass: ENTRY.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Identificatie van andere personen of partijen die betrokken waren bij de verrichting, de wijze waarop zij hierbij betrokken waren en de duur van deze betrokkenheid. Dit element is doorgaans niet vereist, maar kan relevant zijn wanneer de evaluatie tot stand is gekomen door een andere zorgverlener of een groep zorgverleners dan de auteur/samensteller van de Composition."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Betrokkenen"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.otherParticipationsPerformer[x]",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.1--20260529090058"
+          },
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.4--20260608135054"
+          },
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.6--20260610052410"
+          }
+        ],
+        "mapping": [
+          {
+            "identity": "NlzorgProcedure-5.2",
+            "map": "NL-CM-14.1.6",
+            "comment": "Performer (SPEC)"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.443--20260713112536",
+        "path": "Procedure.ismTransitionCurrentState",
+        "short": "The current 'machine state' of the overall ACTION after the step was performed, coded with openEHR 'Instruction states'.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De huidige ‘machinestatus’ van de algehele ACTIE nadat de stap is uitgevoerd, gecodeerd volgens de ‘Instruction states’ van openEHR."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "The current 'machine state' of the overall ACTION after the step was performed, coded with openEHR 'Instruction states'. One of: 'planned'; 'postponed'; 'cancelled'; 'scheduled'; 'suspended'; 'aborted'; 'active'; or 'completed'.\nClass: ACTION.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De huidige ‘machinestatus’ van de algehele ACTIE nadat de stap is uitgevoerd, gecodeerd volgens de ‘Instruction states’ van openEHR. Een van de volgende waarden: ‘planned’ (gepland), ‘postponed’ (uitgesteld), ‘cancelled’ (geannuleerd), ‘scheduled’ (ingepland), ‘suspended’ (opgeschort), ‘aborted’ (afgebroken), ‘active’ (actief) of ‘completed’ (voltooid)."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "HuidigeActieStatus"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.ismTransitionCurrentState",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ],
+        "binding": {
+          "strength": "required",
+          "description": "Instruction States Value Set",
+          "valueSet": "https://specifications.openehr.org/fhir/valueset-instruction_states"
+        }
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.40.1.14.1.5--20260617000000",
+        "path": "Procedure.healthcareFacility",
+        "short": "The Healthcare Facility or Organisation in which the session/event took place.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De zorginstelling of zorgorganisatie waar de sessie of gebeurtenis heeft plaatsgevonden."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "The Healthcare Facility or Organisation in which the session/event took place. This is the most specific workgroup or delivery unit within a care delivery enterprise that has an official identifier in the health system, and can be used to ensure medico-legal accountability.\n\nClass: COMPOSITION.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De zorginstelling of zorgorganisatie waar de sessie of gebeurtenis heeft plaatsgevonden. Dit is de meest specifieke werkeenheid of zorgeenheid binnen een zorgorganisatie die beschikt over een officiële identificatie binnen het zorgstelsel en die kan worden gebruikt om de medisch-juridische verantwoordelijkheid vast te leggen."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "ZorgLocatie"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.healthcareFacility",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "Base"
+          }
+        ],
+        "mapping": [
+          {
+            "identity": "NlzorgProcedure-5.2",
+            "map": "NL-CM-14.1.5",
+            "comment": "Location (SPEC)"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.584--20260910212438",
+        "path": "Procedure.healthcareFacility.location",
+        "short": "Additional details about the location that could be displayed as further information to identify the location beyond its name.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Aanvullende informatie over de locatie die kan worden weergegeven om deze, naast de naam, beter te identificeren."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Additional details about the location that could be displayed as further information to identify the location beyond its name.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Aanvullende informatie over de locatie die kan worden weergegeven om deze, naast de naam, beter te identificeren."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Locatie"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.healthcareFacility.location",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.9--20260625093417"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.436--20260713095549",
+        "path": "Procedure.procedureName",
+        "short": "Identification of the procedure by name.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Identificatie van de procedure aan de hand van de naam."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Identification of the procedure by name. Coding of the specific procedure with a terminology is preferred, where possible.\n\nClass: NA.This is part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Identificatie van de procedure aan de hand van de naam. Waar mogelijk heeft codering van de specifieke procedure met behulp van een terminologie de voorkeur."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "VerrichtingNaam"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.procedureName",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ],
+        "binding": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/tools/StructureDefinition/additional-binding",
+              "extension": [
+                {
+                  "url": "key",
+                  "valueId": "bbc6ce50-c60b-4b08-86ce-50c60b0b08ba"
+                },
+                {
+                  "url": "purpose",
+                  "valueCode": "component"
+                },
+                {
+                  "url": "valueSet",
+                  "valueCanonical": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.4"
+                }
+              ]
+            },
+            {
+              "url": "http://hl7.org/fhir/tools/StructureDefinition/additional-binding",
+              "extension": [
+                {
+                  "url": "key",
+                  "valueId": "8a69644e-b94a-4713-a964-4eb94a971379"
+                },
+                {
+                  "url": "purpose",
+                  "valueCode": "component"
+                },
+                {
+                  "url": "valueSet",
+                  "valueCanonical": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.3"
+                }
+              ]
+            },
+            {
+              "url": "http://hl7.org/fhir/tools/StructureDefinition/additional-binding",
+              "extension": [
+                {
+                  "url": "key",
+                  "valueId": "0bc16449-23a9-4e0f-8164-4923a98e0ffd"
+                },
+                {
+                  "url": "purpose",
+                  "valueCode": "component"
+                },
+                {
+                  "url": "valueSet",
+                  "valueCanonical": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.5"
+                }
+              ]
+            },
+            {
+              "url": "http://hl7.org/fhir/tools/StructureDefinition/additional-binding",
+              "extension": [
+                {
+                  "url": "key",
+                  "valueId": "44fd896a-dbf3-4614-bd89-6adbf3361405"
+                },
+                {
+                  "url": "purpose",
+                  "valueCode": "component"
+                },
+                {
+                  "url": "valueSet",
+                  "valueCanonical": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.1"
+                }
+              ]
+            },
+            {
+              "url": "http://hl7.org/fhir/tools/StructureDefinition/additional-binding",
+              "extension": [
+                {
+                  "url": "key",
+                  "valueId": "e27a2480-8e15-4675-ba24-808e15f6752a"
+                },
+                {
+                  "url": "purpose",
+                  "valueCode": "candidate"
+                },
+                {
+                  "url": "valueSet",
+                  "valueCanonical": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.2"
+                }
+              ]
+            }
+          ],
+          "strength": "preferred",
+          "description": "VerrichtingNaamSNOMEDCodelijst",
+          "valueSet": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.7"
+        }
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.455--20260714205651",
+        "path": "Procedure.indication",
+        "short": "The clinical or process-related reason for the procedure.Class: NA.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De klinische of procesgerelateerde reden voor de procedure."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "The clinical or process-related reason for the procedure.\n\nClass: NA. This is part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De klinische of procesgerelateerde reden voor de procedure."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Indicatie"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.indication",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ],
+        "binding": {
+          "strength": "required",
+          "description": "IndicatieCodelijstenMainBinding",
+          "valueSet": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.27"
+        }
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.615--20261011221359",
+        "path": "Procedure.indicationReference[x]",
+        "short": "The clinical or process-related reason for the procedure.This includes a reference to TBB Condition, TBB Procedure and TBB Observation from a link on ENTRY level in OpenEHR with the meaning 'Indication'.Class: LINK.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De klinische of procesgerelateerde reden voor de procedure."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "The clinical or process-related reason for the procedure.\n\nThis includes a reference to TBB Condition, TBB Procedure and TBB Observation from a link on ENTRY level in OpenEHR with the meaning 'Indication'.\n\nClass: LINK.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De klinische of procesgerelateerde reden voor de procedure.\n\nDit omvat een verwijzing naar`TBB Condition`,`TBB Procedure`en`TBB Observation`via een koppeling op`ENTRY`-niveau in openEHR met de betekenis ‘Indicatie’."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "IndicatieReferentie[x]"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.indicationReference[x]",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.13--20260727112751"
+          },
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.40.3.14.1--20260617000000"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.704--20261215095528",
+        "path": "Procedure.intent",
+        "short": "The intended outcome of the procedure.",
+        "definition": "The intended outcome of the procedure. For example: An operation with curative intent may be planned, while during the operation it is discovered that curative treatment is not possible and the operation is carried out with a palliative intent instead. Coding of the 'Intent' with a terminology is recommended, if available. This data element allows multiple occurrences to enable the user to record multiple responses, if required.\nClass: NA. Part of procedure description.",
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.intent",
+          "min": 0,
+          "max": "*"
+        }
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.40.1.14.1.12--20260617000000",
+        "path": "Procedure.method",
+        "short": "Identification of specific method or technique for the procedure.Class: NA.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Identificatie van de specifieke methode of techniek die voor de procedure is toegepast."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Identification of specific method or technique for the procedure.\n\nClass: NA. This is part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Identificatie van de specifieke methode of techniek die voor de procedure is toegepast."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Methode"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.method",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ],
+        "binding": {
+          "strength": "required",
+          "description": "VerrichtingMethodeCodelijst",
+          "valueSet": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.21"
+        },
+        "mapping": [
+          {
+            "identity": "NlzorgProcedure-5.2",
+            "map": "NL-CM-14.1.12",
+            "comment": "ProcedureMethod (ADAPT)"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.705--20261215100016",
+        "path": "Procedure.urgency",
+        "short": "Urgency of the procedure.",
+        "definition": "Urgency of the procedure. Coding of the 'Urgency' with a terminology is recommended, if available.\nClass: NA. This is part of procedure description.",
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.urgency",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.40.1.14.1.7--20260617000000",
+        "path": "Procedure.procedureDetail",
+        "short": "Structured information about the procedure.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De container bevat gestructureerde informatie over de procedure."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Structured information about the procedure. Use to capture detailed, structured information about anatomical location, method & technique, equipment used, devices implanted, results, findings etc.\nIncludes: device\\_v1 and specialisations; anatomical\\_location\\_v1 and specialisations; anatomical\\_location\\_circle\\_v1 and specialisations; anatomical\\_location\\_relative\\_v2 and specialisations.\nClass: NA. Part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De container bevat gestructureerde informatie over de procedure.\n\n* een eenduidige, voorlopige naam of identifier van het beoogde GB\n    * Procedure Detail – Medisch hulpmiddel (tijdelijke container binnen GB Verrichting).\n\n* een omschrijving van het benodigde concept, inclusief doel en beoogde betekenis;\n    * Deze container bevat informatie over medische hulpmiddelen die tijdens een verrichting worden gebruikt of waarop de verrichting is gericht, zoals implantaten, prothesen of diagnostische hulpmiddelen.\n\n* de bron en aanleiding voor de verwijzing, bijvoorbeeld een use case, zib, informatiestandaard of internationale standaard;\n    * Gebaseerd op het openEHR Procedure-model ( *Procedure Detail* ), de zib Verrichting (2024) en XTEHR Procedure (v0.2.1). Opgenomen vanwege de behoefte om medische hulpmiddelen binnen verrichtingen vast te leggen.\n\n* de relatie tussen het bestaande GB en het toekomstige GB;\n    * Medische hulpmiddelen die gebruikt zijn voor de verrichting. Deze container is een tijdelijke voorziening en wordt gevuld met een verwijzing naar het toekomstige generieke bouwblok Medisch hulpmiddel.\n\n* de functionele en semantische requirements die het toekomstige GB moet ondersteunen;\n    * Het toekomstige GB moet ondersteuning bieden voor het identificeren van één of meerdere medische hulpmiddelen, zowel als doel van een verrichting als hulpmiddel dat tijdens de verrichting wordt gebruikt.\n\n* de status ‘tijdelijke verwijzing naar nog te realiseren GB’;\n    * Nog niet ontwikkeld"
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "VerrichtingDetail"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.procedureDetail",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "Base"
+          }
+        ],
+        "mapping": [
+          {
+            "identity": "NlzorgProcedure-5.2",
+            "map": "NL-CM-14.1.7",
+            "comment": "MedicalDevice (SPEC)"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.617--20261011221909",
+        "path": "Procedure.procedureDetail.deviceUsed",
+        "short": "Device used to perform the procedure. In OpenEHR adding this context for TBB Device can only be done by creating a template.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Medisch hulpmiddel dat is gebruikt om de procedure uit te voeren. In openEHR kan deze context voor TBB Device alleen worden toegevoegd door een template te maken."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Device used to perform the procedure.\n\nIn OpenEHR adding this context for TBB Device can only be done by creating a template.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Medisch hulpmiddel dat is gebruikt om de procedure uit te voeren.\n\nIn openEHR kan deze context voor`TBB Device`alleen worden toegevoegd door een template te maken."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "GebruiktMedischHulpmiddel"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.procedureDetail.deviceUsed",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "Base"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.582--20260910211628",
+        "path": "Procedure.procedureDetail.deviceUsed.device",
+        "short": "Device",
+        "definition": "Device",
+        "alias": [
+          "MedischHulpmiddel"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.procedureDetail.deviceUsed.device",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.11--20260709095827"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.618--20261011221945",
+        "path": "Procedure.procedureDetail.focalDevice",
+        "short": "Device(s) that is/are implanted, removed, or otherwise manipulated (calibration, battery replacement, fitting a prosthesis, attaching a wound-vac, etc.) as a focal portion of the Procedure. In OpenEHR adding this context for TBB Device can only be done by creating a template.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Medisch hulpmiddel(en) dat/die als centraal onderdeel van de procedure wordt/worden geïmplanteerd, verwijderd of anderszins gemanipuleerd (zoals kalibratie, vervanging van de batterij, het aanmeten van een prothese of het aansluiten van een wondvacuümsysteem). In openEHR kan deze context voor TBB Device alleen worden toegevoegd door een template te maken."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Device(s) that is/are implanted, removed, or otherwise manipulated (calibration, battery replacement, fitting a prosthesis, attaching a wound-vac, etc.) as a focal portion of the Procedure.\n\nIn OpenEHR adding this context for TBB Device can only be done by creating a template.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Medisch hulpmiddel(en) dat/die als centraal onderdeel van de procedure wordt/worden geïmplanteerd, verwijderd of anderszins gemanipuleerd (zoals kalibratie, vervanging van de batterij, het aanmeten van een prothese of het aansluiten van een wondvacuümsysteem).\n\nIn openEHR kan deze context voor`TBB Device`alleen worden toegevoegd door een template te maken."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "BetrokkenMedischHulpmiddel"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.procedureDetail.focalDevice",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "Base"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.619--20261011222004",
+        "path": "Procedure.procedureDetail.focalDevice.device",
+        "short": "Device",
+        "definition": "Device",
+        "alias": [
+          "MedischHulpmiddel"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.procedureDetail.focalDevice.device",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.11--20260709095827"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.40.1.14.1.13--20260617000000",
+        "path": "Procedure.procedureDetail.anatomicalLocation",
+        "short": "Identification of the body site for the procedure.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Identificatie van de anatomische locatie waarop de procedure is uitgevoerd."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Identification of the body site for the procedure.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Identificatie van de anatomische locatie waarop de procedure is uitgevoerd."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "AnatomischeLocatie"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.procedureDetail.anatomicalLocation",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "Base"
+          }
+        ],
+        "mapping": [
+          {
+            "identity": "NlzorgpartAnatomicalLocation-1.0",
+            "map": "NL-CM-20.7.1",
+            "comment": "AnatomicalLocation (SPEC)"
+          },
+          {
+            "identity": "NlzorgProcedure-5.2",
+            "map": "NL-CM-14.1.13",
+            "comment": "ProcedureAnatomicalLocation (SPEC)"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.706--20261215100446",
+        "path": "Procedure.procedureDetail.anatomicalLocation.bodyStructure",
+        "short": "This concept describes the morphology of a body structure and its anatomical location (including laterality, where relevant) to which a healthcare concept relates.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Dit concept beschrijft een lichaamsstructuur en indien relevant de morfologie daarvan."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "This concept describes the morphology of a body structure and its anatomical location (including laterality, where relevant) to which a healthcare concept relates. It can be used to describe an anatomical location or to describe the body structure as the target/subject of an action. The model may be the same in both situations within the EHDS Logical Information Models (LIMs), but the context used may differ.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Dit concept beschrijft een lichaamsstructuur en indien relevant de morfologie daarvan. Deze lichaamssstructuur wordt beschreven op basis van een (verzameling van) anatomische locatie(s) inclusief lateraliteit indien relevant. Het kan gebruikt worden om een anatomische locatie of de lichaamsstructuur te beschrijven buiten de context van een ander zorgconcept."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Lichaamsstructuur"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.procedureDetail.anatomicalLocation.bodyStructure",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.2.1.654--20261123102316"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.437--20260713104629",
+        "path": "Procedure.outcome",
+        "short": "Outcome of procedure performed.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De uitkomst van de uitgevoerde procedure."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Outcome of procedure performed. Coding of the 'Outcome' with a terminology is recommended, if available.\n\nClass: NA. This is part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De uitkomst van de uitgevoerde procedure."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Uitkomst"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.outcome",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ],
+        "binding": {
+          "strength": "required",
+          "description": "UitkomstSNOMEDCodelijst",
+          "valueSet": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.22"
+        }
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.460--20260714211953",
+        "path": "Procedure.complication",
+        "short": "Details about any complication arising from the procedure.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Gegevens over eventuele complicaties die zijn ontstaan als gevolg van de procedure."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Details about any complication arising from the procedure. Use this data element to record simple terms or precoordinated complications. For example: Hematuria after a kidney biopsy, tissue irritation after insertion of intravenous catheter. If the requirements for recording complication are more complex then use of a specific CLUSTER archetype within the 'Procedure detail' SLOT in this archetype is advised and this data element becomes redundant.\n\nClass: NA. This is part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Gegevens over eventuele complicaties die zijn ontstaan als gevolg van de procedure."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Complicatie"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.complication",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ],
+        "binding": {
+          "strength": "required",
+          "description": "ComplicatieCodelijsten",
+          "valueSet": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.28"
+        }
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.40.1.14.1.2--20260617000000",
+        "path": "Procedure.startDatetime",
+        "short": "The date or datetime when the entire procedure, or the first component of a multicomponent procedure, was first started.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De datum of datum en tijd waarop de gehele procedure, of bij een procedure die uit meerdere onderdelen bestaat het eerste onderdeel daarvan, is gestart."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "The date or datetime when the entire procedure, or the first component of a multicomponent procedure, was first started. For example: the knife to skin time. Only for use in association with the 'Procedure performed', 'Procedure suspended', 'Procedure aborted' or 'Procedure completed' pathway steps. This may be the same as the RM 'time' attribute for the 'Procedure commenced' pathway step.\nClass: NA. This is part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De datum of datum en tijd waarop de gehele procedure, of bij een procedure die uit meerdere onderdelen bestaat het eerste onderdeel daarvan, is gestart."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "StartDatumTijd"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.startDatetime",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "dateTime"
+          }
+        ],
+        "example": [
+          {
+            "label": "1",
+            "valueDateTime": "2012-06-05"
+          }
+        ],
+        "mapping": [
+          {
+            "identity": "NlzorgProcedure-5.2",
+            "map": "NL-CM-14.1.2",
+            "comment": "ProcedureStartDate (SPEC)"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.40.1.14.1.3--20260617000000",
+        "path": "Procedure.endDatetime",
+        "short": "The date or datetime when the entire procedure, or the last component of a multicomponent procedure, was finished.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De datum of datum en tijd waarop de gehele procedure, of bij een procedure die uit meerdere onderdelen bestaat het laatste onderdeel daarvan, is voltooid."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "The date or datetime when the entire procedure, or the last component of a multicomponent procedure, was finished. Only for use in association with the 'Procedure performed' pathway step, and in situations where the procedure is repeated on multiple occasions before being completed or there are multiple components to the whole procedure. This may be the same as the RM time attribute for the 'Procedure completed' pathway step.\n\nClass: NA. This is part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De datum of datum en tijd waarop de gehele procedure, of bij een procedure die uit meerdere onderdelen bestaat het laatste onderdeel daarvan, is voltooid."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "EindDatumTijd"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.endDatetime",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "dateTime"
+          }
+        ],
+        "example": [
+          {
+            "label": "1",
+            "valueDateTime": "2012-07-06"
+          }
+        ],
+        "mapping": [
+          {
+            "identity": "NlzorgProcedure-5.2",
+            "map": "NL-CM-14.1.3",
+            "comment": "ProcedureEndDate (SPEC)"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.438--20260713110518",
+        "path": "Procedure.scheduledDatetime",
+        "short": "The date or datetime on which the procedure is intended to be performed.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De datum of datum en tijd waarop de procedure naar verwachting zal worden uitgevoerd."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "The date or datetime on which the procedure is intended to be performed. Only for use in association with the 'Procedure scheduled' pathway step.\n\nClass: NA. This is part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De datum of datum en tijd waarop de procedure naar verwachting zal worden uitgevoerd."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "GeplandeStartDatumTijd"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.scheduledDatetime",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "dateTime"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.605--20261002091436",
+        "path": "Procedure.time",
+        "short": "Date/time at which this action step was performed.Class: ACTION.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De datum en het tijdstip waarop deze stap van de actie is uitgevoerd."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Date/time at which this action step was performed.\n\nClass: ACTION.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De datum en het tijdstip waarop deze stap van de actie is uitgevoerd."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "DatumEnTijdActiestapUitgevoerd"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.time",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "dateTime"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.439--20260713111315",
+        "path": "Procedure.procedureType",
+        "short": "The type of procedure.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De categorie van de verrichting."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "The type of procedure. This pragmatic data element may be used to support organisation within the user interface.\n\nClass: NA. This is part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "De categorie van de verrichting."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "VerrichtingCategorie"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.procedureType",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "CodeableConcept"
+          }
+        ],
+        "binding": {
+          "strength": "required",
+          "description": "VerrichtingCategorieCodelijst",
+          "valueSet": "http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.25"
+        }
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.708--20261215102400",
+        "path": "Procedure.reason[x]",
+        "short": "Reason that the activity or care pathway step for the identified procedure was carried out.",
+        "definition": "Reason that the activity or care pathway step for the identified procedure was carried out. For example: the reason for the cancellation or suspension of the procedure.\n\nClass: NA. This is part of procedure description.",
+        "alias": [
+          "Reason [x]"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.reason[x]",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "CodeableConcept"
+          },
+          {
+            "code": "string"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.440--20260713111609",
+        "path": "Procedure.comment",
+        "short": "Additional narrative about the procedure or care pathway step not captured in other fields.Class: NA.",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Aanvullende toelichting op de procedure of stap in het zorgpad die niet in andere gegevensvelden is vastgelegd."
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Additional narrative about the procedure or care pathway step not captured in other fields.\n\nClass: NA. This is part of procedure description.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "nl"
+                },
+                {
+                  "url": "content",
+                  "valueMarkdown": "Aanvullende toelichting op de procedure of stap in het zorgpad die niet in andere gegevensvelden is vastgelegd."
+                }
+              ]
+            }
+          ]
+        },
+        "alias": [
+          "Toelichting"
+        ],
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.comment",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "string"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.710--20261215104358",
+        "path": "Procedure.requestor[x]",
+        "short": "Details about the healthcare provider or organisation requesting the service.",
+        "definition": "Details about the healthcare provider or organisation requesting the service. Includes: any CLUSTER archetype.\n\nClass: PROTOCOL.",
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.requestor[x]",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "http://decor.nictiz.nl/fhir/StructureDefinition/2.16.840.1.113883.2.4.3.11.60.153.1.4--20260608135054"
+          }
+        ]
+      },
+      {
+        "id": "2.16.840.1.113883.2.4.3.11.60.153.2.1.398--20260707114835",
+        "path": "Procedure.prullenbak",
+        "short": "Plaats hier elementen die verkeerd zijn ingevoerd of niet meer geldig zijn.",
+        "definition": "Plaats hier elementen die verkeerd zijn ingevoerd of niet meer geldig zijn.",
+        "min": 0,
+        "max": "*",
+        "base": {
+          "path": "Procedure.prullenbak",
+          "min": 0,
+          "max": "*"
+        },
+        "type": [
+          {
+            "code": "Base"
+          }
+        ]
+      }
+    ]
+  }
+}
