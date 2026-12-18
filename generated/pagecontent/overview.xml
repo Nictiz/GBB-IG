@@ -1,0 +1,6 @@
+<table id="concept-overview">
+    <thead><tr><th>{{ include.conceptNL }}</th><th>{{ include.conceptEN }}</th><th>{{ include.conceptCode }}</th></tr></thead>
+    <tbody>
+      <tr><td><a href="Flag.html">Vlag</a></td><td><a href="Flag.html">Flag</a></td><td>FLAG</td></tr>
+    </tbody>
+  </table>

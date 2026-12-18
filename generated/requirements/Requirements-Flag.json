@@ -1,0 +1,1997 @@
+{
+  "resourceType": "Requirements",
+  "id": "Flag",
+  "language": "nl",
+  "url": "http://ig.nictiz.nl/gbb/Requirements/Flag",
+  "status": "active",
+  "statement": [
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "1",
+      "label": "EU: FLAG Code",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "EU: FLAG Code"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Een gecodeerde weergave in SNOMED CT van een alert\n* *Onderbouwing*: Om gecodeerd te registreren en uit te wisselen om welk alert dit gaat\n* *Variabiliteit*: Codeableconcept\n* *Aanwezigheid*: 0..1\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: A coded representation of an alert in SNOMED CT\n* *Rationale*: To record and exchange, in coded form, which alert this concerns.\n* *Variability*: Codeableconcept\n* *Presence*: 0..1\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "2",
+      "label": "NL: FLAG Code",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG Code"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Een code of tekstueel bericht om te tonen (Flag code als codelijst)\n* *Onderbouwing*: Om gecodeerd te registreren en uit te wisselen om welk alert dit gaat\n* *Variabiliteit*: Codeableconcept\n* *Aanwezigheid*: 1..1\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: A code or textual message to display (the Flag code as a value set)\n* *Rationale*: To record and exchange, in coded form, which alert this concerns.\n* *Variability*: Codeableconcept\n* *Presence*: 1..1\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "3",
+      "label": "EU: FLAG Beschrijving",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "EU: FLAG Description"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Beschrijving van de Alert in vrije tekst\n* *Onderbouwing*: Om in eigen woorden te noteren waar de alert over gaat\n* *Variabiliteit*: String\n* *Aanwezigheid*: 0..1\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Description of the alert in free text\n* *Rationale*: To document, in one’s own words, what the alert concerns.\n* *Variability*: String\n* *Presence*: 0..1\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "4",
+      "label": "EU: FLAG Prioriteit",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "EU: FLAG Priority"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Een code die de prioriteit van een alert aangeeft volgens codes uit de lijst hl7:Flag-priority-code\n* *Onderbouwing*: Om gecodeerd te registreren en uit te wisselen welke prioriteit een alert aangeeft\n* *Variabiliteit*: Codeableconcept\n* *Aanwezigheid*: 0..1\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: A code indicating the priority of an alert, using codes from the hl7:Flag-priority-code value set.\n* *Rationale*: To record and exchange, in coded form, the priority indicated by an alert.\n* *Variability*: Codeableconcept\n* *Presence*: 0..1\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "5",
+      "label": "EU: FLAG Periode",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "EU: FLAG Period"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: De periode tussen het moment waarop een alert wordt geactiveerd en het moment waarop deze wordt gedeactiveerd. Als een alert actief is, mag het einde van deze periode niet worden gespecificeerd.\n* *Onderbouwing*: Om de tijdsduur dat een alert actief is te zien.\n* *Variabiliteit*: Periode\n* *Aanwezigheid*: 0..1\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: The period between the moment an alert is activated and the moment it is deactivated. If an alert is active, the end of this period may be unspecified.\n* *Rationale*: To see how long an alert remains active.\n* *Variability*: Period\n* *Presence*: 0..1\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "6",
+      "label": "EU: FLAG Header.datum",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "EU: FLAG Header.date"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Datum (en optioneel de tijd) van authoring/issuing\n* *Onderbouwing*: Om te zien wat de datum(tijd) is dat het alert is geregistreerd\n* *Variabiliteit*: DateTime\n* *Aanwezigheid*: 0..1\n* *Context voor toepassing*: Verleden, heden, toekomst\n\n**Niet-opgenomen informatiebehoefte**",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Date (and, if applicable, time) of authoring or issuance.\n* *Rationale*: To see the date and time when the alert was recorded.\n* *Variability*: DateTime\n* *Presence*: 0..1\n* *Context for use*: Past, present, future\n\n**Excluded information requirement**"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "7",
+      "label": "NL: FLAG Begin datum en tijd",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG StartdateTime"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: De datum en tijd waarop de beschreven toestand als waarschuwing is aangemerkt.\r\nDit kan een exacte datum en tijd zijn maar ook een globale aanduiding van de datum (bijvoorbeeld alleen jaar of jaar en maand).\n* *Onderbouwing*: Om te zien wat de datumtijd is dat een alert begon\n* *Variabiliteit*: DateTime\n* *Aanwezigheid*: 0..1\n* *Context voor toepassing*: Verleden, heden, toekomst\n\nAanscherping van requirement [#5](#5)",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: The date and time when the described condition was designated as an alert. This may be an exact date and time or a less specific indication of the date, such as the year alone or the year and month.\n* *Rationale*: To see the date and time when an alert began.\n* *Variability*: DateTime\n* *Presence*: 0..1\n* *Context for use*: Past, present, future\n\nRefinement of requirement [#5](#5)"
+              }
+            ]
+          }
+        ]
+      },
+      "parent": "http://ig.nictiz.nl/gbb/Requirements/Flag#5"
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "8",
+      "label": "NL: FLAG Begin datum en tijd",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG StartDateTime"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: De datum en tijd waarop de beschreven toestand als waarschuwing is aangemerkt.\r\nDit kan een exacte datum en tijd zijn maar ook een globale aanduiding van de datum (bijvoorbeeld alleen jaar of jaar en maand).\n* *Onderbouwing*: Om te zien wat de datumtijd is dat een alert begon\n* *Variabiliteit*: DateTime\n* *Aanwezigheid*: 1..1 verplicht\n* *Context voor toepassing*: Verleden, heden, toekomst\n\nAanscherping van requirement [#5](#5)\n\n**Niet-opgenomen informatiebehoefte**",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: The date and time when the described condition was designated as an alert. This may be an exact date and time or a less specific indication of the date, such as the year alone or the year and month.\n* *Rationale*: To see the date and time when an alert began.\n* *Variability*: DateTime\n* *Presence*: 1..1 verplicht\n* *Context for use*: Past, present, future\n\nRefinement of requirement [#5](#5)\n\n**Excluded information requirement**"
+              }
+            ]
+          }
+        ]
+      },
+      "parent": "http://ig.nictiz.nl/gbb/Requirements/Flag#5"
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "9",
+      "label": "NL: FLAG Eind datum en tijd",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG EndDateTime"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: De datum en tijd waarop de beschreven toestand als waarschuwing is ingetrokken.\r\nDit kan een exacte datum en tijd zijn maar ook een globale aanduiding van de datum (bijvoorbeeld alleen jaar of jaar en maand).\n* *Onderbouwing*: Om te zien wat de datumtijd is dat een alert eindigt\n* *Variabiliteit*: DateTime\n* *Aanwezigheid*: 0..1\n* *Context voor toepassing*: heden, toekomst\n\nAanscherping van requirement [#5](#5)",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: The date and time when the described condition ceased to be designated as an alert. This may be an exact date and time or a less specific indication of the date, such as the year alone or the year and month.\n* *Rationale*: To see the date and time when an alert ends.\n* *Variability*: DateTime\n* *Presence*: 0..1\n* *Context for use*: present, future\n\nRefinement of requirement [#5](#5)"
+              }
+            ]
+          }
+        ]
+      },
+      "parent": "http://ig.nictiz.nl/gbb/Requirements/Flag#5"
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "10",
+      "label": "EU: FLAG Bronreferentie",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "EU: FLAG SourceReference"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Om een referentie naar de bron te geven waar een alert over gaat\n* *Onderbouwing*: De relatie te kunnen zien wat ervoor heeft gezorgd dat er een alert is\n* *Variabiliteit*: Resource\n* *Aanwezigheid*: 0..*\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: To provide a reference to the source concerning the alert.\n* *Rationale*: To be able to see what caused an alert.\n* *Variability*: Resource\n* *Presence*: 0..*\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "11",
+      "label": "EU: FLAG Bron",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "EU: FLAG Source"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Bron van de informatie (bijv. patiënt, vertegenwoordiger van de patiënt). Wordt gebruikt wanneer de patiënt de informatie zelf heeft opgesteld of wanneer de auteur door de patiënt verstrekte informatie heeft ingediend.\n* *Onderbouwing*: Om te zien wie de bron is van de gegeven informatie\n* *Variabiliteit*: Codeableconcept\n* *Aanwezigheid*: 0..1\n* *Context voor toepassing*: Verleden, heden, toekomst\n\n**Niet-opgenomen informatiebehoefte**",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Source of information (e.g. patient, patient's proxy). Used in case the patient has authored the information or the author has submitted patient-stated information.\n* *Rationale*: To see who the source of the information is.\n* *Variability*: Codeableconcept\n* *Presence*: 0..1\n* *Context for use*: Past, present, future\n\n**Excluded information requirement**"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "12",
+      "label": "EU: FLAG Onderwerp",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "EU: FLAG Subject"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Informatie over het onderwerp\n* *Onderbouwing*: Te zien over welke patient het gaat\n* *Variabiliteit*: EHDSPatient\n* *Aanwezigheid*: 1..1\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Information about the subject\n* *Rationale*: Te zien over welke patient het gaat\n* *Variability*: EHDSPatient\n* *Presence*: 1..1\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "13",
+      "label": "EU: FLAG Identificatienummer",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "EU: FLAG IdentifictionNumber"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Een plek om business identificatienummer te noteren welke uniek is binnen het systeem.\n* *Onderbouwing*: Een uniek identificatienummer\n* *Variabiliteit*: Identifier\n* *Aanwezigheid*: 0..*\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: A place to record a business identifier that is unique within the system.\n* *Rationale*: an unique identificationumber\n* *Variability*: Identifier\n* *Presence*: 0..*\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "14",
+      "label": "EU: FLAG Auteur",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "EU: FLAG Author"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: De auteur die een alert heeft gesteld\n* *Onderbouwing*: Zodat bekent is wie de alert heeft geregistreerd.\n* *Variabiliteit*: EHDSHealthProfessional\r\nEHDSOrganisation\r\nEHDSDevice\n* *Aanwezigheid*: 0..*\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: The author who created an alert.\n* *Rationale*: So that it is known who recorded the alert.\n* *Variability*: EHDSHealthProfessional\r\nEHDSOrganisation\r\nEHDSDevice\n* *Presence*: 0..*\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "15",
+      "label": "NL: FLAG Vaststellend zorgverlener",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG HealthcareProfessional"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: De zorgverlener die verantwoordelijk is voor het instellen van het alert.\n* *Onderbouwing*: Zodat bekent is wie de alert heeft geregistreerd.\n* *Variabiliteit*: Verwijzing naar zib Zorgverlener 2024\n* *Aanwezigheid*: 1..1\n* *Context voor toepassing*: Verleden, heden, toekomst\n\nAanscherping van requirement [#14](#14)",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: The healthcare professional responsible for setting the alert.\n* *Rationale*: So that it is known who recorded the alert.\n* *Variability*: Reference to Zorgverlener 2024\n* *Presence*: 1..1\n* *Context for use*: Past, present, future\n\nRefinement of requirement [#14](#14)"
+              }
+            ]
+          }
+        ]
+      },
+      "parent": "http://ig.nictiz.nl/gbb/Requirements/Flag#14"
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "16",
+      "label": "NL: FLAG Vaststellend zorgverlener",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG HealthcareProfessional"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: De zorgverlener die verantwoordelijk is voor het instellen van het alert.\n* *Onderbouwing*: Zodat bekent is wie de alert heeft geregistreerd.\n* *Variabiliteit*: Verwijzing naar zib Zorgverlener 2026\n* *Aanwezigheid*: 1..1\n* *Context voor toepassing*: Verleden, heden, toekomst\n\nAanscherping van requirement [#14](#14)",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: The healthcare professional responsible for setting the alert.\n* *Rationale*: So that it is known who recorded the alert.\n* *Variability*: Reference to zib Zorgverlener 2026\n* *Presence*: 1..1\n* *Context for use*: Past, present, future\n\nRefinement of requirement [#14](#14)"
+              }
+            ]
+          }
+        ]
+      },
+      "parent": "http://ig.nictiz.nl/gbb/Requirements/Flag#14"
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "17",
+      "label": "NL: FLAG Vaststellend zorgverlener",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG HealthcareProfessional"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: De zorgverlener die verantwoordelijk is voor het instellen van het alert.\n* *Onderbouwing*: Zodat bekent is wie de alert heeft geregistreerd.\n* *Variabiliteit*: Verwijzing naar zib Zorgverlener 2020\n* *Aanwezigheid*: 1..1\n* *Context voor toepassing*: Verleden, heden, toekomst\n\nAanscherping van requirement [#14](#14)",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: The healthcare professional responsible for setting the alert.\n* *Rationale*: So that it is known who recorded the alert.\n* *Variability*: Reference to zib Zorgverlener 2020\n* *Presence*: 1..1\n* *Context for use*: Past, present, future\n\nRefinement of requirement [#14](#14)"
+              }
+            ]
+          }
+        ]
+      },
+      "parent": "http://ig.nictiz.nl/gbb/Requirements/Flag#14"
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "18",
+      "label": "EU: FLAG Status",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "EU: FLAG Status"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Huidige status van een alert volgens codelijst hl7:flag-status\n* *Onderbouwing*: Zodat bekend is of het alert actief is\n* *Variabiliteit*: Codeableconcept\n* *Aanwezigheid*: 1..1\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Current status of an alert according to the hl7:flag-status value set.\n* *Rationale*: So that it is known whether the alert is active.\n* *Variability*: Codeableconcept\n* *Presence*: 1..1\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "19",
+      "label": "EU: FLAG Taal",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "EU: FLAG Language"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Een code van de taal waarin geschreven is volgens codelijst BCP 47\n* *Onderbouwing*: Om aan te geven in welke taal de tekst geschreven is\n* *Variabiliteit*: Codeableconcept\n* *Aanwezigheid*: 0..1\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: A code indicating the language in which the text is written, according to the BCP 47 value set.\n* *Rationale*: To indicate the language in which the text is written\n* *Variability*: Codeableconcept\n* *Presence*: 0..1\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "20",
+      "label": "NL: FLAG Onderwerp",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG Subject"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Onderwerp waar het over gaat.\n* *Onderbouwing*: Aangeven waarover of over wie een alert gaat\n* *Variabiliteit*: PARTY_PROXY\n* *Aanwezigheid*: 1..1\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: The human subject referred to in this Evaluation. This is usually the Subject of the Health Record, that is the patient. However in certain circumstances it may refer to others, for example an organ donor, a fetus, or a family member.\n* *Rationale*: Specify what or who an alert relates to\n* *Variability*: PARTY_PROXY\n* *Presence*: 1..1\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "21",
+      "label": "NL: FLAG Onderwerp",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG Subject"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Aangeven waarover of over wie een alert gaat\n* *Onderbouwing*: Aangeven waarover of over wie een alert gaat\n* *Variabiliteit*: Referentie naar Patient, locatie, groep, organisatie, practitioner, plandefintie, medicatie, procedure\n* *Aanwezigheid*: 1..1\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: The human subject referred to in this Evaluation. This is usually the Subject of the Health Record, that is the patient. However in certain circumstances it may refer to others, for example an organ donor, a fetus, or a family member.\n* *Rationale*: Specify what or who an alert relates to\n* *Variability*: Reference to Patient, Location, Group, Organisation, practitioner, plandefintion, medication, procedure\n* *Presence*: 1..1\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "22",
+      "label": "NL: FLAG Conditie",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG Condition"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Een beschreven conditie, bij voorkeur uit gecodeerd\n* *Onderbouwing*: Zodat eenduidig uit een gecodeerde lijst bekend is wat de conditie is\n* *Variabiliteit*: Tekst (coded string)\n* *Aanwezigheid*: 1..1\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: A described condition, preferably in coded form.\n* *Rationale*: So that the condition can be clearly identified from an encoded list\n* *Variability*: String(coded string)\n* *Presence*: 1..1\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "23",
+      "label": "NL: FLAG Type alert",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG AlertType"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Geeft het type alert aan, dat wil zeggen een grove indeling van de oorzaak of oorsprong waaruit de waarschuwing voort komt. Codelijst met 2 LOINC codes: condition en alert\n* *Onderbouwing*: Zodat een indeling gemaakt kan worden naar conditie of alerta\n* *Variabiliteit*: Code, AlertTypeCodelijst\n* *Aanwezigheid*: 0..1\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Indicates the type of alert, that is, a broad classification of the cause or origin from which the alert arises. Value set containing two LOINC codes: condition and alert\n* *Rationale*: So that items can be categorised by condition or alert level\n* *Variability*: Code, AlertTypeCodelijst\n* *Presence*: 0..1\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "24",
+      "label": "NL: FLAG Type alert",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG AlertType"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Het type alert, in een grove indeling van de oorzaak of oorsprong waaruit de waarschuwing voortkomt.\n* *Onderbouwing*: Zodat een indeling gemaakt kan worden naar conditie of alerta\n* *Variabiliteit*: Code, AlertType:MogelijkeMedicatieContraIndicatie\n* *Aanwezigheid*: 1..1 vereist\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Indicates the type of alert, that is, a broad classification of the cause or origin from which the alert arises. Value set containing two LOINC codes: condition and alert\n* *Rationale*: So that items can be categorised by condition or alert level\n* *Variability*: Code, AlertType:MogelijkeMedicatieContraIndicatie\n* *Presence*: 1..1 vereist\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "25",
+      "label": "NL: FLAG Naam van alert",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG AlertName"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Een waarschuwing, anders dan een conditie of probleem. Zo kan bijvoorbeeld als alert 'Agressieve patient' meegegeven worden.\r\nDe waarschuwing kan als een gecodeerd gegeven worden vasrgelegd (voor veelvoorkomende alerts zijn codes voorzien), maar gezien het dynamische karakter van de waarschuwingen cf. Sars en Ebola, zullen deze alerts vaak als vrije tekst doorgegeven worden.\n* *Onderbouwing*: Zodat het mogelijk is om een waarschuwing als vrije tekst te noteren aangezien er een dynamisch karakter in de alerts zit\n* *Variabiliteit*: Codelijst, Alertnaamcodelijst\n* *Aanwezigheid*: 0..1 optioneel\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: A warning other than a condition or problem. For example, aggressive patient may be recorded as an alert. The warning can be recorded as coded data, as codes are available for common alerts. However, given the dynamic nature of warnings, such as those relating to SARS and Ebola, these alerts will often be communicated as free text.\n* *Rationale*: This makes it possible to enter a warning as free text, as the alerts are dynamic in nature\n* *Variability*: Codelist, Alertnaamcodelijst\n* *Presence*: 0..1 optioneel\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "26",
+      "label": "NL: FLAG Naam van alert",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG AlertName"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Een waarschuwing, anders dan een conditie of probleem. Zo kan bijvoorbeeld als alert 'Agressieve patient' meegegeven worden.\r\nDe waarschuwing kan als een gecodeerd gegeven worden vasrgelegd (voor veelvoorkomende alerts zijn codes voorzien), maar gezien het dynamische karakter van de waarschuwingen cf. Sars en Ebola, zullen deze alerts vaak als vrije tekst doorgegeven worden.\n* *Onderbouwing*: Zodat het mogelijk is om een waarschuwing als vrije tekst te noteren aangezien er een dynamisch karakter in de alerts zit\n* *Variabiliteit*: Code\r\nAlertnaamCodelijst (zoals ZIb 2017)\n* *Aanwezigheid*: 0..1 voorwaardelijk\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: A warning other than a condition or problem. For example, aggressive patient may be recorded as an alert. The warning can be recorded as coded data, as codes are available for common alerts. However, given the dynamic nature of warnings, such as those relating to SARS and Ebola, these alerts will often be communicated as free text.\n* *Rationale*: This makes it possible to enter a warning as free text, as the alerts are dynamic in nature\n* *Variability*: Code\r\nAlertnaamCodelijst (zoals ZIb 2017)\n* *Presence*: 0..1 voorwaardelijk\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "27",
+      "label": "NL: FLAG Naam van alert",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG AlertName"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Een waarschuwing, anders dan een conditie of probleem. Zo kan bijvoorbeeld als alert 'Agressieve patient' meegegeven worden.\r\nDe waarschuwing kan als een gecodeerd gegeven worden vasrgelegd (voor veelvoorkomende alerts zijn codes voorzien), maar gezien het dynamische karakter van de waarschuwingen cf. Sars en Ebola, zullen deze alerts vaak als vrije tekst doorgegeven worden.\n* *Onderbouwing*: Zodat het mogelijk is om een waarschuwing als vrije tekst te noteren aangezien er een dynamisch karakter in de alerts zit\n* *Variabiliteit*: Codelijst\n* *Aanwezigheid*: 1..1\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: A warning other than a condition or problem. For example, aggressive patient may be recorded as an alert. The warning can be recorded as coded data, as codes are available for common alerts. However, given the dynamic nature of warnings, such as those relating to SARS and Ebola, these alerts will often be communicated as free text.\n* *Rationale*: This makes it possible to enter a warning as free text, as the alerts are dynamic in nature\n* *Variability*: Codelist\n* *Presence*: 1..1\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "28",
+      "label": "NL: FLAG Naam van alert",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG AlertName"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Een waarschuwing, anders dan een conditie of probleem. Zo kan bijvoorbeeld als alert 'Agressieve patient' meegegeven worden.\r\nDe waarschuwing kan als een gecodeerd gegeven worden vasrgelegd (voor veelvoorkomende alerts zijn codes voorzien), maar gezien het dynamische karakter van de waarschuwingen cf. Sars en Ebola, zullen deze alerts vaak als vrije tekst doorgegeven worden.\n* *Onderbouwing*: Zodat het mogelijk is om adhv de G-standaard thesaurus aan te geven wat de naam van de alert is\n* *Variabiliteit*: Code, G-Standaard Thesaurus 40 contra-indicatieaard (verplicht)\r\nAlertnaamcodelijst\n* *Aanwezigheid*: 0..1\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: A warning other than a condition or problem. For example, aggressive patient may be recorded as an alert. The warning can be recorded as coded data, as codes are available for common alerts. However, given the dynamic nature of warnings, such as those relating to SARS and Ebola, these alerts will often be communicated as free text.\n* *Rationale*: So that it is possible to specify the name of the alert using the G-standard thesaurus\n* *Variability*: Code, G-standaard thesaurus 40 (preferred)\r\nAlertnaamcodelijst\n* *Presence*: 0..1\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "29",
+      "label": "NL: FLAG Naam van alert",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG AlertName"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Een waarschuwing, anders dan een conditie of probleem. Zo kan bijvoorbeeld als alert 'Agressieve patient' meegegeven worden.\r\nDe waarschuwing kan als een gecodeerd gegeven worden vasrgelegd (voor veelvoorkomende alerts zijn codes voorzien), maar gezien het dynamische karakter van de waarschuwingen cf. Sars en Ebola, zullen deze alerts vaak als vrije tekst doorgegeven worden.\n* *Onderbouwing*: Zodat het mogelijk is om een waarschuwing als vrije tekst te noteren aangezien er een dynamisch karakter in de alerts zit\n* *Variabiliteit*: Codelijst, Alertnaamcodelijst, medicatiecontraindicatienaamcodelijst\n* *Aanwezigheid*: 0..1 Optioneel\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: A warning other than a condition or problem. For example, aggressive patient may be recorded as an alert. The warning can be recorded as coded data, as codes are available for common alerts. However, given the dynamic nature of warnings, such as those relating to SARS and Ebola, these alerts will often be communicated as free text.\n* *Rationale*: This makes it possible to enter a warning as free text, as the alerts are dynamic in nature\n* *Variability*: Codelijst, Alertnaamcodelijst, medicatiecontraindicatienaamcodelijst\n* *Presence*: 0..1 Optioneel\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "30",
+      "label": "NL: FLAG Naam van alert",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG AlertName"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: In het kader van de informatiestandaard Contra-indicaties en Overgevoeligheden zal de AlertNaam altijd gekozen worden vanuit de NCI-lijst.\n* *Onderbouwing*: Zodat het mogelijk is om adhv de medicatiecontraindicatielijst aan te geven wat de naam van de alert is\n* *Variabiliteit*: Code, MedicatieContraIndicatieNaamCodelijst\n* *Aanwezigheid*: 1..1 vereist\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: A warning other than a condition or problem. For example, aggressive patient may be recorded as an alert. The warning can be recorded as coded data, as codes are available for common alerts. However, given the dynamic nature of warnings, such as those relating to SARS and Ebola, these alerts will often be communicated as free text.\n* *Rationale*: So that it is possible to specify the name of the alert using the codelist MedicatieContraindicatie\n* *Variability*: Code, MedicatieContraIndicatieNaamCodelijst\n* *Presence*: 1..1 vereist\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "31",
+      "label": "NL: FLAG Referentie naar een probleem",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG ProblemReference"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Een gezondheidsprobleem of toestand van de patiënt die de reden is van het alert. Het kan hierbij gaan om een probleem,toestand of diagnose van de patiënt die geldt als contra-indicatie bij het voorschrijven van medicatie of waarmee rekening moet worden gehouden bij het vormen van diagnostisch en therapeutisch beleid. Dit kan zijn in het belang van de patiënt zelf, maar het kan ook gaan om een probleem of aandoening waardoor de patiënt een risico vormt voor zijn omgeving, bijvoorbeeld besmettingsgevaar. Het betreft hier verwijzigingen naar condities die vermeld staan op de probleemlijst van de patiënt.\r\nIndien sprake is van een contra-indicatie, dient het codesystem G-Standaard Contra Indicaties (Tabel 40) uit de ProbleemNaamCodelijst van de bouwsteen Probleem gekozen te worden.\n* *Onderbouwing*: Zodat de referentie naar oorzaak van de alert bekend is\n* *Variabiliteit*: ZIB Probleem 2017 / 2020\n* *Aanwezigheid*: 0..1 optioneel\n* *Context voor toepassing*: Verleden, heden, toekomst\n\nAanscherping van requirement [#10](#10)",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: A health problem or condition of the patient that is the reason for the alert. This may be a problem, condition, or diagnosis that constitutes a contraindication when prescribing medication or that must be taken into account when determining diagnostic and therapeutic management. This may be in the patient’s own interest, but it may also concern a problem or condition that poses a risk to the patient’s surroundings, such as a risk of infection. This refers to conditions listed on the patient’s problem list. If the condition is a contraindication, the G-Standaard Contraindications code system (Table 40) from the ProblemName value set of the Problem building block must be selected.\n* *Rationale*: So that the reference to the cause of the alert is known\n* *Variability*: ZIB Probleem 2017 / 2020\n* *Presence*: 0..1 optioneel\n* *Context for use*: Past, present, future\n\nRefinement of requirement [#10](#10)"
+              }
+            ]
+          }
+        ]
+      },
+      "parent": "http://ig.nictiz.nl/gbb/Requirements/Flag#10"
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "32",
+      "label": "NL: FLAG Episode",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG Encounter"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: De chronologische verzameling van medische gegevens die zijn vastgelegd in het medisch dossier van één patiënt die de toestandsverandering in de tijd weergeeft betreffende één gezondheidsprobleem.\n* *Onderbouwing*: Toegevoegd aan de informatiestandaard\n* *Aanwezigheid*: 0..*\n* *Context voor toepassing*: Verleden, heden, toekomst\n\n**Niet-opgenomen informatiebehoefte**",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: The chronological collection of medical data recorded in a single patient’s medical record, reflecting changes over time related to one health problem.\n* *Rationale*: added to the information standard\n* *Presence*: 0..*\n* *Context for use*: Past, present, future\n\n**Excluded information requirement**"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "33",
+      "label": "NL: FLAG Identificatienummer",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG IdentificationNumber"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Uniek kunnen identificeren van het gegeven\n* *Onderbouwing*: Toegevoegd aan de informatiestandaard naast zib alert\n* *Variabiliteit*: Identificatie\n* *Aanwezigheid*: 1..1\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: To uniquely identify the data.\n* *Rationale*: added to the information standard\n* *Variability*: Identificatie\n* *Presence*: 1..1\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "34",
+      "label": "NL: FLAG Conditie",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG Condition"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Een gezondheidsprobleem of toestand van de patiënt die de reden is van het alert. Het kan hierbij gaan om een probleem,toestand of diagnose van de patiënt die geldt als contra-indicatie bij het voorschrijven van medicatie of waarmee rekening moet worden gehouden bij het vormen van diagnostisch en therapeutisch beleid. Dit kan zijn in het belang van de patiënt zelf, maar het kan ook gaan om een probleem of aandoening waardoor de patiënt een risico vormt voor zijn omgeving, bijvoorbeeld besmettingsgevaar. Het betreft hier verwijzigingen naar condities die vermeld staan op de probleemlijst van de patiënt.\r\n\r\nIndien sprake is van een contra-indicatie, dient het codesystem G-Standaard Contra Indicaties (Tabel 40) uit de ProbleemNaamCodelijst van de bouwsteen Probleem gekozen te worden.\n* *Onderbouwing*: Zodat eenduidig uit een gecodeerde lijst bekend is wat de conditie is\n* *Variabiliteit*: Verwijzing naar zib probleem 2017\n* *Aanwezigheid*: 0..1 voorwaardelijk\n* *Context voor toepassing*: Verleden, heden, toekomst\n\nAanscherping van requirement [#23](#23)",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: A health problem or condition of the patient that is the reason for the alert. This may be a problem, condition, or diagnosis that constitutes a contraindication when prescribing medication or that must be taken into account when determining diagnostic and therapeutic management. This may be in the patient’s own interest, but it may also concern a problem or condition that poses a risk to the patient’s surroundings, such as a risk of infection. This refers to conditions listed on the patient’s problem list. If the condition is a contraindication, the G-Standaard Contraindications code system (Table 40) from the ProblemName value set of the Problem building block must be selected.\n* *Rationale*: So that the condition can be clearly identified from an encoded list\n* *Variability*: Reference to zib probleem 2017\n* *Presence*: 0..1 voorwaardelijk\n* *Context for use*: Past, present, future\n\nRefinement of requirement [#23](#23)"
+              }
+            ]
+          }
+        ]
+      },
+      "parent": "http://ig.nictiz.nl/gbb/Requirements/Flag#23"
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "35",
+      "label": "NL: FLAG Toelichting",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG Note"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Toelichtende opmerking bij de alert die niet in een van de andere elementen uitgedrukt kan worden.\n* *Onderbouwing*: Zodat er ruimte is om in eigen woorden iets over het alert te noteren wat niet in de andere velden past\n* *Variabiliteit*: Tekst\n* *Aanwezigheid*: 0..1\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Explanatory comment about the alert that cannot be expressed in any of the other elements.\n* *Rationale*: So that there is space to note down, in your own words, something about the alert that does not fit in the other fields\n* *Variability*: String\n* *Presence*: 0..1\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "36",
+      "label": "NL: FLAG Toelichting",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG Note"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Veld gebruiken om de reden voor het beëindigen van het alert vast te leggen, of om iets te noteren over het alert wat in geen enkel ander veld kan.\n* *Onderbouwing*: Zodat er ruimte is om in eigen woorden iets over het alert te noteren wat niet in de andere velden past\n* *Variabiliteit*: Tekst\n* *Aanwezigheid*: 0..1 Voorwaardelijk, verplicht indien Einddatum gevuld is\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Use this field to record the reason for terminating the alert or to note information about the alert that cannot be recorded in any other field.\n* *Rationale*: So that there is space to note down, in your own words, something about the alert that does not fit in the other fields\n* *Variability*: String\n* *Presence*: 0..1 Voorwaardelijk, verplicht indien Einddatum gevuld is\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "37",
+      "label": "NL: FLAG Overgevoeligheid",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG Intollerance"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Een waarschuwing voor een bepaalde overgevoeligheid of intolerantie, omdat deze een risico voor de patiënt kan inhouden bij bepaalde behandelingen.\n* *Onderbouwing*: Zodat er een relatie ligt naar Overgevoeligheid, als dit een oorzaak is voor het alert.\n* *Variabiliteit*: Verwijzing naar zib OvergevoeligheidIntolerantie-v2.0 2024\n* *Aanwezigheid*: 0..1 Optioneel\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: A warning about a specific hypersensitivity or intolerance, as it may pose a risk to the patient during certain treatments.\n* *Rationale*: So that there is a link to hypersensitivity, if this is a cause of being on the alert.\n* *Variability*: Reference to zib OvergevoeligheidIntolerantie-v2.0 2024\n* *Presence*: 0..1 Optioneel\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "38",
+      "label": "NL: FLAG Diagnose",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG Diagnosis"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Een waarschuwing voor een bepaalde diagnose, omdat deze een risico voor de patiënt kan inhouden bij bepaalde behandelingen.\n* *Onderbouwing*: Zodat er een relatie ligt naar Diagnose , als dit een oorzaak is voor het alert.\n* *Variabiliteit*: verwijzing naar zib Diagnose-v2.0(2024)\n* *Aanwezigheid*: 0..1 Optioneel\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: A warning about a specific diagnosis, as it may pose a risk to the patient during certain treatments.\n* *Rationale*: So that there is a link to ‘Diagnosis’, if this is the cause of the alert.\n* *Variability*: Reference to zib Diagnose-v2.0(2024)\n* *Presence*: 0..1 Optioneel\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "39",
+      "label": "NL: FLAG Diagnose",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG Diagnosis"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Een waarschuwing voor een bepaalde diagnose, omdat deze een risico voor de patiënt kan inhouden bij bepaalde behandelingen.\n* *Onderbouwing*: Zodat er een relatie ligt naar Diagnose , als dit een oorzaak is voor het alert.\n* *Variabiliteit*: verwijzing naar zib Diagnose-v2.0(2026)\n* *Aanwezigheid*: 0..1 Optioneel\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: A warning about a specific diagnosis, as it may pose a risk to the patient during certain treatments.\n* *Rationale*: So that there is a link to ‘Diagnosis’, if this is the cause of the alert.\n* *Variability*: Reference to zib Diagnose-v2.0(2026)\n* *Presence*: 0..1 Optioneel\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "40",
+      "label": "NL: FLAG Identificatie wijzigingen",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG ChangeIdentification"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Identificeren van wijziging die op alert plaatsvindt als er sprake is van een wijziging\n* *Onderbouwing*: Zodat ook wijzigingen geidentificeerd kunnen worden\n* *Variabiliteit*: Identificatie\n* *Aanwezigheid*: 1..1 voorwaardelijk\n* *Context voor toepassing*: Verleden, heden, toekomst\n\n**Niet-opgenomen informatiebehoefte**",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Identify a change made to the alert, if applicable.\n* *Rationale*: So that changes can also be identified\n* *Variability*: Identification\n* *Presence*: 1..1 voorwaardelijk\n* *Context for use*: Past, present, future\n\n**Excluded information requirement**"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "41",
+      "label": "NL: FLAG Registratieinformatie",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG RecordInformation"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: RegistratieInformatie bevat de gegevens die ontstaan tijdens het proces van registreren van gegevens in het dossier van een patiënt, zoals b.v. wanneer en door wie de informatie is geregistreerd.\n* *Onderbouwing*: Zodat registratieinformatie ook uit te wisselen is\n* *Variabiliteit*: Verwijzing naar folder binnen CIO\n* *Aanwezigheid*: 1..1\n* *Context voor toepassing*: Verleden, heden, toekomst\n\n**Niet-opgenomen informatiebehoefte**",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: Record information contains the data generated during the process of recording information in a patient’s medical record, such as when and by whom the information was recorded.\n* *Rationale*: So that registration information can also be exchanged\n* *Variability*: Reference to folder binnen CIO\n* *Presence*: 1..1\n* *Context for use*: Past, present, future\n\n**Excluded information requirement**"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "42",
+      "label": "NL: FLAG Relatie alert-allergie",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG AlertAllergyRelationship"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: De behoefte om aan te geven dat een alert voortkomt uit een allergie of een contraindicatie. Dit komt voort uit patientveiligheid.\n* *Onderbouwing*: Zodat er een relatie ligt naar Allergie of contra-indicatie, als dit een oorzaak is voor het alert.\n* *Variabiliteit*: VErwijzing van alert naar allergieintolerantie\n* *Aanwezigheid*: ?\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: The need to indicate that an alert is based on an allergy or contraindication. This is driven by patient safety considerations.\n* *Rationale*: So that there is a link to ‘Allergie of contraindication’, if this is the cause of the alert.\n* *Variability*: Reference to Allergieintolerantie\n* *Presence*: ?\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "43",
+      "label": "NL: FLAG Relatie medicatie-contraindicatie",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG MedicationContraindication Relationship"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: De behoefte om aan te geven dat een alert voortkomt van medicatiecontra-indicatie\n* *Onderbouwing*: Uit zib 2020:\r\nEen aantal contra-indicaties voor medicatieveiligheid zijn aandoeningen die ook als probleem vastgelegd worden (zib Probleem) en/of als waarschuwing (zib Alert) en niet alleen als medicatie contra-indicatie.\r\nHet is in Nederland belangrijk deze ook conform de G-standaard (thesaurus 40) als contra-indicatie vast te leggen. Deze bestanden worden namelijk gebruikt t.b.v medicatiebewaking. Door het gebruik ervan in deze applicaties worden belangrijke waarschuwingen/signalen gegeven aan zorgverleners.\n* *Variabiliteit*: DateTime\n* *Aanwezigheid*: 0..1\n* *Context voor toepassing*: Verleden, heden, toekomst",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: The need to indicate that an alert is due to a medication contraindication.\n* *Rationale*: From ZIB 2020:\r\nA number of contraindications relating to medication safety are conditions that are also recorded as a problem (ZIB Problem) and/or as a warning (ZIB Alert), and not solely as a medication contraindication.\r\nIn the Netherlands, it is important to record these as contraindications in accordance with the G-standard (thesaurus 40). This is because these records are used for medication monitoring. Their use in these applications ensures that important warnings and alerts are provided to healthcare professionals.\n* *Variability*: DateTime\n* *Presence*: 0..1\n* *Context for use*: Past, present, future"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementshallnot",
+          "valueBoolean": false
+        }
+      ],
+      "key": "44",
+      "label": "NL: FLAG Type alert",
+      "_label": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueString": "NL: FLAG FlagType"
+              }
+            ]
+          }
+        ]
+      },
+      "requirement": "* *Omschrijving*: Het type alert, in een grove indeling van de oorzaak of oorsprong waaruit de waarschuwing voortkomt.\n* *Onderbouwing*: Zodat een indeling gemaakt kan worden naar conditie of alerta\n* *Variabiliteit*: Code, AlertType:MogelijkeMedicatieContraIndicatie\n* *Aanwezigheid*: 1..1 vereist\n* *Context voor toepassing*: Verleden, heden, toekomst\n\n**Niet-opgenomen informatiebehoefte**",
+      "_requirement": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/translation",
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "en"
+              },
+              {
+                "url": "content",
+                "valueMarkdown": "* *Description*: The type of alert, based on a broad classification of the cause or source of the alert.\n* *Rationale*: So that items can be sorted by condition or alert level\n* *Variability*: Code, AlertType:MogelijkeMedicatieContraIndicatie\n* *Presence*: 1..1 vereist\n* *Context for use*: Verleden, heden, toekomst\n\n**Excluded information requirement**"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
