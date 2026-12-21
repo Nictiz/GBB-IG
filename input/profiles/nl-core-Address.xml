@@ -428,7 +428,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.line.postBox" />
+        <map value="Address.line.postbox" />
         <comment value="Postbus" />
       </mapping>
     </element>
