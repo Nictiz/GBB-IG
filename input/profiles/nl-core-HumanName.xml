@@ -98,7 +98,7 @@
       <binding>
         <strength value="required" />
         <description value="A code that represents the preferred display order of the components of this human name." />
-        <valueSet value="http://hl7.org/fhir/ValueSet/name-assembly-order|4.0.1"/>
+        <valueSet value="http://hl7.org/fhir/ValueSet/name-assembly-order|4.0.1" />
       </binding>
       <mapping>
         <identity value="requirements-HumanName" />
@@ -175,8 +175,8 @@
       </mapping>
       <mapping>
         <identity value="lm-HumanName" />
-        <map value="HumanName.text" />
-        <comment value="Text" />
+        <map value="HumanName.displayName" />
+        <comment value="DisplayName" />
       </mapping>
     </element>
     <element id="HumanName.family">
@@ -210,8 +210,8 @@
       </mapping>
       <mapping>
         <identity value="lm-HumanName" />
-        <map value="HumanName.family" />
-        <comment value="fullFamily" />
+        <map value="HumanName.family.fullFamily" />
+        <comment value="FullFamily" />
       </mapping>
     </element>
     <element id="HumanName.family.extension:humanNameOwnPrefix">
@@ -251,8 +251,8 @@
       </mapping>
       <mapping>
         <identity value="lm-HumanName" />
-        <map value="HumanName.family.prefix" />
-        <comment value="Prefix" />
+        <map value="HumanName.family.prefixLastName" />
+        <comment value="PrefixLastName" />
       </mapping>
     </element>
     <element id="HumanName.family.extension:humanNameOwnName">
@@ -293,8 +293,8 @@
       </mapping>
       <mapping>
         <identity value="lm-HumanName" />
-        <map value="HumanName.family.ownName" />
-        <comment value="FamilyName" />
+        <map value="HumanName.family.LastName" />
+        <comment value="LastName" />
       </mapping>
     </element>
     <element id="HumanName.family.extension:humanNamePartnerPrefix">
@@ -376,7 +376,7 @@
       </mapping>
       <mapping>
         <identity value="lm-HumanName" />
-        <map value="HumanName.family.partnerName" />
+        <map value="HumanName.family.partnerLastName" />
         <comment value="PartnerLastName" />
       </mapping>
     </element>
@@ -444,8 +444,8 @@
       </mapping>
       <mapping>
         <identity value="lm-HumanName" />
-        <map value="HumanName.prefix" />
-        <comment value="Titles" />
+        <map value="HumanName.prefixTitle" />
+        <comment value="PrefixTitle" />
       </mapping>
     </element>
     <element id="HumanName.suffix">
@@ -477,8 +477,21 @@
       </mapping>
       <mapping>
         <identity value="lm-HumanName" />
-        <map value="HumanName.suffix" />
-        <comment value="Titles" />
+        <map value="HumanName.suffixTitle" />
+        <comment value="SuffixTitle" />
+      </mapping>
+    </element>
+    <element id="HumanName.period">
+      <path value="HumanName.period" />
+      <mapping>
+        <identity value="requirements-HumanName" />
+        <map value="14" />
+        <comment value="Usage period" />
+      </mapping>
+      <mapping>
+        <identity value="lm-HumanName" />
+        <map value="Patient.period" />
+        <comment value="Period" />
       </mapping>
     </element>
   </differential>
