@@ -569,6 +569,11 @@
         <map value="Patient.deceased[x]" />
         <comment value="deceased" />
       </mapping>
+      <mapping>
+        <identity value="requirements-Patient" />
+        <map value="5" />
+        <comment value="Death indicator" />
+      </mapping>
     </element>
     <element id="Patient.deceased[x]:deceasedBoolean">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -596,16 +601,6 @@
         <code value="boolean" />
       </type>
       <mustSupport value="true" />
-      <mapping>
-        <identity value="requirements-Patient" />
-        <map value="5" />
-        <comment value="Death indicator" />
-      </mapping>
-      <mapping>
-        <identity value="lm-Patient" />
-        <map value="Patient.deceased[x]:DeathIndicator" />
-        <comment value="DeathIndicator" />
-      </mapping>
     </element>
     <element id="Patient.deceased[x]:deceasedDateTime">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -633,16 +628,6 @@
         <code value="dateTime" />
       </type>
       <mustSupport value="true" />
-      <mapping>
-        <identity value="requirements-Patient" />
-        <map value="5" />
-        <comment value="Death indicator" />
-      </mapping>
-      <mapping>
-        <identity value="lm-Patient" />
-        <map value="Patient.deceased[x]:DateOfDeath" />
-        <comment value="DateOfDeath" />
-      </mapping>
     </element>
     <element id="Patient.address">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -742,6 +727,11 @@
       <alias value="Meerling[x]" />
       <mustSupport value="true" />
       <mapping>
+        <identity value="requirements-Patient" />
+        <map value="11" />
+        <comment value="Multiple birth indicator" />
+      </mapping>
+      <mapping>
         <identity value="lm-Patient" />
         <map value="Patient.multipleBirth[x]" />
         <comment value="multipleBirth" />
@@ -773,16 +763,6 @@
         <code value="boolean" />
       </type>
       <mustSupport value="true" />
-      <mapping>
-        <identity value="requirements-Patient" />
-        <map value="11" />
-        <comment value="Multiple birth indicator" />
-      </mapping>
-      <mapping>
-        <identity value="lm-Patient" />
-        <map value="Patient.multipleBirth[x]:multipleBirthIndicator" />
-        <comment value="multipleBirthIndicator" />
-      </mapping>
     </element>
     <element id="Patient.multipleBirth[x]:multipleBirthInteger">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -810,16 +790,6 @@
         <code value="integer" />
       </type>
       <mustSupport value="true" />
-      <mapping>
-        <identity value="requirements-Patient" />
-        <map value="12" />
-        <comment value="Multiple birth sequence" />
-      </mapping>
-      <mapping>
-        <identity value="lm-Patient" />
-        <map value="Patient.multipleBirth[x]:multipleBirthSequence" />
-        <comment value="multipleBirthSequence" />
-      </mapping>
     </element>
     <element id="Patient.contact">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
