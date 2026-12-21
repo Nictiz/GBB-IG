@@ -43,6 +43,9 @@ msgstr "ContactPoint"
 msgid "Device"
 msgstr "Device"
 
+msgid "FunctioneelVermogen"
+msgstr "FunctionalAbility"
+
 msgid "Gezondheidstoestand"
 msgstr "Condition"
 

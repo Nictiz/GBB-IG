@@ -1,0 +1,450 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StructureDefinition xmlns="http://hl7.org/fhir">
+  <id value="nl-core-FunctionalAbility" />
+  <url value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-FunctionalAbility" />
+  <name value="NlcoreFunctionalAbility" />
+  <title value="nl core FunctionalAbility" />
+  <status value="draft" />
+  <publisher value="Nictiz" />
+  <contact>
+    <name value="Nictiz" />
+    <telecom>
+      <system value="url" />
+      <value value="https://www.nictiz.nl" />
+      <use value="work" />
+    </telecom>
+  </contact>
+  <purpose value="This profile is the FHIR implementation of the general building block [FunctionalAbility](http://ig.nictiz.nl/gbb/FunctionalAbility)." />
+  <copyright value="Copyright and related rights waived via CC0, https://creativecommons.org/publicdomain/zero/1.0/. This does not apply to information from third parties, for example a medical terminology system. The implementer alone is responsible for identifying and obtaining any necessary licenses or authorizations to utilize third party IP in connection with the specification or otherwise." />
+  <fhirVersion value="4.0.1" />
+  <mapping>
+    <identity value="requirements-FunctionalAbility" />
+    <uri value="http://ig.nictiz.nl/gbb/Requirements/FunctionalAbility" />
+    <name value="Information requirements for FunctionalAbility" />
+  </mapping>
+  <mapping>
+    <identity value="lm-FunctionalAbility" />
+    <uri value="http://ig.nictiz.nl/gbb/StructureDefinition/LogicalModelFunctionalAbility" />
+    <name value="Logical model for FunctionalAbility" />
+  </mapping>
+  <kind value="resource" />
+  <abstract value="false" />
+  <type value="Observation" />
+  <baseDefinition value="http://hl7.org/fhir/StructureDefinition/Observation" />
+  <derivation value="constraint" />
+  <differential>
+    <element id="Observation">
+      <path value="Observation" />
+      <short value="FunctionalAbility" />
+      <alias value="Functioneel vermogen" />
+    </element>
+    <element id="Observation.language">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHOULD:populate-if-known" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:no-error" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="Observation.language" />
+      <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalAbility" />
+        <map value="7" />
+        <comment value="Language" />
+      </mapping>
+    </element>
+    <element id="Observation.identifier">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHOULD:populate-if-known" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:no-error" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="Observation.identifier" />
+      <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalAbility" />
+        <map value="2" />
+        <comment value="Identificationcode" />
+      </mapping>
+    </element>
+    <element id="Observation.status">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:populate" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:handle" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="Observation.status" />
+      <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalAbility" />
+        <map value="5" />
+        <comment value="Status" />
+      </mapping>
+    </element>
+    <element id="Observation.code">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:populate" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:handle" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="Observation.code" />
+      <short value="Type of observation (code / type). [DISCLAIMER]: exacte waardelijsten zullen aangegeven worden onder het tabje &quot;Proeftuin&quot; &gt; &quot;terminologie tabel&quot;" />
+      <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalAbility" />
+        <map value="10" />
+        <comment value="Observation type" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-FunctionalAbility" />
+        <map value="32" />
+        <comment value="Type fysieke of mentale functie" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-FunctionalAbility" />
+        <map value="33" />
+        <comment value="Type fysieke of mentale functie - ICF" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-FunctionalAbility" />
+        <map value="34" />
+        <comment value="Type fysieke of mentale functie - SNOMED" />
+      </mapping>
+    </element>
+    <element id="Observation.subject">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:populate" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:handle" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="Observation.subject" />
+      <min value="1" />
+      <type>
+        <code value="Reference" />
+        <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Patient" />
+      </type>
+      <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalAbility" />
+        <map value="1" />
+        <comment value="Subject of care" />
+      </mapping>
+    </element>
+    <element id="Observation.effective[x]">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:populate" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:handle" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="Observation.effective[x]" />
+      <min value="1" />
+      <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalAbility" />
+        <map value="9" />
+        <comment value="Observation date" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-FunctionalAbility" />
+        <map value="35" />
+        <comment value="Evaluatiemoment van fysieke of mentale functie" />
+      </mapping>
+    </element>
+    <element id="Observation.issued">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHOULD:populate-if-known" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:no-error" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="Observation.issued" />
+      <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalAbility" />
+        <map value="4" />
+        <comment value="Issued date" />
+      </mapping>
+    </element>
+    <element id="Observation.performer">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHOULD:populate-if-known" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:no-error" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="Observation.performer" />
+      <type>
+        <code value="Reference" />
+        <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Practitioner" />
+        <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-PractitionerRole" />
+        <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Organization" />
+        <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Patient" />
+        <targetProfile value="http://hl7.org/fhir/StructureDefinition/CareTeam" />
+        <targetProfile value="http://hl7.org/fhir/StructureDefinition/RelatedPerson" />
+      </type>
+      <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalAbility" />
+        <map value="3" />
+        <comment value="Author" />
+      </mapping>
+    </element>
+    <element id="Observation.value[x]">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:populate" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:handle" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="Observation.value[x]" />
+      <slicing>
+        <discriminator>
+          <type value="type" />
+          <path value="$this" />
+        </discriminator>
+        <rules value="open" />
+      </slicing>
+      <min value="1" />
+      <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalAbility" />
+        <map value="17" />
+        <comment value="Result" />
+      </mapping>
+    </element>
+    <element id="Observation.value[x]:valueCodeableConcept">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHOULD:populate-if-known" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:no-error" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="Observation.value[x]" />
+      <sliceName value="valueCodeableConcept" />
+      <short value="Actual result. [DISCLAIMER]: exacte waardelijsten zullen aangegeven worden onder het tabje &quot;Proeftuin&quot; &gt; &quot;terminologie tabel&quot;" />
+      <type>
+        <code value="CodeableConcept" />
+      </type>
+      <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalAbility" />
+        <map value="23" />
+        <comment value="Result (code)" />
+      </mapping>
+      <mapping>
+        <identity value="lm-FunctionalAbility" />
+        <map value="37" />
+        <comment value="De mate van zelfstandig uitvoeren van fysieke of mentale functie" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-FunctionalAbility" />
+        <map value="38" />
+        <comment value="De mate van zelfstandig uitvoeren van fysieke of mentale functie -ICF" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-FunctionalAbility" />
+        <map value="39" />
+        <comment value="De mate van zelfstandig uitvoeren van fysieke of mentale functie - SNOMED" />
+      </mapping>
+    </element>
+    <element id="Observation.note">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHOULD:populate-if-known" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:no-error" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="Observation.note" />
+      <mustSupport value="true" />
+    </element>
+    <element id="Observation.note.text">
+      <path value="Observation.note.text" />
+      <mapping>
+        <identity value="requirements-FunctionalAbility" />
+        <map value="28" />
+        <comment value="Note" />
+      </mapping>
+    </element>
+    <element id="Observation.bodySite">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHOULD:populate-if-known" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:no-error" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="Observation.bodySite" />
+      <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalAbility" />
+        <map value="16" />
+        <comment value="Body location" />
+      </mapping>
+    </element>
+    <element id="Observation.bodySite.extension:bodyStructureReference">
+      <path value="Observation.bodySite.extension" />
+      <sliceName value="bodyStructureReference" />
+      <short value="Target anatomic location or structure. [DISCLAIMER]: SBB-BodyStructure is nog in ontwikkeling" />
+      <type>
+        <code value="Extension" />
+        <profile value="http://hl7.org/fhir/StructureDefinition/bodySite" />
+      </type>
+      <mustSupport value="false" />
+      <isModifier value="false" />
+    </element>
+    <element id="Observation.bodySite.extension:bodyStructureReference.value[x]">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHOULD:populate-if-known" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:no-error" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="Observation.bodySite.extension.value[x]" />
+      <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-FunctionalAbility" />
+        <map value="16" />
+        <comment value="Body location" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-FunctionalAbility" />
+        <map value="43" />
+        <comment value="Lichaamslocatie waarop functie betrekking heeft" />
+      </mapping>
+    </element>
+  </differential>
+</StructureDefinition>
