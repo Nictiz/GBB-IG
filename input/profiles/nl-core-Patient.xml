@@ -6,7 +6,7 @@
     <valueCanonical value="http://hl7.eu/fhir/base/StructureDefinition/patient-eu-core" />
   </extension>
   <url value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Patient" />
-  <name value="Nlc  orePatient" />
+  <name value="NlcorePatient" />
   <title value="nl core Patient" />
   <status value="draft" />
   <experimental value="false" />
@@ -368,8 +368,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Patient" />
-        <map value="Patient.patientIdentificationNumber" />
-        <comment value="patientIdentificationNumber" />
+        <map value="Patient.identifier" />
+        <comment value="identifier" />
       </mapping>
     </element>
     <element id="Patient.identifier:bsn">
@@ -396,11 +396,6 @@
         <system value="http://fhir.nl/fhir/NamingSystem/bsn" />
       </patternIdentifier>
       <mustSupport value="true" />
-      <mapping>
-        <identity value="requirements-Patient" />
-        <map value="2" />
-        <comment value="Patient identifier - BSN" />
-      </mapping>
     </element>
     <element id="Patient.name">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -434,8 +429,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Patient" />
-        <map value="Patient.nameInformation" />
-        <comment value="NameInformation" />
+        <map value="Patient.name" />
+        <comment value="Name" />
       </mapping>
     </element>
     <element id="Patient.telecom">
@@ -471,8 +466,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Patient" />
-        <map value="Patient.contactInformation" />
-        <comment value="ContactInformation" />
+        <map value="Patient.telecom" />
+        <comment value="Telecom" />
       </mapping>
     </element>
     <element id="Patient.gender">
@@ -537,8 +532,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Patient" />
-        <map value="Patient.dateOfBirth" />
-        <comment value="DateOfBirth" />
+        <map value="Patient.birthDate" />
+        <comment value="BirthDate" />
       </mapping>
     </element>
     <element id="Patient.deceased[x]">
@@ -571,7 +566,7 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="lm-Patient" />
-        <map value="Patient.deceased" />
+        <map value="Patient.deceased[x]" />
         <comment value="deceased" />
       </mapping>
     </element>
@@ -608,8 +603,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Patient" />
-        <map value="Patient.deceased[x]:deceasedBoolean" />
-        <comment value="deceased" />
+        <map value="Patient.deceased[x]:DeathIndicator" />
+        <comment value="DeathIndicator" />
       </mapping>
     </element>
     <element id="Patient.deceased[x]:deceasedDateTime">
@@ -645,8 +640,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Patient" />
-        <map value="Patient.deceased[x]:deceasedDateTime" />
-        <comment value="deceased" />
+        <map value="Patient.deceased[x]:DateOfDeath" />
+        <comment value="DateOfDeath" />
       </mapping>
     </element>
     <element id="Patient.address">
@@ -668,7 +663,6 @@
       </extension>
       <path value="Patient.address" />
       <definition value="Patient address separated in address parts; potentially a simple address string" />
-      <alias value="Adres" />
       <type>
         <code value="Address" />
         <profile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Address" />
@@ -714,7 +708,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Patient" />
-        <map value="Patient.MaritalStatus" />
+        <map value="Patient.maritalStatus" />
         <comment value="MaritalStatus" />
       </mapping>
     </element>
@@ -749,7 +743,7 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="lm-Patient" />
-        <map value="Patient.multipleBirth" />
+        <map value="Patient.multipleBirth[x]" />
         <comment value="multipleBirth" />
       </mapping>
     </element>
@@ -786,8 +780,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Patient" />
-        <map value="Patient.multipleBirth.boolean" />
-        <comment value="multipleBirthBoolean" />
+        <map value="Patient.multipleBirth[x]:multipleBirthIndicator" />
+        <comment value="multipleBirthIndicator" />
       </mapping>
     </element>
     <element id="Patient.multipleBirth[x]:multipleBirthInteger">
@@ -823,8 +817,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Patient" />
-        <map value="Patient.multipleBirth.integer" />
-        <comment value="multipleBirthInteger" />
+        <map value="Patient.multipleBirth[x]:multipleBirthSequence" />
+        <comment value="multipleBirthSequence" />
       </mapping>
     </element>
     <element id="Patient.contact">
@@ -856,8 +850,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Patient" />
-        <map value="Patient.Contactpersoon" />
-        <comment value="Contactpersoon" />
+        <map value="Patient.contact" />
+        <comment value="Contact" />
       </mapping>
     </element>
     <element id="Patient.contact.name">
@@ -887,7 +881,7 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="lm-Patient" />
-        <map value="Patient.Contactpersoon.name" />
+        <map value="Patient.contact.name" />
         <comment value="Contactpersoon.name" />
       </mapping>
     </element>
@@ -919,7 +913,7 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="lm-Patient" />
-        <map value="Patient.Contactpersoon.telecom" />
+        <map value="Patient.contact.telecom" />
         <comment value="Contactpersoon.telecom" />
       </mapping>
     </element>
@@ -942,7 +936,6 @@
       </extension>
       <path value="Patient.contact.address" />
       <definition value="Contact person address separated in address parts; potentially a simple address string." />
-      <alias value="Adres" />
       <type>
         <code value="Address" />
         <profile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Address" />
@@ -950,7 +943,7 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="lm-Patient" />
-        <map value="Patient.Contactpersoon.address" />
+        <map value="Patient.contact.address" />
         <comment value="Contactpersoon.address" />
       </mapping>
     </element>
@@ -982,7 +975,7 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="lm-Patient" />
-        <map value="Patient.Contactpersoon.organization" />
+        <map value="Patient.contact.organization" />
         <comment value="Contactpersoon.Organization" />
       </mapping>
     </element>
@@ -1021,8 +1014,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Patient" />
-        <map value="Patient.generalPractitioner" />
-        <comment value="General Practitioner" />
+        <map value="Patient.generalPractitioner[x]" />
+        <comment value="GeneralPractitioner" />
       </mapping>
     </element>
   </differential>
