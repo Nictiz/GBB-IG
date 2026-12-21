@@ -596,7 +596,6 @@
       <sliceName value="deceasedBoolean" />
       <short value="DeathIndicator" />
       <definition value="An indication stating whether the patient has died." />
-      <alias value="OverlijdensIndicator" />
       <type>
         <code value="boolean" />
       </type>
@@ -623,7 +622,6 @@
       <sliceName value="deceasedDateTime" />
       <short value="DateOfDeath" />
       <definition value="The date on which the patient died. A ‘vague’ date, such as only the year, is permitted." />
-      <alias value="DatumOverlijden" />
       <type>
         <code value="dateTime" />
       </type>
@@ -758,7 +756,6 @@
       <sliceName value="multipleBirthBoolean" />
       <short value="MultipleBirthIndicator" />
       <definition value="An indication stating whether the patient is of a multiple birth." />
-      <alias value="MeerlingIndicator" />
       <type>
         <code value="boolean" />
       </type>
@@ -785,7 +782,6 @@
       <sliceName value="multipleBirthInteger" />
       <short value="MultipleBirthSequence The birth number in the sequence of a multiple birth. The first birth is given value 1. The middle birth in a triplet birth would be given value 2 and the third birth would have value 3. If multiple birth order is filled then the MultipleIndicator can be assumed 'True' but is not communicated." />
       <definition value="MultipleBirthSequence" />
-      <alias value="Meerlingvolgorde" />
       <type>
         <code value="integer" />
       </type>
