@@ -453,8 +453,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Device" />
-        <map value="Device.deviceName.Name" />
-        <comment value="DeviceName.Name" />
+        <map value="Device.deviceName.name" />
+        <comment value="DeviceName.name" />
       </mapping>
     </element>
     <element id="Device.deviceName.type">
@@ -538,11 +538,11 @@
       <mustSupport value="true" />
       <binding>
         <extension url="http://hl7.org/fhir/StructureDefinition/elementdefinition-bindingName">
-          <valueString value="DeviceType"/>
+          <valueString value="DeviceType" />
         </extension>
-        <strength value="example"/>
-        <description value="Codes to identify medical devices."/>
-        <valueSet value="http://hl7.org/fhir/ValueSet/device-type|4.0.1"/>
+        <strength value="example" />
+        <description value="Codes to identify medical devices." />
+        <valueSet value="http://hl7.org/fhir/ValueSet/device-type|4.0.1" />
       </binding>
       <mapping>
         <identity value="requirements-Device" />
@@ -625,7 +625,7 @@
         <comment value="Version.value" />
       </mapping>
     </element>
-    <element id="Device.note.text">
+    <element id="Device.note">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
           <valueCode value="SHOULD:populate-if-known" />
@@ -642,7 +642,7 @@
           <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
         </extension>
       </extension>
-      <path value="Device.note.text" />
+      <path value="Device.note" />
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Device" />
