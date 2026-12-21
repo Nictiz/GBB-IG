@@ -879,7 +879,7 @@
         <comment value="Causative substance G-standaard Thesaurus122" />
       </mapping>
       <mapping>
-        <identity value="lm-AllergyIntolerance" />
+        <identity value="lm-Reaction" />
         <map value="Reaction.specificSubstance" />
         <comment value="Specific substance" />
       </mapping>
