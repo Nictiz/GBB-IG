@@ -74,7 +74,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.Use" />
+        <map value="Address.use" />
         <comment value="Adresgebruik" />
       </mapping>
     </element>
@@ -107,7 +107,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.Type" />
+        <map value="Address.type" />
         <comment value="Adressoort" />
       </mapping>
     </element>
@@ -140,7 +140,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.FullAddress" />
+        <map value="Address.fullAddress" />
         <comment value="VolledigAdres" />
       </mapping>
     </element>
@@ -170,7 +170,7 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.Line" />
+        <map value="Address.line" />
         <comment value="Adresregel" />
       </mapping>
     </element>
@@ -217,7 +217,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.StreetName" />
+        <map value="Address.streetName" />
         <comment value="Straatnaam" />
       </mapping>
     </element>
@@ -260,7 +260,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.HouseNumber" />
+        <map value="Address.houseNumber" />
         <comment value="Huisnummer" />
       </mapping>
     </element>
@@ -303,7 +303,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.BuildingNumberSuffix" />
+        <map value="Address.buildingNumberSuffix" />
         <comment value="HuisnummerToevoeging" />
       </mapping>
     </element>
@@ -346,7 +346,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.AdditionalLocator" />
+        <map value="Address.additionalLocator" />
         <comment value="AanduidingBijNummer" />
       </mapping>
     </element>
@@ -384,7 +384,7 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.AdditionalInformation" />
+        <map value="Address.additionalInformation" />
         <comment value="AdditioneleInformatie" />
       </mapping>
     </element>
@@ -428,7 +428,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.PostBox" />
+        <map value="Address.postBox" />
         <comment value="Postbus" />
       </mapping>
     </element>
@@ -461,7 +461,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.City" />
+        <map value="Address.city" />
         <comment value="Stad" />
       </mapping>
     </element>
@@ -494,7 +494,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.Municipality" />
+        <map value="Address.municipality" />
         <comment value="Gemeente" />
       </mapping>
     </element>
@@ -527,7 +527,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.PostalCode" />
+        <map value="Address.postalCode" />
         <comment value="Postcode" />
       </mapping>
     </element>
@@ -599,7 +599,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.Country" />
+        <map value="Address.country" />
         <comment value="Land" />
       </mapping>
     </element>
@@ -632,7 +632,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Address" />
-        <map value="Address.Period" />
+        <map value="Address.period" />
         <comment value="Periode" />
       </mapping>
     </element>
