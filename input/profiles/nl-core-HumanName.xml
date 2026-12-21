@@ -293,7 +293,7 @@
       </mapping>
       <mapping>
         <identity value="lm-HumanName" />
-        <map value="HumanName.family.LastName" />
+        <map value="HumanName.family.lastName" />
         <comment value="LastName" />
       </mapping>
     </element>
@@ -490,7 +490,7 @@
       </mapping>
       <mapping>
         <identity value="lm-HumanName" />
-        <map value="Patient.period" />
+        <map value="HumanName.period" />
         <comment value="Period" />
       </mapping>
     </element>
