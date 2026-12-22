@@ -92,7 +92,7 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Address" />
-        <map value="NL:ADDR19" />
+        <map value="19" />
         <comment value="Comments" />
       </mapping>
       <mapping>
@@ -754,7 +754,7 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Address" />
-        <map value="NL:ADDR17" />
+        <map value="17" />
         <comment value="Period" />
       </mapping>
       <mapping>
