@@ -180,7 +180,6 @@
     </element>
     <element id="Address.line.extension">
       <path value="Address.line.extension" />
-      <mustSupport value="false" />
     </element>
     <element id="Address.line.extension:streetName">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -205,7 +204,7 @@
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-streetName" />
       </type>
-      <mustSupport value="false" />
+      <mustSupport value="true" />
     </element>
     <element id="Address.line.extension:streetName.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -263,7 +262,7 @@
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-houseNumber" />
       </type>
-      <mustSupport value="false" />
+      <mustSupport value="true" />
     </element>
     <element id="Address.line.extension:houseNumber.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -321,7 +320,7 @@
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-buildingNumberSuffix" />
       </type>
-      <mustSupport value="false" />
+      <mustSupport value="true" />
     </element>
     <element id="Address.line.extension:buildingNumberSuffix.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -379,7 +378,7 @@
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-additionalLocator" />
       </type>
-      <mustSupport value="false" />
+      <mustSupport value="true" />
     </element>
     <element id="Address.line.extension:additionalLocator.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -603,9 +602,24 @@
       <short value="Country" />
       <definition value="Country in which the address is located." />
       <comment value="The FHIR datatype does not properly support coding the country using a CodeableConcept or Coding datatype. If the sender supports coded countries, it SHALL send the coded value using the ext-CodeSpecification extension under `Address.country.extension:countryCode`." />
-      <mustSupport value="false" />
     </element>
     <element id="Address.country.extension:countryCode">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHOULD:populate-if-known" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:no-error" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
       <path value="Address.country.extension" />
       <sliceName value="countryCode" />
       <max value="1" />
