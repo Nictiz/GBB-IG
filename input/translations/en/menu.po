@@ -67,6 +67,9 @@ msgstr ""
 msgid "Verrichting"
 msgstr "Procedure"
 
+msgid "Vlag"
+msgstr "Flag"
+
 msgid "Zorgverlener"
 msgstr "Practitioner"
 
