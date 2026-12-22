@@ -178,6 +178,7 @@
       <definition value="Naam van de organisatie. Indien een identificatienummer meegegeven wordt, moet de naam overeenkomen met de naam die bij het identificatienummer hoort." />
       <alias value="Naam" />
       <mustSupport value="true" />
+      <min value="1" />
       <mapping>
         <identity value="requirements-Organization" />
         <map value="8" />
