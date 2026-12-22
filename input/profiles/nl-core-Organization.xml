@@ -98,6 +98,13 @@
       <patternIdentifier>
         <system value="http://fhir.nl/fhir/NamingSystem/agb-z" />
       </patternIdentifier>
+    </element> 
+    <element id="Organization.identifier:uzovi">
+      <path value="Organization.identifier" />
+      <sliceName value="uzovi" />
+      <patternIdentifier>
+        <system value="http://fhir.nl/fhir/NamingSystem/uzovi" />
+      </patternIdentifier>
     </element>
     <element id="Organization.type">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
