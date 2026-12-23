@@ -131,6 +131,7 @@
         <code value="Extension"/>
         <profile value="http://hl7.org/fhir/StructureDefinition/condition-assertedDate"/>
       </type>
+      <mustSupport value="true"/>
       <mapping>
         <identity value="requirements-Condition" />
         <map value="51" />
