@@ -106,26 +106,6 @@
         <comment value="Identification code" />
       </mapping>
       <mapping>
-        <identity value="requirements-Practitioner" />
-        <map value="2" />
-        <comment value="UZI identification code" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Practitioner" />
-        <map value="3" />
-        <comment value="AGB identification code" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Practitioner" />
-        <map value="4" />
-        <comment value="BIG-ID identification code" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Practitioner" />
-        <map value="5" />
-        <comment value="Dezi identification code" />
-      </mapping>
-      <mapping>
         <identity value="lm-Practitioner" />
         <map value="Practitioner.identifier" />
         <comment value="Identifier" />
