@@ -41,7 +41,7 @@
     <element id="Procedure.language">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
-          <valueCode value="SHOULD:populate-if-known" />
+          <valueCode value="SHALL:populate" />
         </extension>
         <extension url="actor">
           <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
@@ -49,7 +49,7 @@
       </extension>
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
-          <valueCode value="SHALL:no-error" />
+          <valueCode value="SHALL:handle" />
         </extension>
         <extension url="actor">
           <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
@@ -66,7 +66,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.Language" />
+        <map value="Procedure.language" />
         <comment value="Language" />
       </mapping>
     </element>
@@ -132,7 +132,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.Method" />
+        <map value="Procedure.method" />
         <comment value="Method" />
       </mapping>
     </element>
@@ -144,7 +144,7 @@
         <profile value="http://hl7.org/fhir/5.0/StructureDefinition/extension-Procedure.recorded" />
       </type>
     </element>
-    <element id="Procedure.extension:extensionProcedureRecorded.value[x]">
+    <element id="Procedure.extension:recorded.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
           <valueCode value="SHOULD:populate-if-known" />
@@ -170,7 +170,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.Time" />
+        <map value="Procedure.time" />
         <comment value="DateAndTimeActionstepPerformed" />
       </mapping>
     </element>
@@ -200,7 +200,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.FeederAuditOriginatingSystemItemIds" />
+        <map value="Procedure.feederAuditOriginatingSystemItemIds" />
         <comment value="identifier" />
       </mapping>
     </element>
@@ -242,23 +242,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.IsmTransitionCurrentState" />
+        <map value="Procedure.ismTransitionCurrentState" />
         <comment value="ism transition currentState" />
-      </mapping>
-    </element>
-    <element id="Procedure.statusReason">
-      <path value="Procedure.statusReason" />
-      <short value="Reason" />
-      <mustSupport value="true" />
-      <mapping>
-        <identity value="requirements-Procedure" />
-        <map value="47" />
-        <comment value="Reason stopped/not performed" />
-      </mapping>
-      <mapping>
-        <identity value="lm-Procedure" />
-        <map value="Procedure.Reason" />
-        <comment value="Reason" />
       </mapping>
     </element>
     <element id="Procedure.category">
@@ -304,7 +289,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.ProcedureType" />
+        <map value="Procedure.procedureType" />
         <comment value="ProcedureType" />
       </mapping>
     </element>
@@ -382,7 +367,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.ProcedureName" />
+        <map value="Procedure.procedureName" />
         <comment value="ProcedureName" />
       </mapping>
     </element>
@@ -430,11 +415,27 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.Subject.Patient" />
+        <map value="Procedure.subject.patient" />
         <comment value="Subject.Patient" />
       </mapping>
     </element>
     <element id="Procedure.performed[x]">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:populate" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:handle" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
       <path value="Procedure.performed[x]" />
       <slicing>
         <discriminator>
@@ -489,7 +490,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.Time" />
+        <map value="Procedure.time" />
         <comment value="DateAndTimeActionstepPerformed" />
       </mapping>
     </element>
@@ -539,12 +540,12 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.StartDatetime" />
+        <map value="Procedure.startDatetime" />
         <comment value="StartDatetime" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.ScheduledDatetime" />
+        <map value="Procedure.scheduledDatetime" />
         <comment value="ScheduledDatetime" />
       </mapping>
     </element>
@@ -576,19 +577,19 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.EndDatetime" />
+        <map value="Procedure.endDatetime" />
         <comment value="EndDatetime" />
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.Time" />
+        <map value="Procedure.time" />
         <comment value="DateAndTimeActionstepPerformed" />
       </mapping>
     </element>
     <element id="Procedure.recorder">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
-          <valueCode value="SHOULD:populate-if-known" />
+          <valueCode value="SHALL:populate" />
         </extension>
         <extension url="actor">
           <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
@@ -596,7 +597,7 @@
       </extension>
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
-          <valueCode value="SHALL:no-error" />
+          <valueCode value="SHALL:handle" />
         </extension>
         <extension url="actor">
           <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
@@ -615,8 +616,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.Composer.Practitioner" />
-        <comment value="Composer.Practitioner" />
+        <map value="Procedure.composer[x]" />
+        <comment value="Composer" />
       </mapping>
       <mapping>
         <identity value="requirements-Procedure" />
@@ -660,7 +661,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.Provider" />
+        <map value="Procedure.provider[x]" />
         <comment value="Provider" />
       </mapping>
     </element>
@@ -709,18 +710,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.OtherParticipationsPerformer.Patient" />
-        <comment value="Performer.Patient" />
-      </mapping>
-      <mapping>
-        <identity value="lm-Procedure" />
-        <map value="Procedure.OtherParticipationsPerformer.Practitioner" />
-        <comment value="Performer.Practitioner" />
-      </mapping>
-      <mapping>
-        <identity value="lm-Procedure" />
-        <map value="Procedure.OtherParticipationsPerformer.PractitionerRole" />
-        <comment value="Performer.PractitionerRole" />
+        <map value="Procedure.otherParticipationsPerformer[x]" />
+        <comment value="OtherParticipationsPerformer" />
       </mapping>
     </element>
     <element id="Procedure.performer.onBehalfOf">
@@ -763,13 +754,8 @@
         <comment value="Location" />
       </mapping>
       <mapping>
-        <identity value="requirements-Procedure" />
-        <map value="40" />
-        <comment value="AdressAsLocation" />
-      </mapping>
-      <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.HealthcareFacility.Location" />
+        <map value="Procedure.healthcareFacility.location" />
         <comment value="Location" />
       </mapping>
     </element>
@@ -815,13 +801,8 @@
         <comment value="Reason" />
       </mapping>
       <mapping>
-        <identity value="requirements-Procedure" />
-        <map value="22" />
-        <comment value="Indication" />
-      </mapping>
-      <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.Indication" />
+        <map value="Procedure.indication" />
         <comment value="Indication" />
       </mapping>
     </element>
@@ -868,13 +849,8 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.IndicationReference.Condition" />
-        <comment value="IndicationReference.Condition" />
-      </mapping>
-      <mapping>
-        <identity value="lm-Procedure" />
-        <map value="Procedure.IndicationReference.Procedure" />
-        <comment value="IndicationReference.Procedure" />
+        <map value="Procedure.indicationReference[x]" />
+        <comment value="IndicationReference" />
       </mapping>
     </element>
     <element id="Procedure.bodySite">
@@ -890,17 +866,44 @@
       </constraint>
       <mustSupport value="false" />
     </element>
-    <element id="Procedure.bodySite.extension:bodyStructureReference">
-      <path value="Procedure.bodySite.extension" />
-      <sliceName value="bodyStructureReference" />
+    <element id="Procedure.bodySite.extension:bodySite.value[x]">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHOULD:populate-if-known" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:no-error" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="Procedure.bodySite.extension.value[x]" />
+      <short value="AnatomicalLocation" />
+      <alias value="AnatomischeLocatie" />
       <type>
-        <code value="Extension" />
-        <profile value="http://hl7.org/fhir/StructureDefinition/bodySite" />
+        <code value="Reference" />
+        <targetProfile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-BodyStructure" />
       </type>
-      <isModifier value="false" />
+      <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-Procedure" />
+        <map value="11" />
+        <comment value="BodySite" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Procedure" />
+        <map value="21" />
+        <comment value="ProcedureAnatomicalLocation" />
+      </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.ProcedureDetail.AnatomicalLocation" />
+        <map value="Procedure.procedureDetail.anatomicalLocation" />
         <comment value="AnatomicalLocation" />
       </mapping>
     </element>
@@ -966,7 +969,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.Outcome" />
+        <map value="Procedure.outcome" />
         <comment value="Outcome" />
       </mapping>
     </element>
@@ -1002,7 +1005,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.Complication" />
+        <map value="Procedure.complication" />
         <comment value="Complication" />
       </mapping>
     </element>
@@ -1042,7 +1045,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.Comment" />
+        <map value="Procedure.comment" />
         <comment value="Toelichting" />
       </mapping>
     </element>
@@ -1084,7 +1087,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.ProcedureDetail.FocalDevice.Device" />
+        <map value="Procedure.procedureDetail.medischHulpmiddelCLUSTER.focalDevice.device" />
         <comment value="FocalDevice" />
       </mapping>
     </element>
@@ -1123,7 +1126,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Procedure" />
-        <map value="Procedure.ProcedureDetail.DeviceUsed.Device" />
+        <map value="Procedure.procedureDetail.medischHulpmiddelCLUSTER.deviceUsed.device" />
         <comment value="DeviceUsed" />
       </mapping>
     </element>
