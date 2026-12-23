@@ -103,13 +103,13 @@
       <binding>
         <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
           <extension url="key">
-            <valueId value="477fdf7f-990d-4a31-bfdf-7f990dba317c" />
+            <valueId value="b1a32643-c5c4-4688-a326-43c5c4b688ab" />
           </extension>
           <extension url="purpose">
-            <valueCode value="current" />
+            <valueCode value="component" />
           </extension>
           <extension url="valueSet">
-            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.21" />
+            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.70" />
           </extension>
         </extension>
         <strength value="preferred" />
@@ -225,6 +225,15 @@
       <short value="CurrentState" />
       <alias value="VerrichtingStatus" />
       <mustSupport value="true" />
+      <binding>
+        <strength value="required" />
+        <description value="Use ConceptMap OpenEhrCurrentState_to_FhirProcedureStatus to translate terminology from the functional model to profile terminology in ValueSet EventStatus." />
+        <valueSet value="http://hl7.org/fhir/ValueSet/event-status|4.0.1">
+          <extension url="http://hl7.org/fhir/StructureDefinition/11179-permitted-value-conceptmap">
+            <valueCanonical value="http://ig.nictiz.nl/gbb/ConceptMap/openehr-currentstate-to-fhir-procedure-status" />
+          </extension>
+        </valueSet>
+      </binding>
       <mapping>
         <identity value="requirements-Procedure" />
         <map value="5" />
@@ -268,19 +277,8 @@
       <alias value="VerrichtingCategorie" />
       <mustSupport value="true" />
       <binding>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
-          <extension url="key">
-            <valueId value="25b8168f-28a8-45a7-b816-8f28a8d5a7d2" />
-          </extension>
-          <extension url="purpose">
-            <valueCode value="current" />
-          </extension>
-          <extension url="valueSet">
-            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.25" />
-          </extension>
-        </extension>
         <strength value="preferred" />
-        <valueSet value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.25" />
+        <valueSet value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.72" />
       </binding>
       <mapping>
         <identity value="requirements-Procedure" />
@@ -318,17 +316,83 @@
       <binding>
         <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
           <extension url="key">
-            <valueId value="0cee0758-4315-4e4a-ae07-584315ce4a9a" />
+            <valueId value="9e288b14-ac2b-48d3-a88b-14ac2bd8d308" />
           </extension>
           <extension url="purpose">
-            <valueCode value="current" />
+            <valueCode value="candidate" />
           </extension>
           <extension url="valueSet">
-            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.6" />
+            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.66" />
+          </extension>
+        </extension>
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
+          <extension url="key">
+            <valueId value="14f15159-1554-48bc-b151-591554b8bc0c" />
+          </extension>
+          <extension url="purpose">
+            <valueCode value="candidate" />
+          </extension>
+          <extension url="valueSet">
+            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.65" />
+          </extension>
+        </extension>
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
+          <extension url="key">
+            <valueId value="bbc6ce50-c60b-4b08-86ce-50c60b0b08ba" />
+          </extension>
+          <extension url="purpose">
+            <valueCode value="component" />
+          </extension>
+          <extension url="valueSet">
+            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.4" />
+          </extension>
+        </extension>
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
+          <extension url="key">
+            <valueId value="8a69644e-b94a-4713-a964-4eb94a971379" />
+          </extension>
+          <extension url="purpose">
+            <valueCode value="component" />
+          </extension>
+          <extension url="valueSet">
+            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.3" />
+          </extension>
+        </extension>
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
+          <extension url="key">
+            <valueId value="0bc16449-23a9-4e0f-8164-4923a98e0ffd" />
+          </extension>
+          <extension url="purpose">
+            <valueCode value="component" />
+          </extension>
+          <extension url="valueSet">
+            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.5" />
+          </extension>
+        </extension>
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
+          <extension url="key">
+            <valueId value="44fd896a-dbf3-4614-bd89-6adbf3361405" />
+          </extension>
+          <extension url="purpose">
+            <valueCode value="component" />
+          </extension>
+          <extension url="valueSet">
+            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.1" />
+          </extension>
+        </extension>
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
+          <extension url="key">
+            <valueId value="e27a2480-8e15-4675-ba24-808e15f6752a" />
+          </extension>
+          <extension url="purpose">
+            <valueCode value="candidate" />
+          </extension>
+          <extension url="valueSet">
+            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.2" />
           </extension>
         </extension>
         <strength value="preferred" />
-        <valueSet value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.7" />
+        <valueSet value="http://hl7.org/fhir/uv/ips/ValueSet/procedures-uv-ips" />
       </binding>
       <mapping>
         <identity value="requirements-Procedure" />
@@ -783,17 +847,28 @@
       <binding>
         <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
           <extension url="key">
-            <valueId value="d89219db-45ea-44eb-9219-db45eab4ebaf" />
+            <valueId value="1c1d51d5-2069-4882-9d51-d5206948828b" />
           </extension>
           <extension url="purpose">
-            <valueCode value="extensible" />
+            <valueCode value="preferred" />
           </extension>
           <extension url="valueSet">
-            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.19" />
+            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.10" />
           </extension>
         </extension>
-        <strength value="preferred" />
-        <valueSet value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.27" />
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
+          <extension url="key">
+            <valueId value="8fac76e2-295c-41b7-ac76-e2295cd1b739" />
+          </extension>
+          <extension url="purpose">
+            <valueCode value="preferred" />
+          </extension>
+          <extension url="valueSet">
+            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.9" />
+          </extension>
+        </extension>
+        <strength value="example" />
+        <valueSet value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.8" />
       </binding>
       <mapping>
         <identity value="requirements-Procedure" />
@@ -864,7 +939,10 @@
         <expression value="(coding.empty() and text.empty()) or extension('http://hl7.org/fhir/StructureDefinition/bodySite').empty()" />
         <source value="http://hl7.eu/fhir/base/StructureDefinition/procedure-eu-core" />
       </constraint>
-      <mustSupport value="false" />
+      <binding>
+        <strength value="preferred" />
+        <valueSet value="http://hl7.org/fhir/ValueSet/body-site" />
+      </binding>
     </element>
     <element id="Procedure.bodySite.extension:bodySite.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -995,8 +1073,19 @@
       <alias value="Complicatie" />
       <mustSupport value="true" />
       <binding>
-        <strength value="preferred" />
-        <valueSet value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.28" />
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
+          <extension url="key">
+            <valueId value="41ad5b31-0251-439a-ad5b-310251739a44" />
+          </extension>
+          <extension url="purpose">
+            <valueCode value="preferred" />
+          </extension>
+          <extension url="valueSet">
+            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.24" />
+          </extension>
+        </extension>
+        <strength value="example" />
+        <valueSet value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.23" />
       </binding>
       <mapping>
         <identity value="requirements-Procedure" />
