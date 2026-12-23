@@ -220,16 +220,6 @@
         <comment value="Practitioner specialty" />
       </mapping>
       <mapping>
-        <identity value="requirements-PractitionerRole" />
-        <map value="2" />
-        <comment value="Practitioner specialty AGB" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-PractitionerRole" />
-        <map value="3" />
-        <comment value="Practitioner specialty UZI" />
-      </mapping>
-      <mapping>
         <identity value="lm-PractitionerRole" />
         <map value="PractitionerRole.specialty" />
         <comment value="Specialty" />
