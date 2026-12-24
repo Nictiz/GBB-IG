@@ -59,12 +59,25 @@
           <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
         </extension>
       </extension>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
+        <extension url="purpose">
+          <valueCode value="required" />
+        </extension>
+        <extension url="valueSet">
+          <valueCanonical value="http://hl7.org/fhir/ValueSet/all-language" />
+        </extension>
+      </extension>
       <path value="Condition.language" />
       <short value="Language of the condition content" />
       <mustSupport value="true"/>
       <mapping>
         <identity value="requirements-Condition" />
         <map value="13" />
+        <comment value="Language" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-Condition" />
+        <map value="61" />
         <comment value="Language" />
       </mapping>
       <mapping>
