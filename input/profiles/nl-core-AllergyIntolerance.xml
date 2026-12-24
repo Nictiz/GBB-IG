@@ -371,6 +371,17 @@
             <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.153.11.38" />
           </extension>
         </extension>
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
+          <extension url="purpose">
+            <valueCode value="preferred" />
+          </extension>
+          <extension url="valueSet">
+            <valueCanonical value="http://hl7.org/fhir/uv/ips/ValueSet/whoatc-uv-ips" />
+          </extension>
+          <extension url="documentation">
+            <valueMarkdown value="Type of the substance/product, allergy or intolerance condition." />
+          </extension>
+        </extension>
         <strength value="preferred" />
         <description value="Type of the substance/product, allergy or intolerance condition or a code for absent/unknown allergy." />
         <valueSet value="http://hl7.org/fhir/uv/ips/ValueSet/allergies-intolerances-uv-ips" />
