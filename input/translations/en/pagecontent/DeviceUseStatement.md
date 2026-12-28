@@ -1,4 +1,4 @@
-{% include_relative DeviceUseStatement-Concept.md %}
+{% include_relative DeviceUseStatement-Concept-en.md %}
 
 ### Known issues
 
