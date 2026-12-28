@@ -379,7 +379,7 @@
       <binding>
         <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
           <extension url="key">
-            <valueId value="gbb-alertTypeCodelijst" />
+            <valueId value="a9881e09-0381-4dd1-881e-090381edd13b" />
           </extension>
           <extension url="purpose">
             <valueCode value="component" />
