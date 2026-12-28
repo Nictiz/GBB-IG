@@ -595,7 +595,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Flag" />
-        <map value="Flag.startDate" />
+        <map value="Flag.period.startDate" />
         <comment value="StartDate" />
       </mapping>
     </element>
@@ -625,7 +625,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Flag" />
-        <map value="Flag.endDate" />
+        <map value="Flag.period.endDate" />
         <comment value="EndDate" />
       </mapping>
     </element>
