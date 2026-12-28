@@ -2,7 +2,7 @@
   <id value="nl-core-Procedure" />
   <text>
     <status value="empty" /><div xmlns="http://www.w3.org/1999/xhtml">No narrative is provided for definitional resources. A human-readable rendering can be found in the implementation guide(s) where this resource is used.</div></text>
-  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-imposeProfile">
+  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-compliesWithProfile">
     <valueCanonical value="http://hl7.eu/fhir/base/StructureDefinition/procedure-eu-core" />
   </extension>
   <url value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Procedure" />
@@ -136,9 +136,9 @@
         <comment value="Method" />
       </mapping>
     </element>
-    <element id="Procedure.extension:extensionProcedureRecorded">
+    <element id="Procedure.extension:recorded">
       <path value="Procedure.extension" />
-      <sliceName value="extensionProcedureRecorded" />
+      <sliceName value="recorded" />
       <type>
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/5.0/StructureDefinition/extension-Procedure.recorded" />
@@ -508,6 +508,8 @@
         </discriminator>
         <rules value="open" />
       </slicing>
+      <min value="1" />
+      <mustSupport value="true" />
     </element>
     <element id="Procedure.performed[x]:performedDateTime">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -937,12 +939,24 @@
         <severity value="error" />
         <human value="Either a body site code or a reference to a BodyStructure resource SHALL be used, but not both." />
         <expression value="(coding.empty() and text.empty()) or extension('http://hl7.org/fhir/StructureDefinition/bodySite').empty()" />
-        <source value="http://hl7.eu/fhir/base/StructureDefinition/procedure-eu-core" />
       </constraint>
       <binding>
         <strength value="preferred" />
         <valueSet value="http://hl7.org/fhir/ValueSet/body-site" />
       </binding>
+      <mapping>
+        <identity value="requirements-Procedure" />
+        <map value="11" />
+        <comment value="BodySite" />
+      </mapping>
+    </element>
+    <element id="Procedure.bodySite.extension:bodySite">
+      <path value="Procedure.bodySite.extension" />
+      <sliceName value="bodySite" />
+      <type>
+        <code value="Extension" />
+        <profile value="http://hl7.org/fhir/StructureDefinition/bodySite" />
+      </type>
     </element>
     <element id="Procedure.bodySite.extension:bodySite.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -983,36 +997,6 @@
         <identity value="lm-Procedure" />
         <map value="Procedure.procedureDetail.anatomicalLocation" />
         <comment value="AnatomicalLocation" />
-      </mapping>
-    </element>
-    <element id="Procedure.bodySite.extension:bodyStructureReference.value[x]">
-      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
-        <extension url="code">
-          <valueCode value="SHOULD:populate-if-known" />
-        </extension>
-        <extension url="actor">
-          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
-        </extension>
-      </extension>
-      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
-        <extension url="code">
-          <valueCode value="SHALL:no-error" />
-        </extension>
-        <extension url="actor">
-          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
-        </extension>
-      </extension>
-      <path value="Procedure.bodySite.extension.value[x]" />
-      <mustSupport value="true" />
-      <mapping>
-        <identity value="requirements-Procedure" />
-        <map value="11" />
-        <comment value="BodySite" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Procedure" />
-        <map value="21" />
-        <comment value="ProcedureAnatomicalLocation" />
       </mapping>
     </element>
     <element id="Procedure.outcome">
