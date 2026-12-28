@@ -4,20 +4,23 @@
   <meta>
     <profile value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-Procedure" />
   </meta>
+  <language value="nl" />
   <text>
-    <status value="generated" />
-    <div xmlns="http://www.w3.org/1999/xhtml">
-      <p><b>Procedure</b> (status: completed)</p>
+    <status value="extensions" />
+    <div xmlns="http://www.w3.org/1999/xhtml" lang="nl" xml:lang="nl">
+      <p><b>Verrichting</b> (status: completed)</p>
       <ul>
         <li><b>Categorie</b>: chirurgische ingreep (SNOMED 387713003)</li>
         <li><b>Verrichting</b>: appendectomie (SNOMED 80146002)</li>
-        <li><b>Methode</b>: excisie - handeling (SNOMED 129304002)</li>
-        <li><b>Anatomische locatie</b>: appendix (SNOMED 66754008)</li>
-        <li><b>Subject</b>: Voorbeeldpati&#235;nt (nl-core-Patient-01)</li>
-        <li><b>Periode uitvoering</b>: 2024-09-12 09:15 &#8211; 10:05</li>
-        <li><b>Uitvoerder</b>: zorgverlener (PractitionerRole), namens Zorginstelling Voorbeeld</li>
-        <li><b>Locatie</b>: OK 3</li>
-        <li><b>Reden / indicatie</b>: appendicitis (SNOMED 74400008)</li>
+        <li><b>Methode</b>: excisie (SNOMED 129304002)</li>
+        <li><b>Anatomische locatie</b>: Appendix (nl-core-BodyStructure-01)</li>
+        <li><b>Patiënt</b>: Voorbeeldpatiënt (nl-core-Patient-01)</li>
+        <li><b>Periode uitvoering</b>: 2024-09-12 09:15 – 10:05</li>
+        <li><b>Vastgelegd op</b>: 2024-09-12 10:30</li>
+        <li><b>Vastgelegd door</b>: Dr. Voorbeeld, chirurg (nl-core-PractitionerRole-01)</li>
+        <li><b>Uitvoerder</b>: Dr. Voorbeeld, chirurg (nl-core-PractitionerRole-01), namens Zorginstelling Voorbeeld (nl-core-Organization-01)</li>
+        <li><b>Locatie</b>: OK 3 (nl-core-Location-01)</li>
+        <li><b>Indicatie</b>: appendicitis (SNOMED 74400008)</li>
         <li><b>Uitkomst</b>: geslaagd (SNOMED 385669000)</li>
         <li><b>Toelichting</b>: Ongecompliceerde laparoscopische appendectomie.</li>
       </ul>
@@ -28,9 +31,12 @@
       <coding>
         <system value="http://snomed.info/sct" />
         <code value="129304002" />
-        <display value="excisie - handeling" />
+        <display value="excisie" />
       </coding>
     </valueCodeableConcept>
+  </extension>
+  <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-Procedure.recorded">
+    <valueDateTime value="2024-09-12T10:30:00+02:00" />
   </extension>
   <status value="completed" />
   <category>
@@ -49,19 +55,23 @@
   </code>
   <subject>
     <reference value="Patient/nl-core-Patient-01" />
-    <display value="Voorbeeldpatient" />
+    <display value="Voorbeeldpatiënt" />
   </subject>
   <performedPeriod>
     <start value="2024-09-12T09:15:00+02:00" />
     <end value="2024-09-12T10:05:00+02:00" />
   </performedPeriod>
+  <recorder>
+    <reference value="PractitionerRole/nl-core-PractitionerRole-01" />
+    <display value="Dr. Voorbeeld, chirurg" />
+  </recorder>
   <performer>
     <actor>
-      <reference value="PractitionerRole/nl-core-HealthProfessional-PractitionerRole-01" />
+      <reference value="PractitionerRole/nl-core-PractitionerRole-01" />
       <display value="Dr. Voorbeeld, chirurg" />
     </actor>
     <onBehalfOf>
-      <reference value="Organization/nl-core-HealthcareProvider-Organization-02" />
+      <reference value="Organization/nl-core-Organization-01" />
       <display value="Zorginstelling Voorbeeld" />
     </onBehalfOf>
   </performer>
@@ -77,18 +87,20 @@
     </coding>
   </reasonCode>
   <bodySite>
-    <coding>
-      <system value="http://snomed.info/sct" />
-      <code value="66754008" />
-      <display value="appendix" />
-    </coding>
+    <extension url="http://hl7.org/fhir/StructureDefinition/bodySite">
+      <valueReference>
+        <reference value="BodyStructure/nl-core-BodyStructure-01" />
+        <display value="Appendix" />
+      </valueReference>
+    </extension>
   </bodySite>
   <outcome>
     <coding>
       <system value="http://snomed.info/sct" />
       <code value="385669000" />
-      <display value="geslaagd" />
+      <display value="Successful" />
     </coding>
+    <text value="geslaagd" />
   </outcome>
   <note>
     <text value="Ongecompliceerde laparoscopische appendectomie." />
