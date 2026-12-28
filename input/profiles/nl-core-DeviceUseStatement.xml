@@ -462,7 +462,7 @@
           <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
         </extension>
       </extension>
-      <path value="Condition.bodySite.extension" />
+      <path value="DeviceUseStatement.bodySite.extension" />
       <sliceName value="bodySite" />
       <type>
         <code value="Extension" />
@@ -470,7 +470,7 @@
       </type>
       <mustSupport value="true"/>
     </element>
-    <element id="Condition.bodySite.extension:bodySite.value[x]">
+    <element id="DeviceUseStatement.bodySite.extension:bodySite.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
           <valueCode value="SHOULD:populate-if-known" />
@@ -487,7 +487,7 @@
           <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
         </extension>
       </extension>
-      <path value="Condition.bodySite.extension.value[x]" />
+      <path value="DeviceUseStatement.bodySite.extension.value[x]" />
       <type>
         <code value="Reference" />
         <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/bodyStructure-eu-core" />
