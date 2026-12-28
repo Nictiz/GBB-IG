@@ -385,7 +385,7 @@
             <valueCode value="component" />
           </extension>
           <extension url="valueSet">
-            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.40.2.8.3.1" />
+            <valueCanonical value="http://decor.nictiz.nl/fhir/ValueSet/2.16.840.1.113883.2.4.3.11.60.40.2.8.3.1--20200901000000" />
           </extension>
         </extension>
         <strength value="preferred" />
@@ -434,7 +434,7 @@
             <valueCode value="component" />
           </extension>
           <extension url="valueSet">
-            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.66.11.118" />
+            <valueCanonical value="http://decor.nictiz.nl/fhir/ValueSet/2.16.840.1.113883.2.4.3.11.60.66.11.118--20150827000000" />
           </extension>
         </extension>
         <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
@@ -445,7 +445,7 @@
             <valueCode value="component" />
           </extension>
           <extension url="valueSet">
-            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.40.2.9.14.1" />
+            <valueCanonical value="http://decor.nictiz.nl/fhir/ValueSet/2.16.840.1.113883.2.4.3.11.60.40.2.9.14.1--20200901000000" />
           </extension>
         </extension>
         <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
@@ -456,7 +456,7 @@
             <valueCode value="current" />
           </extension>
           <extension url="valueSet">
-            <valueCanonical value="http://ig.nictiz.nl/gbb/ValueSet/2.16.840.1.113883.2.4.3.11.60.40.2.8.3.2" />
+            <valueCanonical value="http://decor.nictiz.nl/fhir/ValueSet/2.16.840.1.113883.2.4.3.11.60.40.2.8.3.2--20200901000000" />
           </extension>
         </extension>
         <strength value="preferred" />
