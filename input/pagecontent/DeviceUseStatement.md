@@ -1,3 +1,4 @@
+{% include_relative DeviceUseStatement-Concept.md %}
 
 ### Bekende problemen
 

@@ -1,14 +1,14 @@
 <StructureDefinition xmlns="http://hl7.org/fhir">
-  <id value="nl-core-DeviceUse" />
+  <id value="nl-core-DeviceUseStatement" />
   <text>
     <status value="empty" />
     <div xmlns="http://www.w3.org/1999/xhtml">
       No narrative is provided for definitional resources. A human-readable rendering can be found in the implementation guide(s) where this resource is used.
     </div>
   </text>
-  <url value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-DeviceUse" />
-  <name value="NlcoreDeviceUse" />
-  <title value="nl core DeviceUse" />
+  <url value="http://ig.nictiz.nl/gbb/StructureDefinition/nl-core-DeviceUseStatement" />
+  <name value="NlcoreDeviceUseStatement" />
+  <title value="nl core DeviceUseStatement" />
   <status value="draft" />
   <publisher value="Nictiz" />
   <contact>
@@ -19,18 +19,18 @@
       <use value="work" />
     </telecom>
   </contact>
-  <description value="FHIR R4 profile for the generic building block DeviceUse." />
-  <purpose value="This profile is the FHIR implementation of the general building block [DeviceUse](https://build.fhir.org/ig/Nictiz/GBB-IG/branches/_generated_DeviceUse/en/)." />
+  <description value="FHIR R4 profile for the generic building block DeviceUseStatement." />
+  <purpose value="This profile is the FHIR implementation of the general building block [DeviceUseStatement](https://build.fhir.org/ig/Nictiz/GBB-IG/branches/_generated_DeviceUseStatement/en/)." />
   <copyright value="Copyright and related rights waived via CC0, https://creativecommons.org/publicdomain/zero/1.0/. This does not apply to information from third parties, for example a medical terminology system. The implementer alone is responsible for identifying and obtaining any necessary licenses or authorizations to utilize third party IP in connection with the specification or otherwise." />
   <fhirVersion value="4.0.1" />
   <mapping>
     <identity value="requirements-DeviceUse" />
-    <uri value="http://ig.nictiz.nl/gbb/Requirements/DeviceUse" />
-    <name value="Information requirements for DeviceUse" />
+    <uri value="http://ig.nictiz.nl/gbb/Requirements/DeviceUseStatement" />
+    <name value="Information requirements for DeviceUseStatement" />
   </mapping>
   <mapping>
     <identity value="lm-DeviceUse" />
-    <uri value="http://ig.nictiz.nl/gbb/StructureDefinition/LogicalModelDeviceUse" />
+    <uri value="http://ig.nictiz.nl/gbb/StructureDefinition/LogicalModelDeviceUseStatement" />
     <name value="Logical model for DeviceUse" />
   </mapping>
   <kind value="resource" />
