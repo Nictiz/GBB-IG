@@ -71,7 +71,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Flag" />
-        <map value="Flag.Language" />
+        <map value="Flag.language" />
         <comment value="Language" />
       </mapping>
     </element>
@@ -172,7 +172,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Flag" />
-        <map value="Flag.Detail[x]" />
+        <map value="Flag.detail[x]" />
         <comment value="Detail[x]" />
       </mapping>
     </element>
@@ -210,7 +210,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Flag" />
-        <map value="Flag.Priority" />
+        <map value="Flag.priority" />
         <comment value="Priority" />
       </mapping>
     </element>
@@ -257,7 +257,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Flag" />
-        <map value="Flag.Text" />
+        <map value="Flag.text" />
         <comment value="Text" />
       </mapping>
     </element>
@@ -292,7 +292,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Flag" />
-        <map value="Flag.Identifier" />
+        <map value="Flag.identifier" />
         <comment value="Identifier" />
       </mapping>
     </element>
@@ -322,7 +322,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Flag" />
-        <map value="Flag.Status" />
+        <map value="Flag.status" />
         <comment value="Status" />
       </mapping>
     </element>
@@ -371,7 +371,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Flag" />
-        <map value="Flag.Category" />
+        <map value="Flag.category" />
         <comment value="Category" />
       </mapping>
     </element>
@@ -487,7 +487,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Flag" />
-        <map value="Flag.Code" />
+        <map value="Flag.code" />
         <comment value="Code" />
       </mapping>
     </element>
@@ -535,7 +535,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Flag" />
-        <map value="Flag.Subject[x]" />
+        <map value="Flag.subject[x]" />
         <comment value="Subject[x]" />
       </mapping>
     </element>
@@ -565,7 +565,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Flag" />
-        <map value="Flag.Period" />
+        <map value="Flag.period" />
         <comment value="Period" />
       </mapping>
     </element>
@@ -595,7 +595,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Flag" />
-        <map value="Flag.StartDate" />
+        <map value="Flag.startDate" />
         <comment value="StartDate" />
       </mapping>
     </element>
@@ -625,7 +625,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Flag" />
-        <map value="Flag.EndDate" />
+        <map value="Flag.endDate" />
         <comment value="EndDate" />
       </mapping>
     </element>
@@ -678,7 +678,7 @@
       </mapping>
       <mapping>
         <identity value="lm-Flag" />
-        <map value="Flag.Author[x]" />
+        <map value="Flag.author[x]" />
         <comment value="Author[x]" />
       </mapping>
     </element>
