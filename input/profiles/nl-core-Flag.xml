@@ -112,15 +112,6 @@
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/flag-detail" />
       </type>
-      <constraint>
-        <key value="ele-1"/>
-        <severity value="error"/>
-        <human value="All FHIR elements must have a @value or children"/>
-        <expression
-                    value="hasValue() or (children().count() &gt; id.count())"/>
-        <xpath value="@value|f:*|h:div"/>
-        <source value="http://hl7.org/fhir/StructureDefinition/Element"/>
-      </constraint>
       <mustSupport value="true" />
       <mapping>
         <identity value="lm-Flag" />
@@ -216,15 +207,6 @@
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/flag-priority" />
       </type>
-      <constraint>
-        <key value="ele-1"/>
-        <severity value="error"/>
-        <human value="All FHIR elements must have a @value or children"/>
-        <expression
-                    value="hasValue() or (children().count() &gt; id.count())"/>
-        <xpath value="@value|f:*|h:div"/>
-        <source value="http://hl7.org/fhir/StructureDefinition/Element"/>
-      </constraint>
       <mustSupport value="true" />
       <binding>
         <strength value="preferred" />
@@ -264,15 +246,6 @@
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/note" />
       </type>
-      <constraint>
-        <key value="ele-1"/>
-        <severity value="error"/>
-        <human value="All FHIR elements must have a @value or children"/>
-        <expression
-                    value="hasValue() or (children().count() &gt; id.count())"/>
-        <xpath value="@value|f:*|h:div"/>
-        <source value="http://hl7.org/fhir/StructureDefinition/Element"/>
-      </constraint>
       <mustSupport value="true" />
       <mapping>
         <identity value="lm-Flag" />
