@@ -207,6 +207,7 @@
       <mustSupport value="true" />
       <binding>
         <strength value="preferred" />
+        <valueSet value="http://hl7.org/fhir/ValueSet/flag-priority" />
       </binding>
       <mapping>
         <identity value="requirements-Flag" />
