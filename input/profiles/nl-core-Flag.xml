@@ -110,6 +110,11 @@
         <profile value="http://hl7.org/fhir/StructureDefinition/flag-detail" />
       </type>
       <mustSupport value="true" />
+      <mapping>
+        <identity value="lm-Flag" />
+        <map value="Flag.detail[x]" />
+        <comment value="Detail[x]" />
+      </mapping>
     </element>
     <element id="Flag.extension:flagDetailExt.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -170,11 +175,6 @@
         <map value="43" />
         <comment value="MedicationContraindicationRelationship" />
       </mapping>
-      <mapping>
-        <identity value="lm-Flag" />
-        <map value="Flag.detail[x]" />
-        <comment value="Detail[x]" />
-      </mapping>
     </element>
     <element id="Flag.extension:flagPriorityExt">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -221,6 +221,11 @@
         <code value="Extension" />
         <profile value="http://hl7.org/fhir/StructureDefinition/note" />
       </type>
+      <mapping>
+        <identity value="lm-Flag" />
+        <map value="Flag.text" />
+        <comment value="Text" />
+      </mapping>
     </element>
     <element id="Flag.extension:note.url">
       <path value="Flag.extension.url" />
@@ -254,11 +259,6 @@
         <identity value="requirements-Flag" />
         <map value="36" />
         <comment value="Note" />
-      </mapping>
-      <mapping>
-        <identity value="lm-Flag" />
-        <map value="Flag.text" />
-        <comment value="Text" />
       </mapping>
     </element>
     <element id="Flag.identifier">
