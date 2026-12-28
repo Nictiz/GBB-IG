@@ -63,19 +63,17 @@
       <short value="Language of the condition content" />
       <mustSupport value="true"/>
       <binding>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
-          <extension url="key">
-            <valueId value="gbb-allergyIntoleranceStatus" />
-          </extension>
-          <extension url="purpose">
-            <valueCode value="required" />
-          </extension>
-          <extension url="valueSet">
-            <valueCanonical value="http://hl7.org/fhir/ValueSet/all-language" />
-          </extension>
+        <extension
+                   url="http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet">
+          <valueCanonical value="http://hl7.org/fhir/ValueSet/all-languages"/>
         </extension>
-        <strength value="preferred" />
-        <valueSet value="http://hl7.org/fhir/ValueSet/languages" />
+        <extension
+                   url="http://hl7.org/fhir/StructureDefinition/elementdefinition-bindingName">
+          <valueString value="Language"/>
+        </extension>
+        <strength value="preferred"/>
+        <description value="A human language."/>
+        <valueSet value="http://hl7.org/fhir/ValueSet/languages|4.0.1"/>
       </binding>
       <mapping>
         <identity value="requirements-Condition" />
