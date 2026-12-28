@@ -428,7 +428,7 @@
       <binding>
         <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
           <extension url="key">
-            <valueId value="gbb-G-StandaardThesaurus40Contra-indicatieaard" />
+            <valueId value="a4bbcb4f-8fcc-47e4-bbcb-4f8fccc7e461" />
           </extension>
           <extension url="purpose">
             <valueCode value="component" />
@@ -439,7 +439,7 @@
         </extension>
         <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
           <extension url="key">
-            <valueId value="gbb-medicatieContraIndicatieNaamCodelijst" />
+            <valueId value="930350e6-6e52-47d3-8350-e66e52c7d3c1" />
           </extension>
           <extension url="purpose">
             <valueCode value="component" />
@@ -450,7 +450,7 @@
         </extension>
         <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
           <extension url="key">
-            <valueId value="gbb-alertNaamCodelijst" />
+            <valueId value="a3b04c15-c7c4-441c-b04c-15c7c4041c5d" />
           </extension>
           <extension url="purpose">
             <valueCode value="current" />
