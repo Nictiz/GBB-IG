@@ -59,22 +59,24 @@
           <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
         </extension>
       </extension>
+      <path value="Condition.language" />
+      <short value="Language of the condition content" />
+      <mustSupport value="true"/>
       <binding>
         <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
           <extension url="key">
             <valueId value="gbb-allergyIntoleranceStatus" />
           </extension>
           <extension url="purpose">
-            <valueCode value="maximum" />
+            <valueCode value="required" />
           </extension>
           <extension url="valueSet">
             <valueCanonical value="http://hl7.org/fhir/ValueSet/all-language" />
           </extension>
         </extension>
+        <strength value="preferred" />
+        <valueSet value="http://hl7.org/fhir/ValueSet/languages" />
       </binding>
-      <path value="Condition.language" />
-      <short value="Language of the condition content" />
-      <mustSupport value="true"/>
       <mapping>
         <identity value="requirements-Condition" />
         <map value="13" />
