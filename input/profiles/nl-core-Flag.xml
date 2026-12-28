@@ -220,23 +220,6 @@
       </mapping>
     </element>
     <element id="Flag.extension:note">
-      <path value="Flag.extension" />
-      <sliceName value="note" />
-      <type>
-        <code value="Extension" />
-        <profile value="http://hl7.org/fhir/StructureDefinition/note" />
-      </type>
-      <mapping>
-        <identity value="lm-Flag" />
-        <map value="Flag.text" />
-        <comment value="Text" />
-      </mapping>
-    </element>
-    <element id="Flag.extension:note.url">
-      <path value="Flag.extension.url" />
-      <fixedUri value="http://hl7.org/fhir/StructureDefinition/note" />
-    </element>
-    <element id="Flag.extension:note.value[x].text">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
           <valueCode value="SHOULD:populate-if-known" />
@@ -253,6 +236,39 @@
           <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
         </extension>
       </extension>
+      <path value="Flag.extension" />
+      <sliceName value="note" />
+      <type>
+        <code value="Extension" />
+        <profile value="http://hl7.org/fhir/StructureDefinition/note" />
+      </type>
+      <mapping>
+        <identity value="lm-Flag" />
+        <map value="Flag.note" />
+        <comment value="Note" />
+      </mapping>
+    </element>
+    <element id="Flag.extension:note.url">
+      <path value="Flag.extension.url" />
+      <fixedUri value="http://hl7.org/fhir/StructureDefinition/note" />
+    </element>
+    <element id="Flag.extension:note.value[x].text">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:populate" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:handle" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
       <path value="Flag.extension.value[x].text" />
       <mustSupport value="true" />
       <mapping>
@@ -264,6 +280,11 @@
         <identity value="requirements-Flag" />
         <map value="36" />
         <comment value="Note" />
+      </mapping>
+      <mapping>
+        <identity value="lm-Flag" />
+        <map value="Flag.note.text" />
+        <comment value="Note.Text" />
       </mapping>
     </element>
     <element id="Flag.identifier">
