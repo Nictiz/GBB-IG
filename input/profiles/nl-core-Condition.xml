@@ -61,7 +61,7 @@
       </extension>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
         <extension url="purpose">
-          <valueCode value="required" />
+          <valueCode value="maximum" />
         </extension>
         <extension url="valueSet">
           <valueCanonical value="http://hl7.org/fhir/ValueSet/all-language" />
