@@ -24,14 +24,14 @@
   <copyright value="Copyright and related rights waived via CC0, https://creativecommons.org/publicdomain/zero/1.0/. This does not apply to information from third parties, for example a medical terminology system. The implementer alone is responsible for identifying and obtaining any necessary licenses or authorizations to utilize third party IP in connection with the specification or otherwise." />
   <fhirVersion value="4.0.1" />
   <mapping>
-    <identity value="requirements-DeviceUse" />
+    <identity value="requirements-DeviceUseStatement" />
     <uri value="http://ig.nictiz.nl/gbb/Requirements/DeviceUseStatement" />
     <name value="Information requirements for DeviceUseStatement" />
   </mapping>
   <mapping>
-    <identity value="lm-DeviceUse" />
+    <identity value="lm-DeviceUseStatement" />
     <uri value="http://ig.nictiz.nl/gbb/StructureDefinition/LogicalModelDeviceUseStatement" />
-    <name value="Logical model for DeviceUse" />
+    <name value="Logical model for DeviceUseStatement" />
   </mapping>
   <kind value="resource" />
   <abstract value="false" />
@@ -59,14 +59,14 @@
       <path value="DeviceUseStatement.language" />
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-DeviceUse" />
-        <map value="DEVICEUSE-08" />
-        <comment value="FHIR element mapped to information requirement DEVICEUSE-08." />
+        <identity value="requirements-DeviceUseStatement" />
+        <map value="12" />
+        <comment value="Language" />
       </mapping>
       <mapping>
-        <identity value="lm-DeviceUse" />
+        <identity value="lm-DeviceUseStatement" />
         <map value="DeviceUseStatement.language" />
-        <comment value="Mapping to logical model element DeviceUseStatement.language." />
+        <comment value="Language" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.identifier">
@@ -89,14 +89,14 @@
       <path value="DeviceUseStatement.identifier" />
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-DeviceUse" />
-        <map value="DEVICEUSE-04" />
-        <comment value="Mapping to information requirement DEVICEUSE-04." />
+        <identity value="requirements-DeviceUseStatement" />
+        <map value="8" />
+        <comment value="IdentificationNumber" />
       </mapping>
       <mapping>
-        <identity value="lm-DeviceUse" />
+        <identity value="lm-DeviceUseStatement" />
         <map value="DeviceUseStatement.identifier" />
-        <comment value="Mapping to logical model element DeviceUseStatement.identifier" />
+        <comment value="Identifier" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.status">
@@ -119,14 +119,14 @@
       <path value="DeviceUseStatement.status" />
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-DeviceUse" />
-        <map value="DEVICEUSE-01" />
-        <comment value="Mapping to information requirement DEVICEUSE-01." />
+        <identity value="requirements-DeviceUseStatement" />
+        <map value="1" />
+        <comment value="Status" />
       </mapping>
       <mapping>
-        <identity value="lm-DeviceUse" />
+        <identity value="lm-DeviceUseStatement" />
         <map value="DeviceUseStatement.status" />
-        <comment value="Mapping to logical model element DeviceUseStatement.status" />
+        <comment value="Status" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.subject">
@@ -154,17 +154,27 @@
       </type>
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-DeviceUse" />
-        <map value="DEVICEUSE-02" />
-        <comment value="Mapping to information requirement DEVICEUSE-02." />
+        <identity value="requirements-DeviceUseStatement" />
+        <map value="2" />
+        <comment value="Patient" />
       </mapping>
       <mapping>
-        <identity value="lm-DeviceUse" />
+        <identity value="lm-DeviceUseStatement" />
         <map value="DeviceUseStatement.subject" />
-        <comment value="Mapping to logical model element DeviceUseStatement.subject" />
+        <comment value="Subject" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.timing[x]">
+      <path value="DeviceUseStatement.timing[x]" />
+      <slicing>
+        <discriminator>
+          <type value="type" />
+          <path value="$this" />
+        </discriminator>
+        <rules value="open" />
+      </slicing>
+    </element>
+    <element id="DeviceUseStatement.timing[x]:timingPeriod">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
         <extension url="code">
           <valueCode value="SHOULD:populate-if-known" />
@@ -182,29 +192,85 @@
         </extension>
       </extension>
       <path value="DeviceUseStatement.timing[x]" />
+      <sliceName value="timingPeriod" />
       <type>
         <code value="Period" />
       </type>
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-DeviceUse" />
-        <map value="DEVICEUSE-09" />
-        <comment value="Mapping to information requirement DEVICEUSE-09." />
+        <identity value="requirements-DeviceUseStatement" />
+        <map value="13" />
+        <comment value="Period" />
       </mapping>
       <mapping>
-        <identity value="requirements-DeviceUse" />
-        <map value="DEVICEUSE-09.01" />
-        <comment value="Mapping to information requirement DEVICEUSE-09.01." />
+        <identity value="lm-DeviceUseStatement" />
+        <map value="DeviceUseStatement.timingPeriod" />
+        <comment value="TimingPeriod" />
+      </mapping>
+    </element>
+    <element id="DeviceUseStatement.timing[x]:timingPeriod.start">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHOULD:populate-if-known" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:no-error" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="DeviceUseStatement.timing[x].start" />
+      <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-DeviceUseStatement" />
+        <map value="14" />
+        <comment value="Start date of the period" />
       </mapping>
       <mapping>
-        <identity value="requirements-DeviceUse" />
-        <map value="DEVICEUSE-09.02" />
-        <comment value="Mapping to information requirement DEVICEUSE-09.02." />
+        <identity value="requirements-DeviceUseStatement" />
+        <map value="16" />
+        <comment value="Start date" />
       </mapping>
       <mapping>
-        <identity value="lm-DeviceUse" />
-        <map value="DeviceUseStatement.timing[x]" />
-        <comment value="Mapping to logical model element DeviceUseStatement.timing[x]" />
+        <identity value="lm-DeviceUseStatement" />
+        <map value="DeviceUseStatement.timingPeriod.startDateTime" />
+        <comment value="TimingPeriod.startDateTime" />
+      </mapping>
+    </element>
+    <element id="DeviceUseStatement.timing[x]:timingPeriod.end">
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHOULD:populate-if-known" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ExchangingSystem" />
+        </extension>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
+        <extension url="code">
+          <valueCode value="SHALL:no-error" />
+        </extension>
+        <extension url="actor">
+          <valueCanonical value="http://ig.nictiz.nl/gbb/ActorDefinition/ConsumingSystem" />
+        </extension>
+      </extension>
+      <path value="DeviceUseStatement.timing[x].end" />
+      <mustSupport value="true" />
+      <mapping>
+        <identity value="requirements-DeviceUseStatement" />
+        <map value="15" />
+        <comment value="End date of the period" />
+      </mapping>
+      <mapping>
+        <identity value="lm-DeviceUseStatement" />
+        <map value="DeviceUseStatement.timingPeriod.endDateTime" />
+        <comment value="TimingPeriod.endDateTime" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.recordedOn">
@@ -227,14 +293,14 @@
       <path value="DeviceUseStatement.recordedOn" />
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-DeviceUse" />
-        <map value="DEVICEUSE-06" />
-        <comment value="Mapping to information requirement DEVICEUSE-06." />
+        <identity value="requirements-DeviceUseStatement" />
+        <map value="10" />
+        <comment value="RegistrationDateTime" />
       </mapping>
       <mapping>
-        <identity value="lm-DeviceUse" />
+        <identity value="lm-DeviceUseStatement" />
         <map value="DeviceUseStatement.recordedOn" />
-        <comment value="Mapping to logical model element DeviceUseStatement.recordedOn" />
+        <comment value="RecordedOn" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.source">
@@ -264,14 +330,19 @@
       </type>
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-DeviceUse" />
-        <map value="DEVICEUSE-07" />
-        <comment value="Mapping to information requirement DEVICEUSE-07." />
+        <identity value="requirements-DeviceUseStatement" />
+        <map value="9" />
+        <comment value="Author" />
       </mapping>
       <mapping>
-        <identity value="lm-DeviceUse" />
+        <identity value="requirements-DeviceUseStatement" />
+        <map value="11" />
+        <comment value="Source" />
+      </mapping>
+      <mapping>
+        <identity value="lm-DeviceUseStatement" />
         <map value="DeviceUseStatement.source[x]" />
-        <comment value="Mapping to logical model element DeviceUseStatement.source[x]" />
+        <comment value="Source[x]" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.device">
@@ -298,29 +369,19 @@
       </type>
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-DeviceUse" />
-        <map value="DEVICEUSE-03.01" />
-        <comment value="Mapping to information requirement DEVICEUSE-03.01." />
+        <identity value="requirements-DeviceUseStatement" />
+        <map value="3" />
+        <comment value="Device" />
       </mapping>
       <mapping>
-        <identity value="requirements-DeviceUse" />
-        <map value="DEVICEUSE-03.02" />
-        <comment value="Mapping to information requirement DEVICEUSE-03.02." />
+        <identity value="requirements-DeviceUseStatement" />
+        <map value="4" />
+        <comment value="Device" />
       </mapping>
       <mapping>
-        <identity value="requirements-DeviceUse" />
-        <map value="DEVICEUSE-03.03" />
-        <comment value="Mapping to information requirement DEVICEUSE-03.03." />
-      </mapping>
-      <mapping>
-        <identity value="requirements-DeviceUse" />
-        <map value="DEVICEUSE-03.04" />
-        <comment value="Mapping to information requirement DEVICEUSE-03.04." />
-      </mapping>
-      <mapping>
-        <identity value="lm-DeviceUse" />
+        <identity value="lm-DeviceUseStatement" />
         <map value="DeviceUseStatement.device" />
-        <comment value="Mapping to logical model element DeviceUseStatement.device" />
+        <comment value="Device" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.reasonCode">
@@ -343,14 +404,14 @@
       <path value="DeviceUseStatement.reasonCode" />
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-DeviceUse" />
-        <map value="DEVICEUSE-11" />
-        <comment value="Mapping to information requirement DEVICEUSE-11." />
+        <identity value="requirements-DeviceUseStatement" />
+        <map value="20" />
+        <comment value="ReasonForUse" />
       </mapping>
       <mapping>
-        <identity value="lm-DeviceUse" />
+        <identity value="lm-DeviceUseStatement" />
         <map value="DeviceUseStatement.reasonCode" />
-        <comment value="Mapping to logical model element DeviceUseStatement.reasonCode" />
+        <comment value="ReasonCode" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.reasonReference">
@@ -380,24 +441,14 @@
       </type>
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-DeviceUse" />
-        <map value="DEVICEUSE-11.01" />
-        <comment value="Traceability only: DEVICEUSE-11.01 requires a Procedure reference, which is not supported by DeviceUseStatement.reasonReference in FHIR R4. This requirement is not fully implemented." />
+        <identity value="requirements-DeviceUseStatement" />
+        <map value="21" />
+        <comment value="JustificationForUse" />
       </mapping>
       <mapping>
-        <identity value="requirements-DeviceUse" />
-        <map value="DEVICEUSE-11.02" />
-        <comment value="Mapping to information requirement DEVICEUSE-11.02." />
-      </mapping>
-      <mapping>
-        <identity value="requirements-DeviceUse" />
-        <map value="DEVICEUSE-11.03" />
-        <comment value="Mapping to information requirement DEVICEUSE-11.03." />
-      </mapping>
-      <mapping>
-        <identity value="lm-DeviceUse" />
+        <identity value="lm-DeviceUseStatement" />
         <map value="DeviceUseStatement.reasonReference[x]" />
-        <comment value="Mapping to logical model element DeviceUseStatement.reasonReference[x]." />
+        <comment value="ReasonReference[x]." />
       </mapping>
     </element>
     <element id="DeviceUseStatement.bodySite">
@@ -420,29 +471,32 @@
       <path value="DeviceUseStatement.bodySite" />
       <mustSupport value="true" />
       <binding>
-        <extension
-                   url="http://hl7.org/fhir/StructureDefinition/elementdefinition-bindingName">
+        <extension url="http://hl7.org/fhir/StructureDefinition/elementdefinition-bindingName">
           <valueString value="BodySite" />
         </extension>
         <strength value="preferred" />
-        <description
-                     value="Codes describing anatomical locations. May include laterality." />
+        <description value="Codes describing anatomical locations. May include laterality." />
         <valueSet value="http://hl7.org/fhir/ValueSet/body-site|4.0.1" />
       </binding>
       <mapping>
-        <identity value="requirements-DeviceUse" />
-        <map value="DEVICEUSE-10" />
-        <comment value="Mapping to information requirement DEVICEUSE-10." />
+        <identity value="requirements-DeviceUseStatement" />
+        <map value="17" />
+        <comment value="AnatomicalLocation" />
       </mapping>
       <mapping>
-        <identity value="requirements-DeviceUse" />
-        <map value="DEVICEUSE-10.01" />
-        <comment value="Mapping to information requirement DEVICEUSE-10.01." />
+        <identity value="requirements-DeviceUseStatement" />
+        <map value="18" />
+        <comment value="AnatomicalLocation" />
       </mapping>
       <mapping>
-        <identity value="lm-DeviceUse" />
-        <map value="DeviceUseStatement.bodySite" />
-        <comment value="Mapping to logical model element DeviceUseStatement.bodySite" />
+        <identity value="requirements-DeviceUseStatement" />
+        <map value="19" />
+        <comment value="AnatomicalLocation" />
+      </mapping>
+      <mapping>
+        <identity value="lm-DeviceUseStatement" />
+        <map value="DeviceUseStatement.anatomicalLocation.bodySite" />
+        <comment value="AnatomicalLocation.bodySite" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.bodySite.extension:bodySite">
@@ -493,6 +547,11 @@
         <targetProfile value="http://hl7.eu/fhir/base/StructureDefinition/bodyStructure-eu-core" />
       </type>
       <mustSupport value="true"/>
+      <mapping>
+        <identity value="lm-DeviceUseStatement" />
+        <map value="DeviceUseStatement.anatomicalLocation.bodyStructure" />
+        <comment value="AnatomicalLocation.bodyStructure" />
+      </mapping>
     </element>
     <element id="DeviceUseStatement.note">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -514,14 +573,14 @@
       <path value="DeviceUseStatement.note" />
       <mustSupport value="true" />
       <mapping>
-        <identity value="requirements-DeviceUse" />
-        <map value="DEVICEUSE-12" />
-        <comment value="Mapping to information requirement DEVICEUSE-12." />
+        <identity value="requirements-DeviceUseStatement" />
+        <map value="24" />
+        <comment value="Note" />
       </mapping>
       <mapping>
-        <identity value="lm-DeviceUse" />
+        <identity value="lm-DeviceUseStatement" />
         <map value="DeviceUseStatement.note" />
-        <comment value="Mapping to logical model element DeviceUseStatement.note" />
+        <comment value="Note" />
       </mapping>
     </element>
   </differential>
