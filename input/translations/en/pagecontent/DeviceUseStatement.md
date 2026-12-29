@@ -6,6 +6,7 @@
 * [GBB-154](https://bits.nictiz.nl/browse/GBB-154): The healthcare professional involved in the assessment cannot be mapped onto the base model. This needs to be discussed in the pilot program.
 * [GBB-155](https://bits.nictiz.nl/browse/GBB-155): The location where the use of the medical device was initiated or where the medical device was implanted cannot be mapped onto the base model. This needs to be discussed in the pilot program.
 * [GBB-256](https://nictiz.atlassian.net/jira/browse/GBB-256): Currently, there is no valueset in the information requirements that can be added to the ReasonCode element. Awaiting developments at the EU level.
+* [GBB-260](https://nictiz.atlassian.net/jira/browse/GBB-260): It is currently not possible to make a reference to GBB Observation as the reason for use due to the absence of a GBB.
 
 ### Release notes version 1.0.0-alpha.3
 

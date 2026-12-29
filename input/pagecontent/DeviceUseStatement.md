@@ -6,6 +6,7 @@
 * [GBB-154](https://bits.nictiz.nl/browse/GBB-154): De zorgverlener die betrokken is bij de indicatiestelling kan niet gemapt worden op een basismodel. Moet worden besproken in het proeftuin.
 * [GBB-155](https://bits.nictiz.nl/browse/GBB-155): De zorgaanbieder waar het gebruik van het hulpmiddel geïniteerd werd of waar het hulpmiddel geimplanteerd werd kan niet gemapt worden op het basismodel. Moet worden besproken in het proeftuin.
 * [GBB-256](https://nictiz.atlassian.net/jira/browse/GBB-256): Momenteel is er geen waardelijst in de informatierequirements die toegevoegd kan worden aan het element RedenCode. Wachten op EU ontwikkelingen.
+* [GBB-260](https://nictiz.atlassian.net/jira/browse/GBB-260): Verwijzing naar GBB Observation als reden voor gebruik is momenteel niet mogelijk vanwege ontbrekende GBB.
 
 ### Release notes versie 1.0.0-alpha.3
 
