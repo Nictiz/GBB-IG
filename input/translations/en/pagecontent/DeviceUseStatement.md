@@ -2,15 +2,20 @@
 
 ### Known issues
 
-* [GBB-151](https://bits.nictiz.nl/browse/GBB-151): Language used (DEVICEUSE-08) is missing from the base model and ART-DECOR. The existing FHIR mapping to DeviceUseStatement.language needs to be verified.
-* [GBB-152](https://bits.nictiz.nl/browse/GBB-152): The choice between value sets for language usage (BCP 47 and ISO 639) still requires alignment.
-* [GBB-10](https://bits.nictiz.nl/browse/GBB-10): Anatomical location is currently represented using bodySite. The intended reference to GBB BodyStructure has not yet been implemented.
-* [GBB-153](https://bits.nictiz.nl/browse/GBB-153): Author (DEVICEUSE-5) is missing from the base model and ART-DECOR. It needs to be investigated whether generic metadata or Provenance can be used for this purpose.
-* [GBB-154](https://bits.nictiz.nl/browse/GBB-154): Healthcare professional (DEVICEUSE-13) is missing from the base model and ART-DECOR.
-* [GBB-155](https://bits.nictiz.nl/browse/GBB-155): Healthcare provider as location (DEVICEUSE-14) is missing from the base model and ART-DECOR.
-* [GBB-156](https://bits.nictiz.nl/browse/GBB-156): RelatedPerson is supported as a reference type in FHIR R4, but the corresponding modelling in ART-DECOR has not yet been completed.
-* [GBB-11](https://bits.nictiz.nl/browse/GBB-11): Reason for use has not been fully elaborated. References to other GBBs are still missing, and a Procedure reference is not supported through DeviceUseStatement.reasonReference in FHIR R4.
-* [GBB-9](https://bits.nictiz.nl/browse/GBB-9): Timing (DEVICEUSE-09) is currently not fully supported. The restriction to Period is being addressed separately in GBB-9.
+* [GBB-153](https://bits.nictiz.nl/browse/GBB-153): The author cannot be mapped onto the base model. It must be investigated whether generic metadata or Provenance resource can be used for this purpose.
+* [GBB-154](https://bits.nictiz.nl/browse/GBB-154): The healthcare professional involved in the assessment cannot be mapped onto the base model. This needs to be discussed in the pilot program.
+* [GBB-155](https://bits.nictiz.nl/browse/GBB-155): The location where the use of the medical device was initiated or where the medical device was implanted cannot be mapped onto the base model. This needs to be discussed in the pilot program.
+* [GBB-256](https://nictiz.atlassian.net/jira/browse/GBB-256): Currently, there is no valueset in the information requirements that can be added to the ReasonCode element. Awaiting developments at the EU level.
+
+### Release notes version 1.0.0-alpha.3
+
+* [GBB-10](https://bits.nictiz.nl/browse/GBB-10): Added an option to specify anatomical location using a reference to GBB BodyStructure in the logical model and to nl core BodyStructure in the FHIR profile.
+* [GBB-11](https://bits.nictiz.nl/browse/GBB-11): A reference to GBB Condition has been added to the ReasonReference[x] element in the logical model and to the ReasonReference[x] element in the corresponding FHIR profile as a possible targetProfile.
+* [GBB-87](https://nictiz.atlassian.net/jira/browse/GBB-87): Information requirements are now labeled with a source key (NL or EU).
+* [GBB-101](https://nictiz.atlassian.net/jira/browse/GBB-101): GBB DeviceUseStatement complies with the DAGIM guidelines, version 1.0.0-alpha.4.
+* [GBB-115](https://nictiz.atlassian.net/jira/browse/GBB-115): Information requirement 33 (all languages) has been added, along with an additional binding for the all-languages valueset to the logical model and the FHIR profile.
+* [GBB-151](https://bits.nictiz.nl/browse/GBB-151): Language has been added to the logical model and mapped onto the DeviceUseStatement.language element in the FHIR profile.
+* [GBB-156](https://bits.nictiz.nl/browse/GBB-156): RelatedPerson has been added as a reference to the Source[x] element in the logical model.
 
 ### Release notes version 1.0.0-alpha.2
 

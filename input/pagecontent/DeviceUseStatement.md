@@ -2,15 +2,20 @@
 
 ### Bekende problemen
 
-* [GBB-151](https://bits.nictiz.nl/browse/GBB-151): Gebruikte taal (DEVICEUSE-08) ontbreekt in het basismodel en ART-DECOR. De bestaande FHIR-mapping naar DeviceUseStatement.language moet worden gecontroleerd.
-* [GBB-152](https://bits.nictiz.nl/browse/GBB-152): Ook de keuze tussen waardelijsten voor Taalgebruik (waardelijsten BCP 47 en ISO 639) moet worden afgestemd.
-* [GBB-10](https://bits.nictiz.nl/browse/GBB-10): Anatomische locatie wordt momenteel via bodySite vastgelegd. De gewenste verwijzing naar GBB BodyStructure is nog niet ingericht.
-* [GBB-153](https://bits.nictiz.nl/browse/GBB-153): Auteur (DEVICEUSE-5) ontbreekt in het basismodel en ART-DECOR. Onderzocht moet worden of generieke metadata of Provenance hiervoor gebruikt kan worden.
-* [GBB-154](https://bits.nictiz.nl/browse/GBB-154): Zorgverlener (DEVICEUSE-13) ontbreekt in het basismodel en ART-DECOR.
-* [GBB-155](https://bits.nictiz.nl/browse/GBB-155): Zorgaanbiederalslocatie (DEVICEUSE-14) ontbreekt in het basismodel en ART-DECOR.
-* [GBB-156](https://bits.nictiz.nl/browse/GBB-156): RelatedPerson is als referentietype ondersteund in FHIR R4, maar de bijbehorende modellering in ART-DECOR is nog niet afgerond.
-* [GBB-11](https://bits.nictiz.nl/browse/GBB-11): Motivatievangebruik is niet volledig uitgewerkt. Verwijzingen naar andere GBB's ontbreken nog en een Procedure-referentie wordt niet ondersteund via DeviceUseStatement.reasonReference in FHIR R4.
-* [GBB-9](https://bits.nictiz.nl/browse/GBB-9): Timing (DEVICEUSE-09) wordt momenteel niet volledig ondersteund. De beperking tot Period wordt afzonderlijk verwerkt in GBB-9.
+* [GBB-153](https://bits.nictiz.nl/browse/GBB-153): Auteur kan niet gemapt worden op het basismodel. Onderzocht moet worden of generieke metadata of Provenance hiervoor gebruikt kan worden.
+* [GBB-154](https://bits.nictiz.nl/browse/GBB-154): De zorgverlener die betrokken is bij de indicatiestelling kan niet gemapt worden op een basismodel. Moet worden besproken in het proeftuin.
+* [GBB-155](https://bits.nictiz.nl/browse/GBB-155): De zorgaanbieder waar het gebruik van het hulpmiddel geïniteerd werd of waar het hulpmiddel geimplanteerd werd kan niet gemapt worden op het basismodel. Moet worden besproken in het proeftuin.
+* [GBB-256](https://nictiz.atlassian.net/jira/browse/GBB-256): Momenteel is er geen waardelijst in de informatierequirements die toegevoegd kan worden aan het element RedenCode. Wachten op EU ontwikkelingen.
+
+### Release notes versie 1.0.0-alpha.3
+
+* [GBB-10](https://bits.nictiz.nl/browse/GBB-10): Toegevoegd een optie om anatomische locatie vast te stellen met gebruik van een verwijzing naar GBB BodyStructure in het logische model en naar nl core BodyStructure in het FHIR profiel.
+* [GBB-11](https://bits.nictiz.nl/browse/GBB-11): Verwijzing naar GBB Condition toegevoegd aan het element RedenReferentie[x] in het logisch model en het bijbehorende FHIR profiel aan het element ReasonReference[x] als mogelijk targetProfile.
+* [GBB-87](https://nictiz.atlassian.net/jira/browse/GBB-87): Informatie-requirements zijn nu gelabeled met een herkomst sleutel (NL of EU).
+* [GBB-101](https://nictiz.atlassian.net/jira/browse/GBB-101): GBB MedischHulpmiddelGebruik voldoet aan de DAGIM-spelregel versie 1.0.0-alpha.4.
+* [GBB-115](https://nictiz.atlassian.net/jira/browse/GBB-115): Informatie-requirement 33 (alle talen) is toegevoegd en additional binding voor all-languages waardelijst aan het afsprakenmodel en het FHIR profiel.
+* [GBB-151](https://bits.nictiz.nl/browse/GBB-151): Taal is toegevoegd aan het logische model en gemapt op element DeviceUseStatement.language in het FHIR profiel.
+* [GBB-156](https://bits.nictiz.nl/browse/GBB-156): RelatedPerson toegevoegd als verwijzing aan het element Bron[x] in het logisch model.
 
 ### Release notes versie 1.0.0-alpha.2
 
