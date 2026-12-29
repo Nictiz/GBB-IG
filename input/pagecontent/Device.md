@@ -1,5 +1,4 @@
-
-{% include_relative Device-Concept.md %}
+{% include_relative Device-Concept-nl.md %}
 
 ### Bekende problemen
 
@@ -12,16 +11,3 @@
 * [GBB-5](https://bits.nictiz.nl/browse/GBB-5): Ongeldige targetProfile-verwijzingen verwijderd conform FHIR R4. Mapping naar DEVICEUSE-11.01 behouden voor traceerbaarheid; beperking rondom Procedure gedocumenteerd.
 * [GBB-8](https://bits.nictiz.nl/browse/GBB-8):
   Naamgeving aangepast in art-decor om alles in lijn te brengen met het basis model.
-
-  Device
-  EN: Device
-  NL MedischHulpmiddel
-
-  DeviceUse
-  EN: DeviceUseStatement
-  NL MedischHulpmiddelGebruik
-* [GBB-9](https://bits.nictiz.nl/browse/GBB-9): DeviceUseStatement.timing[x] beperkt tot datatype Period, zodat begin- en einddatum correct kunnen worden vastgelegd. Bestaande mapping en obligations behouden.
-* [GBB-12](https://bits.nictiz.nl/browse/GBB-12): Transactiebouwblokken toegevoegd in de transactie.
-* [GBB-21](https://bits.nictiz.nl/browse/GBB-21): Engelse vertaling meegegeven aan de Generieke bouwblok.
-* [GBB-22](https://bits.nictiz.nl/browse/GBB-22): De transacties voor Device en DeviceUse zijn nu “LogischModelDevice” en “LogischModelDeviceUse”. Deze zijn nu ook vertaald in het engels. 
-* [GBB-33](https://bits.nictiz.nl/browse/GBB-33): Verouderde aanvullende zib2020-ValueSet-binding verwijderd uit Device.type. De standaard FHIR R4-binding blijft behouden.

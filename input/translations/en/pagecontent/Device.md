@@ -1,5 +1,4 @@
-
-{% include_relative Device-Concept.md %}
+{% include_relative Device-Concept-en.md %}
 
 ### Known issues
 
@@ -11,16 +10,3 @@
 
 * [GBB-5](https://bits.nictiz.nl/browse/GBB-5): 
 * [GBB-8](https://bits.nictiz.nl/browse/GBB-8):
-
-  Device
-  EN: Device
-  NL MedischHulpmiddel
-
-  DeviceUse
-  EN: DeviceUseStatement
-  NL MedischHulpmiddelGebruik
-* [GBB-9](https://bits.nictiz.nl/browse/GBB-9): DeviceUseStatement.timing[x] is restricted to the Period data type, so that the start and end dates can be recorded correctly. Existing mappings and obligations are retained.
-* [GBB-12](https://bits.nictiz.nl/browse/GBB-12): TBB inserted in the transaction.
-* [GBB-21](https://bits.nictiz.nl/browse/GBB-21): English translation provided for the Generic Building Block.
-* [GBB-22](https://bits.nictiz.nl/browse/GBB-22): The transactions for ‘Device’ and ‘DeviceUse’ are now ‘LogicalModelDevice’ and ‘LogicalModelDeviceUse’. These have now also been translated into English. 
-* [GBB-33](https://bits.nictiz.nl/browse/GBB-33): The obsolete supplementary zib2020-ValueSet binding has been removed from Device.type. The standard FHIR R4 binding remains in place.
