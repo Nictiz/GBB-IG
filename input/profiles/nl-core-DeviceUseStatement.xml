@@ -523,6 +523,11 @@
         <profile value="http://hl7.org/fhir/StructureDefinition/bodySite" />
       </type>
       <mustSupport value="true"/>
+      <mapping>
+        <identity value="lm-DeviceUseStatement" />
+        <map value="DeviceUseStatement.anatomicalLocation.bodyStructure" />
+        <comment value="AnatomicalLocation.bodyStructure" />
+      </mapping>
     </element>
     <element id="DeviceUseStatement.bodySite.extension:bodySite.value[x]">
       <extension url="http://hl7.org/fhir/StructureDefinition/obligation">
@@ -561,11 +566,6 @@
         <identity value="requirements-DeviceUseStatement" />
         <map value="27" />
         <comment value="Laterality" />
-      </mapping>
-      <mapping>
-        <identity value="lm-DeviceUseStatement" />
-        <map value="DeviceUseStatement.anatomicalLocation.bodyStructure" />
-        <comment value="AnatomicalLocation.bodyStructure" />
       </mapping>
     </element>
     <element id="DeviceUseStatement.note">
