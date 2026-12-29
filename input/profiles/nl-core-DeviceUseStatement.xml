@@ -58,10 +58,27 @@
       </extension>
       <path value="DeviceUseStatement.language" />
       <mustSupport value="true" />
+      <binding>
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
+          <extension url="purpose">
+            <valueCode value="required" />
+          </extension>
+          <extension url="valueSet">
+            <valueCanonical value="http://hl7.org/fhir/ValueSet/all-language" />
+          </extension>
+        </extension>
+        <strength value="preferred" />
+        <description value="Language of the device use statement content" />
+      </binding>
       <mapping>
         <identity value="requirements-DeviceUseStatement" />
         <map value="12" />
         <comment value="Language" />
+      </mapping>
+      <mapping>
+        <identity value="requirements-DeviceUseStatement" />
+        <map value="33" />
+        <comment value="All languages" />
       </mapping>
       <mapping>
         <identity value="lm-DeviceUseStatement" />
