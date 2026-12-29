@@ -64,7 +64,7 @@
             <valueCode value="required" />
           </extension>
           <extension url="valueSet">
-            <valueCanonical value="http://hl7.org/fhir/ValueSet/all-language" />
+            <valueCanonical value="http://hl7.org/fhir/ValueSet/all-languages" />
           </extension>
         </extension>
         <strength value="preferred" />
