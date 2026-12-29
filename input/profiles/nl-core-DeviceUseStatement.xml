@@ -60,6 +60,9 @@
       <mustSupport value="true" />
       <binding>
         <extension url="http://hl7.org/fhir/tools/StructureDefinition/additional-binding">
+          <extension url="key">
+            <valueId value="a673aab1-8201-406b-b3aa-b18201706b59" />
+          </extension>
           <extension url="purpose">
             <valueCode value="required" />
           </extension>
