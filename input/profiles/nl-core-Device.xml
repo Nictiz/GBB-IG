@@ -58,12 +58,11 @@
       </extension>
       <path value="Device.identifier" />
       <short value="Instance identifier" />
-      <definition value="An identifier used to identify an instance of a Device." />
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Device" />
-        <map value="DEVICE-01" />
-        <comment value="Business identificatienummer" />
+        <map value="1" />
+        <comment value="Business identifier" />
       </mapping>
       <mapping>
         <identity value="lm-Device" />
@@ -92,28 +91,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Device" />
-        <map value="DEVICE-02" />
-        <comment value="Unieke identificatie van het device" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-02.01" />
-        <comment value="Unieke identificatie van het device" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-02.02" />
-        <comment value="Wereldwijd unieke identificatie van het product" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-02.03" />
-        <comment value="Unieke identificatie van het product" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-02.04" />
-        <comment value="Unieke identificatie van het product" />
+        <map value="2" />
+        <comment value="Unique Device Identifier" />
       </mapping>
       <mapping>
         <identity value="lm-Device" />
@@ -143,28 +122,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Device" />
-        <map value="DEVICE-02" />
-        <comment value="Unieke identificatie van het device" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-02.01" />
-        <comment value="Unieke identificatie van het device" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-02.02" />
-        <comment value="Wereldwijd unieke identificatie van het product" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-02.03" />
-        <comment value="Unieke identificatie van het product" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-02.04" />
-        <comment value="Unieke identificatie van het product" />
+        <map value="2" />
+        <comment value="Unique Device Identifier" />
       </mapping>
       <mapping>
         <identity value="lm-Device" />
@@ -193,28 +152,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Device" />
-        <map value="DEVICE-02" />
-        <comment value="Unieke identificatie van het device" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-02.01" />
-        <comment value="Unieke identificatie van het device" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-02.02" />
-        <comment value="Wereldwijd unieke identificatie van het product" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-02.03" />
-        <comment value="Unieke identificatie van het product" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-02.04" />
-        <comment value="Unieke identificatie van het product" />
+        <map value="2" />
+        <comment value="Unique Device Identifier" />
       </mapping>
       <mapping>
         <identity value="lm-Device" />
@@ -243,8 +182,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Device" />
-        <map value="DEVICE-03" />
-        <comment value="Fabrieksnaam" />
+        <map value="6" />
+        <comment value="Manufacturer" />
       </mapping>
       <mapping>
         <identity value="lm-Device" />
@@ -273,8 +212,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Device" />
-        <map value="DEVICE-04" />
-        <comment value="Productiedatum/tijd" />
+        <map value="7" />
+        <comment value="Manufacture date" />
       </mapping>
       <mapping>
         <identity value="lm-Device" />
@@ -303,8 +242,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Device" />
-        <map value="DEVICE-05" />
-        <comment value="Uiterste gebruiksdatum en -tijd of vervaldatum" />
+        <map value="8" />
+        <comment value="Expiration date" />
       </mapping>
       <mapping>
         <identity value="lm-Device" />
@@ -333,8 +272,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Device" />
-        <map value="DEVICE-06" />
-        <comment value="Lotnummer" />
+        <map value="9" />
+        <comment value="Lot number" />
       </mapping>
       <mapping>
         <identity value="lm-Device" />
@@ -363,23 +302,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Device" />
-        <map value="DEVICE-02.02" />
-        <comment value="Wereldwijd unieke identificatie van het product" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-02.03" />
-        <comment value="Unieke identificatie van het product" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-02.04" />
-        <comment value="Unieke identificatie van het product" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-07" />
-        <comment value="Serienummer" />
+        <map value="10" />
+        <comment value="Serial number" />
       </mapping>
       <mapping>
         <identity value="lm-Device" />
@@ -408,13 +332,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Device" />
-        <map value="DEVICE-08" />
-        <comment value="Naam van het device" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-09" />
-        <comment value="Universeel herkenbare naam van het device" />
+        <map value="11" />
+        <comment value="Device name" />
       </mapping>
       <mapping>
         <identity value="lm-Device" />
@@ -443,13 +362,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Device" />
-        <map value="DEVICE-08.01" />
-        <comment value="Herkenbare naam volgens fabrikant of patiënt" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-08.02" />
-        <comment value="Omschrijving product" />
+        <map value="11" />
+        <comment value="Device name" />
       </mapping>
       <mapping>
         <identity value="lm-Device" />
@@ -478,8 +392,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Device" />
-        <map value="DEVICE-09" />
-        <comment value="Universeel herkenbare naam van het device" />
+        <map value="11" />
+        <comment value="Device name" />
       </mapping>
       <mapping>
         <identity value="lm-Device" />
@@ -508,8 +422,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Device" />
-        <map value="DEVICE-10" />
-        <comment value="Modelnummer van de fabrikant" />
+        <map value="14" />
+        <comment value="Model number" />
       </mapping>
       <mapping>
         <identity value="lm-Device" />
@@ -535,6 +449,7 @@
         </extension>
       </extension>
       <path value="Device.type" />
+      <comment value="Note that the cardinality of this element differs from the cardinality in the logical model, where multiple types of Device are allowed. Use multiple coding entries within the single type to express the same concept in different code systems, possibly at different levels of granularity." />
       <mustSupport value="true" />
       <binding>
         <extension url="http://hl7.org/fhir/StructureDefinition/elementdefinition-bindingName">
@@ -546,22 +461,7 @@
       </binding>
       <mapping>
         <identity value="requirements-Device" />
-        <map value="DEVICE-12" />
-        <comment value="Type" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-12.01" />
-        <comment value="Type" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-12.02" />
-        <comment value="Type" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-12.03" />
+        <map value="16" />
         <comment value="Type" />
       </mapping>
       <mapping>
@@ -590,6 +490,11 @@
       <path value="Device.version" />
       <mustSupport value="true" />
       <mapping>
+        <identity value="requirements-Device" />
+        <map value="15" />
+        <comment value="Version" />
+      </mapping>
+      <mapping>
         <identity value="lm-Device" />
         <map value="Device.version" />
         <comment value="Version" />
@@ -616,8 +521,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Device" />
-        <map value="DEVICE-11" />
-        <comment value="Ontwerp- of softwareversie van het device" />
+        <map value="15" />
+        <comment value="Version" />
       </mapping>
       <mapping>
         <identity value="lm-Device" />
@@ -646,13 +551,8 @@
       <mustSupport value="true" />
       <mapping>
         <identity value="requirements-Device" />
-        <map value="DEVICE-08.02" />
-        <comment value="Omschrijving product" />
-      </mapping>
-      <mapping>
-        <identity value="requirements-Device" />
-        <map value="DEVICE-13" />
-        <comment value="Toelichting" />
+        <map value="19" />
+        <comment value="Comment" />
       </mapping>
       <mapping>
         <identity value="lm-Device" />
