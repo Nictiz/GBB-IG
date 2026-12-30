@@ -144,11 +144,11 @@ menu:
       Requirements: Requirements-Location.html
       Afsprakenmodel: StructureDefinition-LogicalModelLocation.html
       FHIR-profiel: StructureDefinition-nl-core-Location.html
-    MedischHulpmiddel:
-      Overzicht: DeviceUse.html
-      Requirements: Requirements-DeviceUse.html
-      Afsprakenmodel: StructureDefinition-LogicalModelDeviceUse.html
-      FHIR-profiel: StructureDefinition-nl-core-DeviceUse.html
+    MedischHulpmiddelGebruik:
+      Overzicht: DeviceUseStatement.html
+      Requirements: Requirements-DeviceUseStatement.html
+      Afsprakenmodel: StructureDefinition-LogicalModelDeviceUseStatement.html
+      FHIR-profiel: StructureDefinition-nl-core-DeviceUseStatement.html
     Persoonsnaam:
       Overzicht: HumanName.html
       Requirements: Requirements-HumanName.html
