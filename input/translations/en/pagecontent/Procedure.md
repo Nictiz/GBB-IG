@@ -14,6 +14,7 @@
   * Procedure.recorder (reference types): The EHDS LIM expects header.author to support EHDSHealthProfessional, EHDSOrganisation, or EHDSDevice. This cannot currently be fully implemented because recorder in the base FHIR Procedure resource can only reference Patient, RelatedPerson, Practitioner, or PractitionerRole.
   * [GBB-62](https://bits.nictiz.nl/browse/GBB-62) Procedure.asserter (data type): The EHDS LIM expects header.source to be a CodeableConcept, which is mapped to Procedure.asserter. However, Procedure.asserter is defined as a Reference in the base FHIR Procedure resource.
 * [GBB-63](https://bits.nictiz.nl/browse/GBB-63): The EHDS Logical Model provides contextual information about devices through DeviceUsed and FocalDevice. In openEHR, information about devices used or applied during a procedure is represented within the procedure details. However, openEHR can only assign specific meaning to these concepts through templates. For now, the Procedure Logical Model distinguishes between the different ways in which devices may be used.
+* [GBB-257](https://nictiz.atlassian.net/jira/browse/GBB-257): The IndicationReference element in the logical model currently only contains references to Condition and Procedure. In the EHDS Logical Model, the reason for a procedure (reason[x]) can also refer to an Observation. This reference is still missing from the logical model. The FHIR profile does allow a reference to Observation through Procedure.reasonReference.
 
 ### Release notes version 1.0.0-alpha.2
 

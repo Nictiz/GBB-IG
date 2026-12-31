@@ -14,6 +14,7 @@
   * Procedure.recorder (EHDS LIM verwacht dat header.author een EHDSHealthProfessional, EHDSOrganisation of EHDSDevice zal zijn. Dit is onrealiseerbaar op dit moment, recorder in het basis resource van Procedure refereert alleen naar Patient, RelatedPerson, Practitioner of PractitionerRole.)
   * [GBB-62](https://bits.nictiz.nl/browse/GBB-62): Procedure.asserter (EHDS LIM verwacht dat header.source een codeableConcept zal zijn. Deze wordt gemapt naar Procedure.asserter. Dit gegevenselement in het basis resource van Procedure is een Reference.)
 * [GBB-63](https://bits.nictiz.nl/browse/GBB-63): In het logisch model van EHDS is er context over een Device mbt tot DeviceUsed en FocalDevice. In OpenEHR wordt informatie over gebruikte en toegepaste devices onder procedure detail geplaatst. OpenEHR kan pas betekenis geven aan het concepten in templates. Voor nu is er in het logisch model Procedure wel onderscheid gegeven aan de verschillende manier van Device gebruik.
+* [GBB-257](https://nictiz.atlassian.net/jira/browse/GBB-257): Het element IndicationReference in het afsprakenmodel bevat momenteel alleen verwijzingen naar Condition en Procedure. In het logische model van EHDS kan de reden van een verrichting (reason[x]) ook naar een Observation verwijzen. Deze verwijzing ontbreekt nog in het afsprakenmodel. Het FHIR-profiel staat een verwijzing naar Observation wel toe via Procedure.reasonReference.
 
 ### Release notes versie 1.0.0-alpha.2
 
