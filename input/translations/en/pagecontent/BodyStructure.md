@@ -14,3 +14,5 @@ This has the following consequences:
 
 * [GBB-56](https://bits.nictiz.nl/browse/GBB-56): GBB Procedure does not yet reference GBB BodyStructure for the anatomical location.
 * [GBB-10](https://bits.nictiz.nl/browse/GBB-10): GBB DeviceUse records the anatomical location using bodySite; the reference to GBB BodyStructure has not yet been set up.
+* [GBB-258](https://bits.nictiz.nl/browse/GBB-258): The value set LocationICD-O-4Codelist from the zib AnatomicalLocation has not yet been bound to Structure, because no OID is available for ICD-O-4 yet. For ICD-O, only ICD-O-3 is currently bound.
+* [GBB-259](https://bits.nictiz.nl/browse/GBB-259): The value set for Laterality does not yet contain values for ipsilateral and contralateral (relative to the primary tumour) or for midline and near the midline. These are needed for the TNM classification.

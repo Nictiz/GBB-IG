@@ -14,3 +14,5 @@ Dit heeft de volgende gevolgen:
 
 * [GBB-56](https://bits.nictiz.nl/browse/GBB-56): GBB Verrichting verwijst voor de anatomische locatie nog niet naar GBB Lichaamsstructuur.
 * [GBB-10](https://bits.nictiz.nl/browse/GBB-10): GBB MedischHulpmiddel legt de anatomische locatie vast via bodySite; de verwijzing naar GBB Lichaamsstructuur is nog niet ingericht.
+* [GBB-258](https://bits.nictiz.nl/browse/GBB-258): De waardelijst LocationICD-O-4Codelist uit de zib AnatomischeLocatie is nog niet gekoppeld aan Structuur, omdat er voor ICD-O-4 nog geen OID beschikbaar is. Voor ICD-O is momenteel alleen ICD-O-3 gekoppeld.
+* [GBB-259](https://bits.nictiz.nl/browse/GBB-259): De waardelijst voor Lateraliteit bevat nog geen waarden voor ipsilateraal en contralateraal (ten opzichte van de primaire tumor) en voor mediaanlijn en nabij de mediaanlijn. Deze zijn nodig voor de TNM-classificatie.
